@@ -96,6 +96,13 @@ footer .soc a:hover{color:var(--orange)}
 .affil b{font-size:20px;display:block}
 .affil .btn{background:var(--ink);color:#fff}
 @media (max-width:860px){.shop{grid-template-columns:1fr}.prod{padding:28px}}
+.shop{grid-template-columns:repeat(3,1fr)}
+.prod.bundle{margin-top:24px;flex-direction:row;justify-content:space-between;align-items:center;gap:30px;background:var(--ink);color:#fff;border:none}
+.prod.bundle .desc{color:#c9c5c3;margin-bottom:0;max-width:560px}
+.prod.bundle .fcfa{color:#c9c5c3}
+.prod.bundle s{color:#c9c5c3}
+.bundle-buy{text-align:right;flex-shrink:0}
+@media (max-width:860px){.shop{grid-template-columns:1fr}.prod.bundle{flex-direction:column;align-items:flex-start}.bundle-buy{text-align:left}}
 </style>
 </head>
 <body>
@@ -123,7 +130,7 @@ Tecunda<sup>®</sup>
 <p class="lead">Tecunda réunit entrepreneurs, créateurs, freelances et investisseurs qui font avancer le continent. Pas de frontières : juste un réseau où on se trouve des clients, des partenaires et des opportunités.</p>
 <div class="cta-row">
 <a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre gratuitement sur WhatsApp →</a>
-<a class="btn btn-ghost" href="#boutique">Voir les formations</a>
+<a class="btn btn-ghost" href="#boutique">Voir les kits IA</a>
 </div>
 <div class="proof">
 <div><b>160+</b>membres</div>
@@ -160,41 +167,55 @@ Tecunda<sup>®</sup>
 <section class="alt" id="boutique">
 <div class="wrap">
 <p class="eyebrow">Boutique</p>
-<h2>Les formations Tecunda pour passer à l'action.</h2>
-<p class="sub">Deux formations concrètes, pensées pour les entrepreneurs d'Afrique de l'Ouest et de la diaspora : l'une pour travailler avec l'IA, l'autre pour gagner des commissions en mettant les bonnes personnes en relation.</p>
+<h2>Les kits IA Tecunda pour passer à l'action.</h2>
+<p class="sub">Des kits prêts à l'emploi pour faire travailler l'IA dans ton business, pensés pour les entrepreneurs d'Afrique de l'Ouest et de la diaspora. Un paiement unique, des mises à jour tous les 3 mois.</p>
 <div class="shop">
 <div class="prod feat">
-<span class="pill o">AUTO-FORMATION · IA</span>
+<span class="pill o">LE PLUS VENDU</span>
 <h3>Kit Claude Entrepreneur</h3>
-<p class="desc">Maîtrise Claude, l'assistant IA, pour vendre, prospecter et gagner des heures chaque semaine.</p>
+<p class="desc">Maîtrise Claude, l'assistant IA, pour gagner des heures chaque semaine dans ton business.</p>
 <div class="price">50 €</div>
 <div class="fcfa">≈ 33 000 FCFA · paiement unique</div>
-<ul>
-<li>Guide pas à pas pour utiliser Claude dans ton business</li>
-<li>Annexe prête à insérer dans Claude</li>
-<li>Cas pratiques : prospection, contenu, ventes</li>
-<li>Mises à jour tous les 3 mois incluses</li>
-</ul>
+<ul><li>Guide pas à pas pour utiliser Claude au quotidien</li><li>Annexe prête à insérer dans Claude</li><li>Cas pratiques : ventes, organisation, rédaction</li><li>Mises à jour tous les 3 mois incluses</li></ul>
 <a class="btn btn-primary" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Commander le kit →</a>
 </div>
-<div class="prod">
-<span class="pill g">FORMATION · BUSINESS</span>
-<h3>Devenir apporteur d'affaires</h3>
-<p class="desc">Apprends à générer des commissions en connectant entreprises et clients, entre l'Afrique et l'Europe.</p>
-<div class="price"><small>à partir de </small>500 €</div>
-<div class="fcfa">≈ 328 000 FCFA</div>
-<ul>
-<li>Le métier d'apporteur d'affaires expliqué simplement</li>
-<li>Trouver les entreprises et les clients à mettre en relation</li>
-<li>Négocier et sécuriser ta commission</li>
-<li>Accompagnement par Seydina Faye, fondateur de Tecunda</li>
-</ul>
-<a class="btn btn-ghost" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Réserver ma place →</a>
+
+<div class="prod ">
+<span class="pill g">PRÉCOMMANDE</span>
+<h3>Kit Prospection IA</h3>
+<p class="desc">Trouve des clients plus vite : listes de cibles, messages et relances écrits avec l'IA.</p>
+<div class="price">50 €</div>
+<div class="fcfa">≈ 33 000 FCFA · paiement unique</div>
+<ul><li>Méthode pour cibler les bons prospects</li><li>Modèles de DM Instagram, LinkedIn et e-mail</li><li>Relances et réponses aux objections</li><li>Tableau de suivi de tes prospects</li></ul>
+<a class="btn btn-ghost" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Précommander →</a>
+</div>
+
+<div class="prod ">
+<span class="pill g">PRÉCOMMANDE</span>
+<h3>Kit Contenu Réseaux Sociaux IA</h3>
+<p class="desc">Publie régulièrement sur Instagram, TikTok et LinkedIn sans y passer tes journées.</p>
+<div class="price">50 €</div>
+<div class="fcfa">≈ 33 000 FCFA · paiement unique</div>
+<ul><li>Calendrier éditorial sur 30 jours</li><li>Modèles de posts, carrousels et scripts vidéo</li><li>Légendes et appels à l'action qui convertissent</li><li>Méthode pour garder ton style avec l'IA</li></ul>
+<a class="btn btn-ghost" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Précommander →</a>
+</div>
+
+</div>
+<div class="prod bundle">
+<div>
+<span class="pill o">PACK COMPLET · -20 %</span>
+<h3>Les 3 kits Tecunda</h3>
+<p class="desc">Claude Entrepreneur + Prospection IA + Contenu Réseaux Sociaux IA. Tout ce qu'il faut pour vendre, prospecter et communiquer avec l'IA.</p>
+</div>
+<div class="bundle-buy">
+<div class="price"><small><s>150 €</s> </small>120 €</div>
+<div class="fcfa">≈ 79 000 FCFA · paiement unique</div>
+<a class="btn btn-primary" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Prendre le pack →</a>
 </div>
 </div>
-<p class="paynote">Clique sur le bouton, écris-nous « KIT » ou « FORMATION » : tu reçois les instructions de paiement (Wave, Orange Money ou carte) en message privé.</p>
+<p class="paynote">Clique sur le bouton et écris-nous le nom du kit choisi : tu reçois les instructions de paiement en message privé. Les kits en précommande te sont envoyés dès leur sortie.</p>
 <div class="affil">
-<div><b>Deviens affilié du Kit Claude Entrepreneur</b>Gagne 10 € (≈ 6 500 FCFA) par kit vendu, payés par Wave, Orange Money ou Ecobank.</div>
+<div><b>Deviens affilié des kits Tecunda</b>Gagne 10 € (≈ 6 500 FCFA) par kit vendu, payés par Wave, Orange Money ou Ecobank.</div>
 <a class="btn" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Devenir affilié</a>
 </div>
 </div>
