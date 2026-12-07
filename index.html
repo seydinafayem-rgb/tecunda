@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecunda — Le club d'affaires des entrepreneurs d'Afrique</title>
+<meta name="description" content="Tecunda Business Club : le réseau des entrepreneurs, créateurs et investisseurs d'Afrique de l'Ouest. Rejoins le club, trouve des clients et des partenaires.">
+<meta property="og:title" content="Tecunda — Le club d'affaires des entrepreneurs d'Afrique">
+<meta property="og:description" content="Un nouveau pays pour les entrepreneurs africains. Sans frontières. Rejoins le club.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#252324;--orange:#FE4C06;--amber:#FF8B00;--green:#3A6F2B;--bg:#ffffff;--soft:#F6F4F2;--muted:#6b6768}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #eee;z-index:10}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:-.02em}
+.logo svg{width:34px;height:34px}
+.logo sup{font-size:10px;font-weight:600}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:500;font-size:15px}
+nav ul a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 24px rgba(254,76,6,.28)}
+.btn-ghost{border:2px solid var(--ink)}
+.btn-sm{padding:10px 18px;font-size:14px}
+.hero{padding:96px 0 80px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.tag{display:inline-block;background:var(--soft);color:var(--green);font-weight:700;font-size:13px;padding:7px 14px;border-radius:999px;letter-spacing:.02em;margin-bottom:22px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.035em;font-weight:900;margin-bottom:22px}
+h1 em{font-style:normal;color:var(--orange)}
+.lead{font-size:19px;color:var(--muted);max-width:560px;margin-bottom:34px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.proof{margin-top:30px;font-size:14px;color:var(--muted);display:flex;gap:22px;flex-wrap:wrap}
+.proof b{color:var(--ink);font-size:20px;display:block}
+.hero-art{aspect-ratio:1;position:relative}
+.hero-art .shape{position:absolute;border-radius:28px}
+.s1{inset:0 30% 30% 0;background:var(--ink)}
+.s2{inset:30% 0 0 30%;background:var(--orange);border-radius:50%!important}
+.s3{width:42%;height:42%;right:0;top:0;background:var(--green);clip-path:polygon(0 0,100% 0,100% 100%)}
+.s4{width:28%;height:28%;left:4%;bottom:4%;background:var(--amber);border-radius:50%!important}
+section{padding:88px 0}
+.alt{background:var(--soft)}
+.eyebrow{color:var(--orange);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;line-height:1.1;font-weight:900;margin-bottom:16px;max-width:720px}
+.sub{color:var(--muted);font-size:18px;max-width:640px;margin-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #ece9e6;border-radius:22px;padding:30px}
+.card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:18px}
+.card h3{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15.5px}
+.ic.o{background:#FFE7DC}.ic.a{background:#FFEFD6}.ic.g{background:#E3EEDF}.ic.i{background:#E9E7E6}
+.flags{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.flags span{background:#fff;border:1px solid #ece9e6;border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px}
+.mk{background:var(--ink);color:#fff;border-radius:32px;padding:64px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.mk h2{color:#fff}
+.mk .sub{color:#c9c5c3;margin-bottom:28px}
+.badge{display:inline-block;background:var(--amber);color:var(--ink);font-weight:800;font-size:12px;padding:6px 12px;border-radius:999px;margin-bottom:18px;letter-spacing:.06em}
+.mk ul{list-style:none;display:grid;gap:14px}
+.mk li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;font-weight:500}
+.mk li b{color:var(--amber)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{padding:28px;border-left:4px solid var(--orange);background:#fff;border-radius:0 18px 18px 0}
+.step::before{counter-increment:s;content:"0" counter(s);font-weight:900;color:var(--orange);font-size:28px;display:block;margin-bottom:6px}
+.step h3{font-size:19px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+.final{text-align:center}
+.final h2{margin:0 auto 16px}
+.final .sub{margin:0 auto 34px}
+footer{border-top:1px solid #eee;padding:36px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+footer .soc{display:flex;gap:18px;font-weight:600;color:var(--ink)}
+footer .soc a:hover{color:var(--orange)}
+@media (max-width:860px){nav ul{display:none}.hero .wrap,.mk{grid-template-columns:1fr}.hero-art{max-width:280px;margin:0 auto}.grid,.steps{grid-template-columns:1fr}.mk{padding:40px 26px}section{padding:64px 0}}
+</style>
+</head>
+<body>
+<nav>
+<div class="wrap">
+<a href="#" class="logo" aria-label="Tecunda">
+<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="22" height="7" fill="#252324"/><rect x="9.5" y="2" width="7" height="22" fill="#252324"/><circle cx="27" cy="27" r="11" fill="#FE4C06"/><circle cx="27" cy="27" r="5" fill="#fff"/><polygon points="26,2 38,2 38,14" fill="#3A6F2B"/></svg>
+Tecunda<sup>®</sup>
+</a>
+<ul>
+<li><a href="#club">Le club</a></li>
+<li><a href="#avantages">Avantages</a></li>
+<li><a href="#marketplace">Marketplace</a></li>
+<li><a href="#rejoindre">Rejoindre</a></li>
+</ul>
+<a class="btn btn-primary btn-sm" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club</a>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<div>
+<span class="tag">● Club d'affaires · Afrique de l'Ouest</span>
+<h1>Un <em>nouveau pays</em> pour les entrepreneurs africains.</h1>
+<p class="lead">Tecunda réunit entrepreneurs, créateurs, freelances et investisseurs qui font avancer le continent. Pas de frontières : juste un réseau où on se trouve des clients, des partenaires et des opportunités.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre gratuitement sur WhatsApp →</a>
+<a class="btn btn-ghost" href="#club">Découvrir le club</a>
+</div>
+<div class="proof">
+<div><b>160+</b>membres</div>
+<div><b>10</b>pays visés</div>
+<div><b>2027</b>lancement de la marketplace</div>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true"><div class="shape s1"></div><div class="shape s2"></div><div class="shape s3"></div><div class="shape s4"></div></div>
+</div>
+</header>
+<section class="alt" id="club">
+<div class="wrap">
+<p class="eyebrow">Le club</p>
+<h2>Né du terrain : de l'apport d'affaires entre l'Afrique et l'Europe.</h2>
+<p class="sub">Tecunda est parti d'un constat simple : les meilleures affaires se font par la mise en relation. Le club donne à chaque membre un accès direct à un réseau qualifié, du Sénégal au Ghana.</p>
+<div class="flags"><span>🇸🇳 Sénégal</span><span>🇨🇮 Côte d'Ivoire</span><span>🇲🇱 Mali</span><span>🇬🇳 Guinée</span><span>🇧🇫 Burkina Faso</span><span>🇧🇯 Bénin</span><span>🇹🇬 Togo</span><span>🇳🇪 Niger</span><span>🇲🇷 Mauritanie</span><span>🇬🇭 Ghana</span><span>🌍 Diaspora</span></div>
+</div>
+</section>
+<section id="avantages">
+<div class="wrap">
+<p class="eyebrow">Ce que tu y gagnes</p>
+<h2>Plus qu'un groupe WhatsApp : un club qui travaille pour toi.</h2>
+<p class="sub">Chaque membre est présenté, classé par secteur et visible des autres. L'objectif : que tu repartes avec des contacts utiles, pas des notifications.</p>
+<div class="grid">
+<div class="card"><div class="ic o">🤝</div><h3>Mises en relation</h3><p>On te connecte aux bons interlocuteurs : clients, fournisseurs, partenaires, investisseurs.</p></div>
+<div class="card"><div class="ic a">📇</div><h3>Annuaire des membres</h3><p>Un annuaire classé par secteur, mis à jour chaque lundi, pour savoir qui fait quoi dans le club.</p></div>
+<div class="card"><div class="ic g">📈</div><h3>Contenu business</h3><p>Décryptages de l'économie africaine, mobile money, IA : avec Teku, notre robot, sur TikTok et Instagram.</p></div>
+<div class="card"><div class="ic i">🎤</div><h3>Événements</h3><p>Rencontres, lives et sessions thématiques pour échanger avec d'autres entrepreneurs.</p></div>
+<div class="card"><div class="ic o">🧠</div><h3>Outils &amp; IA</h3><p>Des méthodes concrètes pour vendre, prospecter et gagner du temps avec l'intelligence artificielle.</p></div>
+<div class="card"><div class="ic a">🚀</div><h3>Accès prioritaire</h3><p>Les membres du club seront les premiers vendeurs sur la marketplace Tecunda.</p></div>
+</div>
+</div>
+</section>
+<section class="alt" id="marketplace">
+<div class="wrap">
+<div class="mk">
+<div>
+<span class="badge">BIENTÔT · 2027</span>
+<h2>La marketplace B2B africaine.</h2>
+<p class="sub">Le « Fiverr africain » : publie ton service ou ton produit digital, trouve des clients sur tout le continent, et sois payé directement sur la plateforme.</p>
+<a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Réserver ma place de vendeur</a>
+</div>
+<ul>
+<li><b>Gratuit</b> pour publier ton annonce au lancement</li>
+<li><b>Paiement sécurisé</b> intégré à la plateforme</li>
+<li><b>Visibilité</b> auprès de tout le réseau Tecunda</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="rejoindre">
+<div class="wrap">
+<p class="eyebrow">Comment ça marche</p>
+<h2>Trois étapes pour entrer dans le club.</h2>
+<p class="sub">C'est gratuit et ça prend deux minutes.</p>
+<div class="steps">
+<div class="step"><h3>Rejoins la communauté</h3><p>Clique sur le lien WhatsApp et entre dans le Tecunda Business Club.</p></div>
+<div class="step"><h3>Présente-toi</h3><p>Ton nom, ton pays, ton secteur, ce que tu cherches. Tu entres dans l'annuaire.</p></div>
+<div class="step"><h3>Fais des affaires</h3><p>Échange, propose tes services, et laisse le réseau te mettre en relation.</p></div>
+</div>
+</div>
+</section>
+<section class="alt final">
+<div class="wrap">
+<h2>L'Afrique qui entreprend t'attend.</h2>
+<p class="sub">Rejoins les entrepreneurs qui construisent le continent de demain.</p>
+<a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le Tecunda Business Club →</a>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<span>© 2026 Tecunda® — Club d'affaires des entrepreneurs d'Afrique</span>
+<div class="soc">
+<a href="https://www.instagram.com/tec.unda" target="_blank" rel="noopener">Instagram</a>
+<a href="https://www.tiktok.com/@tecunda.io" target="_blank" rel="noopener">TikTok</a>
+<a href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</div>
+</footer>
+</body>
+</html>
