@@ -77,6 +77,25 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
 footer .soc{display:flex;gap:18px;font-weight:600;color:var(--ink)}
 footer .soc a:hover{color:var(--orange)}
 @media (max-width:860px){nav ul{display:none}.hero .wrap,.mk{grid-template-columns:1fr}.hero-art{max-width:280px;margin:0 auto}.grid,.steps{grid-template-columns:1fr}.mk{padding:40px 26px}section{padding:64px 0}}
+.shop{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.prod{background:#fff;border:1px solid #ece9e6;border-radius:26px;padding:36px;display:flex;flex-direction:column}
+.prod.feat{border:2px solid var(--orange);box-shadow:0 18px 40px rgba(254,76,6,.12)}
+.prod .pill{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.pill.o{background:#FFE7DC;color:var(--orange)}.pill.g{background:#E3EEDF;color:var(--green)}
+.prod h3{font-size:26px;letter-spacing:-.02em;margin-bottom:8px}
+.prod .desc{color:var(--muted);margin-bottom:20px}
+.price{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.price small{font-size:16px;font-weight:600;color:var(--muted);letter-spacing:0}
+.fcfa{color:var(--muted);font-size:14px;margin:6px 0 22px}
+.prod ul{list-style:none;display:grid;gap:10px;margin-bottom:28px;flex:1}
+.prod li{padding-left:28px;position:relative;font-size:15.5px}
+.prod li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;display:grid;place-items:center;font-weight:800}
+.prod .btn{justify-content:center}
+.paynote{margin-top:22px;text-align:center;color:var(--muted);font-size:14px}
+.affil{margin-top:28px;background:var(--amber);border-radius:22px;padding:26px 30px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.affil b{font-size:20px;display:block}
+.affil .btn{background:var(--ink);color:#fff}
+@media (max-width:860px){.shop{grid-template-columns:1fr}.prod{padding:28px}}
 </style>
 </head>
 <body>
@@ -89,6 +108,7 @@ Tecunda<sup>®</sup>
 <ul>
 <li><a href="#club">Le club</a></li>
 <li><a href="#avantages">Avantages</a></li>
+<li><a href="#boutique">Boutique</a></li>
 <li><a href="#marketplace">Marketplace</a></li>
 <li><a href="#rejoindre">Rejoindre</a></li>
 </ul>
@@ -103,7 +123,7 @@ Tecunda<sup>®</sup>
 <p class="lead">Tecunda réunit entrepreneurs, créateurs, freelances et investisseurs qui font avancer le continent. Pas de frontières : juste un réseau où on se trouve des clients, des partenaires et des opportunités.</p>
 <div class="cta-row">
 <a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre gratuitement sur WhatsApp →</a>
-<a class="btn btn-ghost" href="#club">Découvrir le club</a>
+<a class="btn btn-ghost" href="#boutique">Voir les formations</a>
 </div>
 <div class="proof">
 <div><b>160+</b>membres</div>
@@ -137,7 +157,49 @@ Tecunda<sup>®</sup>
 </div>
 </div>
 </section>
-<section class="alt" id="marketplace">
+<section class="alt" id="boutique">
+<div class="wrap">
+<p class="eyebrow">Boutique</p>
+<h2>Les formations Tecunda pour passer à l'action.</h2>
+<p class="sub">Deux formations concrètes, pensées pour les entrepreneurs d'Afrique de l'Ouest et de la diaspora : l'une pour travailler avec l'IA, l'autre pour gagner des commissions en mettant les bonnes personnes en relation.</p>
+<div class="shop">
+<div class="prod feat">
+<span class="pill o">AUTO-FORMATION · IA</span>
+<h3>Kit Claude Entrepreneur</h3>
+<p class="desc">Maîtrise Claude, l'assistant IA, pour vendre, prospecter et gagner des heures chaque semaine.</p>
+<div class="price">50 €</div>
+<div class="fcfa">≈ 33 000 FCFA · paiement unique</div>
+<ul>
+<li>Guide pas à pas pour utiliser Claude dans ton business</li>
+<li>Annexe prête à insérer dans Claude</li>
+<li>Cas pratiques : prospection, contenu, ventes</li>
+<li>Mises à jour tous les 3 mois incluses</li>
+</ul>
+<a class="btn btn-primary" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Commander le kit →</a>
+</div>
+<div class="prod">
+<span class="pill g">FORMATION · BUSINESS</span>
+<h3>Devenir apporteur d'affaires</h3>
+<p class="desc">Apprends à générer des commissions en connectant entreprises et clients, entre l'Afrique et l'Europe.</p>
+<div class="price"><small>à partir de </small>500 €</div>
+<div class="fcfa">≈ 328 000 FCFA</div>
+<ul>
+<li>Le métier d'apporteur d'affaires expliqué simplement</li>
+<li>Trouver les entreprises et les clients à mettre en relation</li>
+<li>Négocier et sécuriser ta commission</li>
+<li>Accompagnement par Seydina Faye, fondateur de Tecunda</li>
+</ul>
+<a class="btn btn-ghost" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Réserver ma place →</a>
+</div>
+</div>
+<p class="paynote">Clique sur le bouton, écris-nous « KIT » ou « FORMATION » : tu reçois les instructions de paiement (Wave, Orange Money ou carte) en message privé.</p>
+<div class="affil">
+<div><b>Deviens affilié du Kit Claude Entrepreneur</b>Gagne 10 € (≈ 6 500 FCFA) par kit vendu, payés par Wave, Orange Money ou Ecobank.</div>
+<a class="btn" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Devenir affilié</a>
+</div>
+</div>
+</section>
+<section id="marketplace">
 <div class="wrap">
 <div class="mk">
 <div>
@@ -177,6 +239,7 @@ Tecunda<sup>®</sup>
 <div class="wrap">
 <span>© 2026 Tecunda® — Club d'affaires des entrepreneurs d'Afrique</span>
 <div class="soc">
+<a href="#boutique">Boutique</a>
 <a href="https://www.instagram.com/tec.unda" target="_blank" rel="noopener">Instagram</a>
 <a href="https://www.tiktok.com/@tecunda.io" target="_blank" rel="noopener">TikTok</a>
 <a href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">WhatsApp</a>
