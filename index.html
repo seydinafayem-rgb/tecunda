@@ -3,231 +3,404 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tecunda — Le club d'affaires des entrepreneurs d'Afrique</title>
-<meta name="description" content="Tecunda Business Club : le réseau des entrepreneurs, créateurs et investisseurs d'Afrique de l'Ouest. Rejoins le club, trouve des clients et des partenaires.">
-<meta property="og:title" content="Tecunda — Le club d'affaires des entrepreneurs d'Afrique">
-<meta property="og:description" content="Un nouveau pays pour les entrepreneurs africains. Sans frontières. Rejoins le club.">
+<title>Tecunda — Club d'affaires et kits IA pour les entrepreneurs d'Afrique de l'Ouest</title>
+<meta name="description" content="Les Kits IA Tecunda : Étudiant, E-commerce, Entrepreneur et Expert. Passe à l'IA avec un kit fait pour toi, et rejoins gratuitement le Tecunda Business Club.">
+<meta property="og:title" content="Tecunda — Le club d'affaires des entrepreneurs d'Afrique de l'Ouest">
+<meta property="og:description" content="Un réseau pour trouver clients et partenaires, et des kits IA pour aller plus vite. Rejoins le club gratuitement.">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#252324">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='22' height='7' fill='%23252324'/%3E%3Crect x='9.5' y='2' width='7' height='22' fill='%23252324'/%3E%3Ccircle cx='27' cy='27' r='11' fill='%23FE4C06'/%3E%3Ccircle cx='27' cy='27' r='5' fill='%23fff'/%3E%3Cpolygon points='26,2 38,2 38,14' fill='%233A6F2B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#252324;--orange:#FE4C06;--amber:#FF8B00;--green:#3A6F2B;--bg:#ffffff;--soft:#F6F4F2;--muted:#6b6768}
+:root{--ink:#252324;--orange:#FE4C06;--amber:#FF8B00;--green:#3A6F2B;--sand:#F6F2EE;--line:#E8E2DC;--muted:#635F60;--r:20px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #eee;z-index:10}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:-.02em}
-.logo svg{width:34px;height:34px}
-.logo sup{font-size:10px;font-weight:600}
-nav ul{display:flex;gap:28px;list-style:none;font-weight:500;font-size:15px}
-nav ul a:hover{color:var(--orange)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 24px rgba(254,76,6,.28)}
-.btn-ghost{border:2px solid var(--ink)}
-.btn-sm{padding:10px 18px;font-size:14px}
-.hero{padding:96px 0 80px;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.tag{display:inline-block;background:var(--soft);color:var(--green);font-weight:700;font-size:13px;padding:7px 14px;border-radius:999px;letter-spacing:.02em;margin-bottom:22px}
-h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.035em;font-weight:900;margin-bottom:22px}
-h1 em{font-style:normal;color:var(--orange)}
-.lead{font-size:19px;color:var(--muted);max-width:560px;margin-bottom:34px}
-.cta-row{display:flex;gap:14px;flex-wrap:wrap}
-.proof{margin-top:30px;font-size:14px;color:var(--muted);display:flex;gap:22px;flex-wrap:wrap}
-.proof b{color:var(--ink);font-size:20px;display:block}
-.hero-art{aspect-ratio:1;position:relative}
-.hero-art .shape{position:absolute;border-radius:28px}
-.s1{inset:0 30% 30% 0;background:var(--ink)}
-.s2{inset:30% 0 0 30%;background:var(--orange);border-radius:50%!important}
-.s3{width:42%;height:42%;right:0;top:0;background:var(--green);clip-path:polygon(0 0,100% 0,100% 100%)}
-.s4{width:28%;height:28%;left:4%;bottom:4%;background:var(--amber);border-radius:50%!important}
-section{padding:88px 0}
-.alt{background:var(--soft)}
-.eyebrow{color:var(--orange);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
-h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;line-height:1.1;font-weight:900;margin-bottom:16px;max-width:720px}
-.sub{color:var(--muted);font-size:18px;max-width:640px;margin-bottom:48px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#fff;border:1px solid #ece9e6;border-radius:22px;padding:30px}
-.card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:18px}
-.card h3{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
-.card p{color:var(--muted);font-size:15.5px}
-.ic.o{background:#FFE7DC}.ic.a{background:#FFEFD6}.ic.g{background:#E3EEDF}.ic.i{background:#E9E7E6}
-.flags{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.flags span{background:#fff;border:1px solid #ece9e6;border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px}
-.mk{background:var(--ink);color:#fff;border-radius:32px;padding:64px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.mk h2{color:#fff}
-.mk .sub{color:#c9c5c3;margin-bottom:28px}
-.badge{display:inline-block;background:var(--amber);color:var(--ink);font-weight:800;font-size:12px;padding:6px 12px;border-radius:999px;margin-bottom:18px;letter-spacing:.06em}
-.mk ul{list-style:none;display:grid;gap:14px}
-.mk li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;font-weight:500}
-.mk li b{color:var(--amber)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
-.step{padding:28px;border-left:4px solid var(--orange);background:#fff;border-radius:0 18px 18px 0}
-.step::before{counter-increment:s;content:"0" counter(s);font-weight:900;color:var(--orange);font-size:28px;display:block;margin-bottom:6px}
+svg{display:block}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:-.02em}
+.logo svg{width:32px;height:32px}
+.menu{display:flex;gap:26px;list-style:none;font-weight:500;font-size:15px}
+.menu a{padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--orange)}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;border-radius:10px}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto;transition:transform .2s,opacity .2s}
+.nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15.5px;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s,color .15s}
+.btn:active{transform:scale(.98)}
+.btn-o{background:var(--orange);color:#fff}
+.btn-o:hover{background:#e54303}
+.btn-line{border-color:var(--ink);color:var(--ink);background:#fff}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#000}
+.btn-sm{min-height:42px;padding:0 18px;font-size:14px}
+.wa{width:18px;height:18px;flex-shrink:0}
+.hero{padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--green);background:#EAF1E6;padding:7px 14px;border-radius:999px;margin-bottom:24px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+h1{font-size:clamp(40px,6.2vw,74px);line-height:1;letter-spacing:-.045em;font-weight:900;margin-bottom:24px;max-width:13ch}
+.lead{font-size:clamp(17px,1.6vw,19.5px);color:var(--muted);max-width:52ch;margin-bottom:32px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.facts div{font-size:14px;color:var(--muted)}
+.facts b{display:block;font-size:26px;font-weight:900;color:var(--ink);letter-spacing:-.03em}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;aspect-ratio:1;max-width:460px;width:100%;justify-self:end}
+.mosaic span{border-radius:4px;animation:pop .5s cubic-bezier(.2,.9,.3,1.3) both}
+.t-ink{background:var(--ink)}.t-or{background:var(--orange)}.t-am{background:var(--amber)}.t-gr{background:var(--green)}.t-sd{background:var(--sand)}
+.c{border-radius:50%!important}
+.tri-gr{background:linear-gradient(135deg,var(--green) 50%,transparent 50%)}
+.tri-or{background:linear-gradient(315deg,var(--orange) 50%,transparent 50%)}
+.tri-ink{background:linear-gradient(45deg,var(--ink) 50%,transparent 50%)}
+.ring{background:radial-gradient(circle,#fff 30%,var(--orange) 31%);border-radius:50%!important}
+.half{background:linear-gradient(to bottom,var(--amber) 50%,var(--sand) 50%);border-radius:999px 999px 4px 4px!important}
+.navctas{display:flex;gap:8px}
+.clubband{background:var(--ink);color:#fff;padding:96px 0 80px}
+.clubband h2{color:#fff;max-width:18ch}
+.clubband .sub{color:#CFCAC7}
+.cb-top{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.clubband .mosaic{justify-self:end;max-width:380px}
+.tri-sd{background:linear-gradient(45deg,var(--sand) 50%,transparent 50%)}
+.kicker-dark{background:rgba(255,255,255,.08);color:#9ED08A}
+.kicker-dark i{background:#9ED08A}
+.facts-dark div{color:#CFCAC7}.facts-dark b{color:#fff}
+.clubband .flags{margin-top:48px}
+.clubband .flags span{background:transparent;border-color:rgba(255,255,255,.18);color:#fff}
+.reel{position:relative;justify-self:end;width:100%;max-width:340px;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:var(--ink);box-shadow:0 30px 60px rgba(37,35,36,.25),0 0 0 8px #fff,0 0 0 9px var(--line)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel-alt{display:none!important}
+.reel.nofile{background:#fff}.reel.nofile video{display:none}.reel.nofile .reel-alt{display:grid!important;position:absolute;left:22px;right:22px;width:auto;top:50%;transform:translateY(-55%);gap:8px;max-width:none}
+.reel-cta{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);opacity:0;z-index:60;background:var(--ink);color:#fff;padding:14px 20px;border-radius:16px;font-size:15px;font-weight:600;width:max-content;max-width:calc(100% - 32px);text-align:center;transition:opacity .2s,transform .2s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.dm-note{font-size:13.5px;color:var(--muted);text-align:center;margin-top:10px}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+section{padding:96px 0}
+.sand{background:var(--sand)}
+h2{font-size:clamp(30px,4.2vw,48px);letter-spacing:-.035em;line-height:1.05;font-weight:900;margin-bottom:16px;max-width:20ch}
+.sub{color:var(--muted);font-size:18px;max-width:58ch;margin-bottom:44px}
+.countries{padding:28px 0;border-block:1px solid var(--line)}
+.countries .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.countries p{font-weight:700;font-size:14px;white-space:nowrap}
+.flags{display:flex;flex-wrap:wrap;gap:8px}
+.flags span{font-size:14px;font-weight:500;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 48px}
+.benefit{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.benefit .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:21px}
+.benefit h3{font-size:18px;margin-bottom:4px;letter-spacing:-.01em}
+.benefit p{color:var(--muted);font-size:15.5px}
+.ic.o{background:#FFE5D8}.ic.a{background:#FFEED3}.ic.g{background:#E3EEDF}
+.finder{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap;margin-bottom:30px}
+.finder p{font-weight:800;font-size:16px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button,.cur button{font-family:inherit;font-size:14.5px;font-weight:600;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer;min-height:42px;transition:background .15s,border-color .15s,color .15s}
+.seg button:hover{border-color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.cur{margin-left:auto;display:flex;background:var(--sand);border-radius:999px;padding:4px}
+.cur button{border:0;background:transparent;min-height:36px;padding:6px 14px}
+.cur button[aria-pressed="true"]{background:#fff;box-shadow:0 1px 3px rgba(37,35,36,.15)}
+.kits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
+.kit{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:30px 24px 24px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s,box-shadow .2s,opacity .2s}
+.kit.star{border-color:var(--orange)}
+.kit.match{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink);transform:translateY(-4px)}
+.kits.filtering .kit:not(.match){opacity:.5}
+.badge{position:absolute;top:-13px;left:22px;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--orange);color:#fff}
+.who{font-size:14px;font-weight:600;color:var(--green);margin-bottom:6px}
+.kit h3{font-size:22px;letter-spacing:-.02em;line-height:1.15;margin-bottom:10px}
+.kit .desc{color:var(--muted);font-size:15px;margin-bottom:20px;min-height:4.6em}
+.price{font-size:40px;font-weight:900;letter-spacing:-.04em;line-height:1}
+.xof .kit .price{font-size:31px;white-space:nowrap}
+.alt{font-size:13.5px;color:var(--muted);margin:6px 0 20px}
+.kit ul{list-style:none;display:grid;gap:9px;margin-bottom:24px;flex:1;align-content:start}
+.kit li{padding-left:26px;position:relative;font-size:14.5px;line-height:1.45}
+.kit li::before{content:"";position:absolute;left:0;top:2px;width:17px;height:17px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E") center/17px no-repeat}
+.kit .btn{width:100%}
+.pack{margin-top:18px;background:var(--ink);color:#fff;border-radius:var(--r);padding:30px 34px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+.pack .who{color:var(--amber)}
+.pack h3{font-size:24px;letter-spacing:-.02em;margin-bottom:6px}
+.pack p{color:#CFCAC7;max-width:56ch}
+.pack .buy{text-align:right}
+.pack .alt{color:#CFCAC7;margin-bottom:14px}
+.pack s{font-size:18px;color:#9C9694;font-weight:600;margin-right:10px;letter-spacing:0}
+.pack .price{white-space:nowrap}
+.trust{display:flex;gap:10px 28px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--muted)}
+.trust b{color:var(--ink);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border-radius:var(--r);padding:28px;border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;margin-bottom:16px}
 .step h3{font-size:19px;margin-bottom:6px}
-.step p{color:var(--muted);font-size:15px}
+.step p{color:var(--muted);font-size:15.5px}
+.sand .step{border-color:transparent}
+.aff{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:var(--amber);border-radius:28px;padding:48px}
+.aff h2{margin-bottom:12px}
+.aff p{font-size:17px;max-width:50ch}
+.rates{display:grid;gap:10px}
+.rates div{display:flex;justify-content:space-between;gap:12px;background:rgba(255,255,255,.55);border-radius:14px;padding:13px 18px;font-weight:600}
+.rates b{font-weight:900;white-space:nowrap}
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:11px;height:11px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+details p{color:var(--muted);padding:0 0 22px;max-width:62ch}
+.mk{background:var(--ink);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.mk h2{color:#fff}
+.mk .sub{color:#CFCAC7;margin-bottom:28px}
+.soon{display:inline-block;background:var(--amber);color:var(--ink);font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.mk ul{list-style:none;display:grid;gap:12px}
+.mk li{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
+.mk li b{color:var(--amber)}
 .final{text-align:center}
-.final h2{margin:0 auto 16px}
-.final .sub{margin:0 auto 34px}
-footer{border-top:1px solid #eee;padding:36px 0;font-size:14px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
-footer .soc{display:flex;gap:18px;font-weight:600;color:var(--ink)}
-footer .soc a:hover{color:var(--orange)}
-@media (max-width:860px){nav ul{display:none}.hero .wrap,.mk{grid-template-columns:1fr}.hero-art{max-width:280px;margin:0 auto}.grid,.steps{grid-template-columns:1fr}.mk{padding:40px 26px}section{padding:64px 0}}
-.shop{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.prod{background:#fff;border:1px solid #ece9e6;border-radius:26px;padding:36px;display:flex;flex-direction:column}
-.prod.feat{border:2px solid var(--orange);box-shadow:0 18px 40px rgba(254,76,6,.12)}
-.prod .pill{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;padding:6px 12px;border-radius:999px;margin-bottom:18px}
-.pill.o{background:#FFE7DC;color:var(--orange)}.pill.g{background:#E3EEDF;color:var(--green)}
-.prod h3{font-size:26px;letter-spacing:-.02em;margin-bottom:8px}
-.prod .desc{color:var(--muted);margin-bottom:20px}
-.price{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}
-.price small{font-size:16px;font-weight:600;color:var(--muted);letter-spacing:0}
-.fcfa{color:var(--muted);font-size:14px;margin:6px 0 22px}
-.prod ul{list-style:none;display:grid;gap:10px;margin-bottom:28px;flex:1}
-.prod li{padding-left:28px;position:relative;font-size:15.5px}
-.prod li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;display:grid;place-items:center;font-weight:800}
-.prod .btn{justify-content:center}
-.paynote{margin-top:22px;text-align:center;color:var(--muted);font-size:14px}
-.affil{margin-top:28px;background:var(--amber);border-radius:22px;padding:26px 30px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-.affil b{font-size:20px;display:block}
-.affil .btn{background:var(--ink);color:#fff}
-@media (max-width:860px){.shop{grid-template-columns:1fr}.prod{padding:28px}}
-.shop{grid-template-columns:repeat(4,1fr);gap:18px}.shop .prod{padding:28px}.shop .price{font-size:34px}.shop .prod h3{font-size:22px}
-@media (max-width:1100px){.shop{grid-template-columns:repeat(2,1fr)}}
-.prod.bundle{margin-top:24px;flex-direction:row;justify-content:space-between;align-items:center;gap:30px;background:var(--ink);color:#fff;border:none}
-.prod.bundle .desc{color:#c9c5c3;margin-bottom:0;max-width:560px}
-.prod.bundle .fcfa{color:#c9c5c3}
-.prod.bundle s{color:#c9c5c3}
-.bundle-buy{text-align:right;flex-shrink:0}
-@media (max-width:860px){.shop{grid-template-columns:1fr}.prod.bundle{flex-direction:column;align-items:flex-start}.bundle-buy{text-align:left}}
+.final h2,.final .sub{margin-left:auto;margin-right:auto}
+.final .ctas{justify-content:center}
+footer{border-top:1px solid var(--line);padding:40px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;align-items:center}
+footer nav{display:flex;gap:20px;flex-wrap:wrap;font-weight:600;color:var(--ink)}
+footer nav a:hover{color:var(--orange)}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 10px 30px rgba(37,35,36,.18);transform:translateY(140%);transition:transform .25s}
+.bar.show{transform:none}
+.bar .btn{flex:1;min-height:46px;font-size:14.5px;padding:0 12px}
+@media (max-width:1080px){.kits{grid-template-columns:repeat(2,1fr)}.kit .desc{min-height:0}}
+@media (max-width:900px){
+.menu,.navctas{display:none}
+.cb-top{grid-template-columns:1fr;gap:36px}
+.clubband{padding:68px 0 60px}
+.clubband .mosaic{justify-self:start;max-width:260px;animation:none}
+.burger{display:block}
+.nav.open .menu{display:flex;flex-direction:column;gap:0;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:4px 22px 18px}
+.nav.open .menu a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+.hero{padding:36px 0 52px}
+.hero .wrap,.mk,.aff,.faq,.pack{grid-template-columns:1fr}
+.hero .wrap{gap:32px}
+.reel{justify-self:center;max-width:210px;order:-1}
+.benefits,.steps{grid-template-columns:1fr;gap:28px}
+section{padding:68px 0}
+.mk,.aff{padding:34px 24px}
+.pack{padding:26px 24px}.pack .buy{text-align:left}
+.cur{margin-left:0}
+.bar{display:flex}
+footer{padding-bottom:96px}
+}
+@media (max-width:560px){.pack .price{font-size:32px}.kits{grid-template-columns:1fr}.facts{gap:24px}.finder{padding:18px}.finder p{width:100%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav>
+<a class="skip" href="#kits">Aller aux kits IA</a>
+<header class="nav" id="nav">
 <div class="wrap">
-<a href="#" class="logo" aria-label="Tecunda">
+<a href="#" class="logo" aria-label="Tecunda, accueil">
 <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="22" height="7" fill="#252324"/><rect x="9.5" y="2" width="7" height="22" fill="#252324"/><circle cx="27" cy="27" r="11" fill="#FE4C06"/><circle cx="27" cy="27" r="5" fill="#fff"/><polygon points="26,2 38,2 38,14" fill="#3A6F2B"/></svg>
-Tecunda<sup>®</sup>
+Tecunda
 </a>
-<ul>
+<ul class="menu" id="menu">
+<li><a href="#kits">Kits IA</a></li>
 <li><a href="#club">Le club</a></li>
-<li><a href="#avantages">Avantages</a></li>
-<li><a href="#boutique">Kits IA</a></li>
+<li><a href="#commander">Commander</a></li>
+<li><a href="#faq">Questions</a></li>
 <li><a href="#marketplace">Marketplace</a></li>
-<li><a href="#rejoindre">Rejoindre</a></li>
 </ul>
-<a class="btn btn-primary btn-sm" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club</a>
-</div>
-</nav>
-<header class="hero">
-<div class="wrap">
-<div>
-<span class="tag">● Club d'affaires · Afrique de l'Ouest</span>
-<h1>Un <em>nouveau pays</em> pour les entrepreneurs africains.</h1>
-<p class="lead">Tecunda réunit entrepreneurs, créateurs, freelances et investisseurs qui font avancer le continent. Pas de frontières : juste un réseau où on se trouve des clients, des partenaires et des opportunités.</p>
-<div class="cta-row">
-<a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre gratuitement sur WhatsApp →</a>
-<a class="btn btn-ghost" href="#boutique">Voir les kits IA</a>
-</div>
-<div class="proof">
-<div><b>160+</b>membres</div>
-<div><b>10</b>pays visés</div>
-<div><b>2027</b>lancement de la marketplace</div>
-</div>
-</div>
-<div class="hero-art" aria-hidden="true"><div class="shape s1"></div><div class="shape s2"></div><div class="shape s3"></div><div class="shape s4"></div></div>
+<div class="navctas"><a class="btn btn-line btn-sm" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club</a><a class="btn btn-o btn-sm" href="#kits">Choisir mon kit</a></div>
+<button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </div>
 </header>
-<section class="alt" id="club">
+<main>
+<section class="hero">
 <div class="wrap">
-<p class="eyebrow">Le club</p>
-<h2>Né du terrain : de l'apport d'affaires entre l'Afrique et l'Europe.</h2>
-<p class="sub">Tecunda est parti d'un constat simple : les meilleures affaires se font par la mise en relation. Le club donne à chaque membre un accès direct à un réseau qualifié, du Sénégal au Ghana.</p>
+<div>
+<span class="kicker"><i></i>Nouveau : les Kits IA Tecunda</span>
+<h1>Passe à l'IA avec un kit fait pour toi.</h1>
+<p class="lead">Étudiant, e-commerçant, entrepreneur ou déjà expert : choisis ton kit, écris-nous sur Instagram et commence tout de suite. Des auto-formations pensées pour l'Afrique de l'Ouest et la diaspora.</p>
+<div class="ctas">
+<a class="btn btn-o" href="#kits">Choisir mon kit</a>
+<a class="btn btn-line" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club gratuitement</a>
+</div>
+<div class="facts">
+<div><b>4</b>kits, du débutant à l'expert</div>
+<div><b>dès 15 €</b>un seul achat</div>
+<div><b>160+</b>membres dans <a href="#club" style="text-decoration:underline;text-underline-offset:3px">le club</a></div>
+</div>
+</div>
+<div class="reel">
+<video autoplay muted loop playsinline preload="auto" aria-label="Vidéo de présentation des quatre Kits IA Tecunda"><source src="kits-ia.mp4" type="video/mp4" onerror="this.parentNode.parentNode.classList.add('nofile')"></video>
+<div class="mosaic reel-alt" aria-hidden="true"><span class="t-ink"></span><span class="t-ink"></span><span class="tri-gr"></span><span class="t-sd c"></span><span class="t-sd"></span><span class="t-ink"></span><span class="t-am c"></span><span class="tri-or"></span><span class="half"></span><span class="t-ink"></span><span class="ring"></span><span class="t-or"></span><span class="t-gr c"></span><span class="tri-ink"></span><span class="t-or"></span><span class="t-or c"></span></div>
+<a class="reel-cta" href="#kits">Voir les 4 kits</a>
+</div>
+</div>
+</section>
+<section class="sand" id="kits">
+<div class="wrap">
+<h2>Un kit IA pour chaque profil.</h2>
+<p class="sub">Clique sur « Commander ce kit » : ton message est déjà prêt, tu n'as plus qu'à le coller dans nos DM Instagram. Mises à jour tous les 3 mois incluses.</p>
+<div class="finder">
+<p id="finder-label">Je suis :</p>
+<div class="seg" role="group" aria-labelledby="finder-label">
+<button type="button" data-pick="etudiant" aria-pressed="false">Étudiant</button>
+<button type="button" data-pick="ecom" aria-pressed="false">E-commerçant</button>
+<button type="button" data-pick="entrepreneur" aria-pressed="false">Entrepreneur</button>
+<button type="button" data-pick="expert" aria-pressed="false">Déjà à l'aise avec l'IA</button>
+</div>
+<div class="cur" role="group" aria-label="Devise">
+<button type="button" data-cur="eur" aria-pressed="true">€</button>
+<button type="button" data-cur="xof" aria-pressed="false">FCFA</button>
+</div>
+</div>
+<div class="kits" id="kitlist">
+<article class="kit" data-kit="etudiant">
+<p class="who">Étudiants et jeunes diplômés</p>
+<h3>Kit IA Étudiant</h3>
+<p class="desc">Réussir tes études et décrocher ton premier stage ou ton premier job avec l'IA.</p>
+<div class="price" data-eur="15 €" data-xof="10 000 FCFA">15 €</div>
+<p class="alt" data-eur="soit environ 10 000 FCFA" data-xof="soit environ 15 €">soit environ 10 000 FCFA</p>
+<ul><li>Réviser, résumer et préparer tes examens</li><li>Mémoires, exposés et dossiers mieux écrits</li><li>CV, lettre de motivation et entretiens</li><li>Annexe prête à insérer dans Claude</li></ul>
+<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit IA Étudiant (15 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-etudiant" target="_blank" rel="noopener">Commander ce kit</a>
+</article>
+<article class="kit" data-kit="ecom">
+<span class="badge">Nouveau</span>
+<p class="who">Vendeurs en ligne</p>
+<h3>Kit IA E-commerce</h3>
+<p class="desc">Vendre plus sur WhatsApp, Instagram, TikTok ou ta boutique en ligne.</p>
+<div class="price" data-eur="39 €" data-xof="25 000 FCFA">39 €</div>
+<p class="alt" data-eur="soit environ 25 000 FCFA" data-xof="soit environ 39 €">soit environ 25 000 FCFA</p>
+<ul><li>Fiches produits qui donnent envie d'acheter</li><li>Posts, visuels et scripts pour tes réseaux</li><li>Réponses clients, relances et suivi des commandes</li><li>Prix, promos et idées de nouveaux produits</li></ul>
+<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit IA E-commerce (39 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-ecommerce" target="_blank" rel="noopener">Commander ce kit</a>
+</article>
+<article class="kit star" data-kit="entrepreneur">
+<span class="badge">Le plus choisi</span>
+<p class="who">Dirigeants et indépendants</p>
+<h3>Kit IA Entrepreneur</h3>
+<p class="desc">Piloter ton business avec Claude et gagner des heures chaque semaine.</p>
+<div class="price" data-eur="49 €" data-xof="35 000 FCFA">49 €</div>
+<p class="alt" data-eur="soit environ 35 000 FCFA" data-xof="soit environ 49 €">soit environ 35 000 FCFA</p>
+<ul><li>Guide pas à pas pour utiliser Claude au quotidien</li><li>Annexe prête à insérer dans Claude</li><li>Cas pratiques : ventes, organisation, rédaction</li><li>Mises à jour tous les 3 mois</li></ul>
+<a class="btn btn-o order" data-msg="Bonjour Tecunda ! Je veux le Kit IA Entrepreneur (49 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-entrepreneur" target="_blank" rel="noopener">Commander ce kit</a>
+</article>
+<article class="kit" data-kit="expert">
+<p class="who">Utilisateurs avancés</p>
+<h3>Kit IA Expert</h3>
+<p class="desc">Tu utilises déjà l'IA ? Fais-la travailler à ta place.</p>
+<div class="price" data-eur="119 €" data-xof="75 000 FCFA">119 €</div>
+<p class="alt" data-eur="soit environ 75 000 FCFA" data-xof="soit environ 119 €">soit environ 75 000 FCFA</p>
+<ul><li>Projets et skills Claude prêts à installer</li><li>Connecteurs : Gmail, Drive, Notion…</li><li>Prospection automatisée dans ton navigateur</li><li>Workflows complets à copier</li></ul>
+<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit IA Expert (119 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-expert" target="_blank" rel="noopener">Commander ce kit</a>
+</article>
+</div>
+<div class="pack">
+<div>
+<p class="who">Pack Business, 30 % d'économie</p>
+<h3>E-commerce + Entrepreneur + Expert</h3>
+<p>Les trois kits pour vendre, piloter ton business et automatiser, du premier pas jusqu'au niveau expert.</p>
+</div>
+<div class="buy">
+<div class="price"><s data-eur="207 €" data-xof="135 000">207 €</s><span data-eur="145 €" data-xof="95 000 FCFA">145 €</span></div>
+<p class="alt" data-eur="soit environ 95 000 FCFA" data-xof="soit environ 145 €">soit environ 95 000 FCFA</p>
+<a class="btn btn-o order" data-msg="Bonjour Tecunda ! Je veux le Pack Business (E-commerce + Entrepreneur + Expert, 145 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=pack-business" target="_blank" rel="noopener">Prendre le pack</a>
+</div>
+</div>
+<div class="trust">
+<span>📩 <b>Commande en DM</b> sur Instagram</span>
+<span>🔁 <b>Mises à jour</b> tous les 3 mois</span>
+<span>✅ <b>Un seul achat</b>, sans abonnement</span>
+</div>
+</div>
+</section>
+<section class="clubband" id="club">
+<div class="wrap">
+<div class="cb-top">
+<div>
+<span class="kicker kicker-dark"><i></i>Gratuit · sur WhatsApp</span>
+<h2>Le Tecunda Business Club : le réseau des entrepreneurs d'Afrique de l'Ouest.</h2>
+<p class="sub">Des clients, des partenaires et des opportunités, du Sénégal au Ghana et jusqu'à la diaspora. Chaque membre est présenté, classé par secteur et mis en relation avec les bonnes personnes.</p>
+<div class="ctas">
+<a class="btn btn-o" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>Rejoindre le club gratuitement</a>
+</div>
+<div class="facts facts-dark">
+<div><b>160+</b>membres</div>
+<div><b>11</b>pays et la diaspora</div>
+<div><b>Chaque lundi</b>annuaire mis à jour</div>
+</div>
+</div>
+<div class="mosaic" aria-hidden="true">
+<span class="t-or"></span><span class="t-am c"></span><span class="tri-gr"></span><span class="t-sd c"></span>
+<span class="t-sd"></span><span class="ring"></span><span class="t-or c"></span><span class="tri-or"></span>
+<span class="half"></span><span class="t-sd"></span><span class="t-gr c"></span><span class="t-am"></span>
+<span class="t-gr c"></span><span class="tri-sd"></span><span class="t-or"></span><span class="t-sd c"></span>
+</div>
+</div>
 <div class="flags"><span>🇸🇳 Sénégal</span><span>🇨🇮 Côte d'Ivoire</span><span>🇲🇱 Mali</span><span>🇬🇳 Guinée</span><span>🇧🇫 Burkina Faso</span><span>🇧🇯 Bénin</span><span>🇹🇬 Togo</span><span>🇳🇪 Niger</span><span>🇲🇷 Mauritanie</span><span>🇬🇭 Ghana</span><span>🌍 Diaspora</span></div>
 </div>
 </section>
-<section id="avantages">
+<section>
 <div class="wrap">
-<p class="eyebrow">Ce que tu y gagnes</p>
-<h2>Plus qu'un groupe WhatsApp : un club qui travaille pour toi.</h2>
-<p class="sub">Chaque membre est présenté, classé par secteur et visible des autres. L'objectif : que tu repartes avec des contacts utiles, pas des notifications.</p>
-<div class="grid">
-<div class="card"><div class="ic o">🤝</div><h3>Mises en relation</h3><p>On te connecte aux bons interlocuteurs : clients, fournisseurs, partenaires, investisseurs.</p></div>
-<div class="card"><div class="ic a">📇</div><h3>Annuaire des membres</h3><p>Un annuaire classé par secteur, mis à jour chaque lundi, pour savoir qui fait quoi dans le club.</p></div>
-<div class="card"><div class="ic g">📈</div><h3>Contenu business</h3><p>Décryptages de l'économie africaine, mobile money, IA : avec Teku, notre robot, sur TikTok et Instagram.</p></div>
-<div class="card"><div class="ic i">🎤</div><h3>Événements</h3><p>Rencontres, lives et sessions thématiques pour échanger avec d'autres entrepreneurs.</p></div>
-<div class="card"><div class="ic o">🧠</div><h3>Outils &amp; IA</h3><p>Des méthodes concrètes pour vendre, prospecter et gagner du temps avec l'intelligence artificielle.</p></div>
-<div class="card"><div class="ic a">🚀</div><h3>Accès prioritaire</h3><p>Les membres du club seront les premiers vendeurs sur la marketplace Tecunda.</p></div>
+<h2>Ce que le club t'apporte.</h2>
+<p class="sub">Tecunda est né de l'apport d'affaires entre l'Afrique et l'Europe : un réseau qui te ramène des affaires, pas des notifications.</p>
+<div class="benefits">
+<div class="benefit"><div class="ic o" aria-hidden="true">🤝</div><div><h3>Mises en relation</h3><p>Clients, fournisseurs, partenaires, investisseurs : on te connecte aux bons interlocuteurs.</p></div></div>
+<div class="benefit"><div class="ic a" aria-hidden="true">📇</div><div><h3>Annuaire des membres</h3><p>Qui fait quoi, dans quel pays, classé par secteur et mis à jour chaque lundi.</p></div></div>
+<div class="benefit"><div class="ic g" aria-hidden="true">📈</div><div><h3>Contenu business</h3><p>Économie africaine, mobile money et IA décryptés par Teku, notre robot, sur TikTok et Instagram.</p></div></div>
+<div class="benefit"><div class="ic g" aria-hidden="true">🎤</div><div><h3>Événements</h3><p>Lives, rencontres et sessions thématiques pour échanger avec d'autres entrepreneurs.</p></div></div>
+<div class="benefit"><div class="ic o" aria-hidden="true">🧠</div><div><h3>Outils et IA</h3><p>Des méthodes concrètes pour vendre, prospecter et gagner du temps avec l'intelligence artificielle.</p></div></div>
+<div class="benefit"><div class="ic a" aria-hidden="true">🚀</div><div><h3>Accès prioritaire</h3><p>Les membres seront les premiers vendeurs sur la marketplace Tecunda.</p></div></div>
+</div>
+<div class="ctas" style="margin-top:44px"><a class="btn btn-o" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club gratuitement</a></div>
+</div>
+</section>
+
+<section id="commander">
+<div class="wrap">
+<h2>Commander se fait en DM Instagram.</h2>
+<p class="sub">Pas de formulaire à remplir : un clic, et on sait tout de suite quel kit tu veux.</p>
+<div class="steps">
+<div class="step"><h3>Choisis ton kit</h3><p>Clique sur « Commander ce kit » : ton message est copié automatiquement et nos DM Instagram s'ouvrent.</p></div>
+<div class="step"><h3>Colle et envoie</h3><p>Colle le message dans la conversation et envoie-le. On sait directement quel kit t'intéresse.</p></div>
+<div class="step"><h3>Reçois ton kit</h3><p>On te répond en DM avec toutes les infos, puis tu reçois ton kit et son mode d'emploi.</p></div>
 </div>
 </div>
 </section>
-<section class="alt" id="boutique">
+<section class="sand" id="affiliation">
 <div class="wrap">
-<p class="eyebrow">Kits IA</p>
-<h2>Les kits IA Tecunda pour passer à l'action.</h2>
-<p class="sub">Un kit pour chaque profil : étudiant, e-commerçant, entrepreneur ou expert de l'IA. Pensés pour l'Afrique de l'Ouest et la diaspora. Un paiement unique, des mises à jour tous les 3 mois.</p>
-<div class="shop">
-<div class="prod">
-<span class="pill g">ÉTUDIANTS</span>
-<h3>Kit IA Étudiant</h3>
-<p class="desc">L'IA pour réussir tes études et décrocher ton premier stage ou ton premier job.</p>
-<div class="price">15 €</div>
-<div class="fcfa">≈ 10 000 FCFA · paiement unique</div>
-<ul><li>Réviser, résumer et préparer tes examens</li><li>Mémoires, exposés et dossiers mieux écrits</li><li>CV, lettre de motivation et entretiens</li><li>Annexe prête à insérer dans Claude</li></ul>
-<a class="btn btn-ghost" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Commander →</a>
-</div>
-
-<div class="prod">
-<span class="pill o">NOUVEAU</span>
-<h3>Kit IA E-commerce</h3>
-<p class="desc">Vends plus en ligne : WhatsApp, Instagram, TikTok ou boutique en ligne, l'IA t'aide à chaque étape.</p>
-<div class="price">39 €</div>
-<div class="fcfa">≈ 25 000 FCFA · paiement unique</div>
-<ul><li>Fiches produits et descriptions qui donnent envie</li><li>Posts, visuels et scripts pour tes réseaux</li><li>Réponses clients, relances et gestion des commandes</li><li>Prix, promos et idées de nouveaux produits</li></ul>
-<a class="btn btn-ghost" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Commander →</a>
-</div>
-
-<div class="prod feat">
-<span class="pill o">LE PLUS VENDU</span>
-<h3>Kit IA Entrepreneur</h3>
-<p class="desc">Maîtrise Claude, l'assistant IA, pour piloter ton business et gagner des heures chaque semaine.</p>
-<div class="price">49 €</div>
-<div class="fcfa">≈ 35 000 FCFA · paiement unique</div>
-<ul><li>Guide pas à pas pour utiliser Claude au quotidien</li><li>Annexe prête à insérer dans Claude</li><li>Cas pratiques : ventes, organisation, rédaction</li><li>Mises à jour tous les 3 mois incluses</li></ul>
-<a class="btn btn-primary" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Commander →</a>
-</div>
-
-<div class="prod">
-<span class="pill g">NIVEAU AVANCÉ</span>
-<h3>Kit IA Expert</h3>
-<p class="desc">Tu utilises déjà l'IA ? Passe au niveau supérieur : fais-la travailler à ta place.</p>
-<div class="price">119 €</div>
-<div class="fcfa">≈ 75 000 FCFA · paiement unique</div>
-<ul><li>Projets et skills Claude prêts à installer</li><li>Connecteurs : Gmail, Drive, Notion…</li><li>Prospection automatisée dans ton navigateur</li><li>Workflows complets à copier</li></ul>
-<a class="btn btn-ghost" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Commander →</a>
-</div>
-
-</div>
-<div class="prod bundle">
+<div class="aff">
 <div>
-<span class="pill o">PACK BUSINESS · -30 %</span>
-<h3>E-commerce + Entrepreneur + Expert</h3>
-<p class="desc">Les trois kits pour vendre, piloter ton business et automatiser avec l'IA, du premier pas jusqu'au niveau expert.</p>
+<h2>Recommande les kits, gagne de l'argent.</h2>
+<p>Tu connais des étudiants, des commerçants ou des dirigeants ? Deviens affilié Tecunda : environ 20 % du prix pour chaque kit vendu grâce à toi.</p>
+<div class="ctas" style="margin-top:24px"><a class="btn btn-dark order" data-msg="Bonjour Tecunda ! Je veux devenir affilié des Kits IA. Comment ça marche ?" href="https://ig.me/m/tec.unda?ref=affiliation" target="_blank" rel="noopener">Devenir affilié</a></div>
 </div>
-<div class="bundle-buy">
-<div class="price"><small><s>207 €</s> </small>145 €</div>
-<div class="fcfa">≈ 95 000 FCFA · paiement unique</div>
-<a class="btn btn-primary" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Prendre le pack →</a>
+<div class="rates" aria-label="Commission par kit">
+<div><span>Kit Étudiant</span><b>2 000 FCFA</b></div>
+<div><span>Kit E-commerce</span><b>5 000 FCFA</b></div>
+<div><span>Kit Entrepreneur</span><b>6 500 FCFA</b></div>
+<div><span>Kit Expert</span><b>15 000 FCFA</b></div>
 </div>
 </div>
-<p class="paynote">Clique sur le bouton et écris-nous le nom du kit choisi : tu reçois les instructions de paiement (Wave, Orange Money, Ecobank) en message privé.</p>
-<div class="affil">
-<div><b>Deviens affilié des kits Tecunda</b>Gagne jusqu'à 15 000 FCFA par kit vendu (environ 20 % du prix), payés par Wave, Orange Money ou Ecobank.</div>
-<a class="btn" href="https://ig.me/m/tec.unda" target="_blank" rel="noopener">Devenir affilié</a>
+</div>
+</section>
+<section id="faq">
+<div class="wrap faq">
+<div>
+<h2>Tes questions, nos réponses.</h2>
+<p class="sub">Une autre question ? Écris-nous sur Instagram.</p>
+<a class="btn btn-line" href="https://ig.me/m/tec.unda?ref=question" target="_blank" rel="noopener">Poser ma question</a>
+</div>
+<div>
+<details><summary>Quel kit choisir ?</summary><p>Utilise le sélecteur « Je suis » plus haut. En résumé : Étudiant pour les études et la recherche d'emploi, E-commerce si tu vends en ligne, Entrepreneur si tu diriges une activité, Expert si tu utilises déjà l'IA tous les jours.</p></details>
+<details><summary>Comment je commande ?</summary><p>Clique sur « Commander ce kit » : le message est copié, nos DM Instagram s'ouvrent, tu le colles et tu l'envoies. On te répond avec toutes les infos.</p></details>
+<details><summary>Faut-il payer un abonnement à Claude ?</summary><p>Les kits Étudiant, E-commerce et Entrepreneur fonctionnent avec la version gratuite de Claude. Certaines fonctions du Kit Expert, comme les connecteurs ou l'automatisation dans le navigateur, peuvent demander un abonnement Claude payant.</p></details>
+<details><summary>C'est un abonnement ?</summary><p>Non. Un seul achat, et les mises à jour du kit tous les 3 mois sont incluses.</p></details>
+<details><summary>Y a-t-il un accompagnement ?</summary><p>Les kits sont des auto-formations complètes : tout est expliqué pas à pas pour que tu avances seul, à ton rythme.</p></details>
+<details><summary>Je n'ai jamais utilisé l'IA, c'est pour moi ?</summary><p>Oui. Les kits Étudiant, E-commerce et Entrepreneur partent de zéro. Seul le Kit Expert suppose que tu utilises déjà l'IA.</p></details>
 </div>
 </div>
 </section>
@@ -235,10 +408,10 @@ Tecunda<sup>®</sup>
 <div class="wrap">
 <div class="mk">
 <div>
-<span class="badge">BIENTÔT · 2027</span>
+<span class="soon">Ouverture en 2027</span>
 <h2>La marketplace B2B africaine.</h2>
-<p class="sub">Le « Fiverr africain » : publie ton service ou ton produit digital, trouve des clients sur tout le continent, et sois payé directement sur la plateforme.</p>
-<a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Réserver ma place de vendeur</a>
+<p class="sub">Publie ton service ou ton produit digital, trouve des clients sur tout le continent et sois payé directement sur la plateforme.</p>
+<a class="btn btn-o" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Réserver ma place de vendeur</a>
 </div>
 <ul>
 <li><b>Gratuit</b> pour publier ton annonce au lancement</li>
@@ -248,35 +421,77 @@ Tecunda<sup>®</sup>
 </div>
 </div>
 </section>
-<section id="rejoindre">
+<section class="sand" id="rejoindre">
 <div class="wrap">
-<p class="eyebrow">Comment ça marche</p>
-<h2>Trois étapes pour entrer dans le club.</h2>
-<p class="sub">C'est gratuit et ça prend deux minutes.</p>
+<h2>Entrer dans le club, c'est gratuit.</h2>
+<p class="sub">Deux minutes suffisent.</p>
 <div class="steps">
 <div class="step"><h3>Rejoins la communauté</h3><p>Clique sur le lien WhatsApp et entre dans le Tecunda Business Club.</p></div>
-<div class="step"><h3>Présente-toi</h3><p>Ton nom, ton pays, ton secteur, ce que tu cherches. Tu entres dans l'annuaire.</p></div>
-<div class="step"><h3>Fais des affaires</h3><p>Échange, propose tes services, et laisse le réseau te mettre en relation.</p></div>
+<div class="step"><h3>Présente-toi</h3><p>Ton nom, ton pays, ton secteur et ce que tu cherches : tu entres dans l'annuaire.</p></div>
+<div class="step"><h3>Fais des affaires</h3><p>Échange, propose tes services et laisse le réseau te mettre en relation.</p></div>
 </div>
 </div>
 </section>
-<section class="alt final">
+<section class="final">
 <div class="wrap">
 <h2>L'Afrique qui entreprend t'attend.</h2>
 <p class="sub">Rejoins les entrepreneurs qui construisent le continent de demain.</p>
-<a class="btn btn-primary" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le Tecunda Business Club →</a>
+<div class="ctas">
+<a class="btn btn-o" href="#kits">Choisir mon kit</a>
+<a class="btn btn-line" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club gratuitement</a>
+</div>
 </div>
 </section>
+</main>
 <footer>
 <div class="wrap">
-<span>© 2026 Tecunda® — Club d'affaires des entrepreneurs d'Afrique</span>
-<div class="soc">
-<a href="#boutique">Boutique</a>
+<span>© 2026 Tecunda®, club d'affaires des entrepreneurs d'Afrique</span>
+<nav aria-label="Liens du pied de page">
+<a href="#kits">Kits IA</a>
+<a href="#affiliation">Affiliation</a>
 <a href="https://www.instagram.com/tec.unda" target="_blank" rel="noopener">Instagram</a>
 <a href="https://www.tiktok.com/@tecunda.io" target="_blank" rel="noopener">TikTok</a>
 <a href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">WhatsApp</a>
-</div>
+</nav>
 </div>
 </footer>
+<div class="bar" id="bar">
+<a class="btn btn-line" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club</a>
+<a class="btn btn-o" href="#kits">Choisir mon kit</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var nav=document.getElementById('nav'),burger=document.getElementById('burger'),bar=document.getElementById('bar');
+burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');});
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+function onScroll(){var y=window.scrollY;nav.classList.toggle('scrolled',y>8);bar.classList.toggle('show',y>500);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+var list=document.getElementById('kitlist'),picks=document.querySelectorAll('[data-pick]');
+picks.forEach(function(b){b.addEventListener('click',function(){
+var on=b.getAttribute('aria-pressed')==='true';
+picks.forEach(function(x){x.setAttribute('aria-pressed','false');});
+document.querySelectorAll('.kit').forEach(function(k){k.classList.remove('match');});
+if(on){list.classList.remove('filtering');return;}
+b.setAttribute('aria-pressed','true');list.classList.add('filtering');
+var k=document.querySelector('.kit[data-kit="'+b.dataset.pick+'"]');k.classList.add('match');
+if(window.innerWidth<1080){k.scrollIntoView({behavior:'smooth',block:'center'});}
+});});
+var toast=document.getElementById('toast'),tt;
+function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},4500);}
+function copy(txt){try{if(navigator.clipboard&&navigator.clipboard.writeText){return navigator.clipboard.writeText(txt);}}catch(e){}
+var ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);return ok?Promise.resolve():Promise.reject();}
+document.querySelectorAll('.order').forEach(function(a){a.addEventListener('click',function(){
+var m=a.getAttribute('data-msg');
+copy(m).then(function(){say('Message copié ✓ Colle-le dans la conversation Instagram et envoie-le.');},function(){say('Écris-nous : « '+m+' »');});
+});});
+var curs=document.querySelectorAll('[data-cur]');
+curs.forEach(function(b){b.addEventListener('click',function(){
+var c=b.dataset.cur;document.body.classList.toggle('xof',c==='xof');
+curs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+document.querySelectorAll('[data-eur]').forEach(function(el){el.textContent=el.getAttribute('data-'+c);});
+});});
+})();
+</script>
 </body>
 </html>
