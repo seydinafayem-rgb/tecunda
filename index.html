@@ -1,563 +1,1268 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tecunda — Club d'affaires et kits IA pour les entrepreneurs d'Afrique de l'Ouest</title>
-<meta name="description" content="Les Kits IA Tecunda (Étudiant, E-commerce, Entrepreneur, Expert) et le nouveau Kit Muse pour l'agent IA de Meta. Passe à l'IA avec un kit fait pour toi, et rejoins gratuitement le Tecunda Business Club.">
-<meta property="og:title" content="Tecunda — Le club d'affaires des entrepreneurs d'Afrique de l'Ouest">
-<meta property="og:description" content="Un réseau pour trouver clients et partenaires, et des kits IA pour aller plus vite. Rejoins le club gratuitement.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tecunda — le pays des entrepreneurs d'Afrique : club d'affaires gratuit et kits IA</title>
+<meta name="description" content="Un nouveau pays africain vient d'être créé : Tecunda. Pas de visa, pas de frontières. Entre gratuitement dans le club d'affaires des entrepreneurs d'Afrique et de la diaspora, puis choisis ton kit IA.">
+<meta property="og:title" content="Un nouveau pays africain vient d'être créé : Tecunda">
+<meta property="og:description" content="Club d'affaires gratuit pour les entrepreneurs d'Afrique et de la diaspora, et kits IA dès 15 €.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#252324">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='22' height='7' fill='%23252324'/%3E%3Crect x='9.5' y='2' width='7' height='22' fill='%23252324'/%3E%3Ccircle cx='27' cy='27' r='11' fill='%23FE4C06'/%3E%3Ccircle cx='27' cy='27' r='5' fill='%23fff'/%3E%3Cpolygon points='26,2 38,2 38,14' fill='%233A6F2B'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/600.css">
 <style>
-:root{--ink:#252324;--orange:#FE4C06;--amber:#FF8B00;--green:#3A6F2B;--sand:#F6F2EE;--line:#E8E2DC;--muted:#635F60;--r:20px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-svg{display:block}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:99}
-.skip:focus{left:8px}
-.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
-.nav.scrolled{border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:-.02em}
-.logo svg{width:32px;height:32px}
-.menu{display:flex;gap:26px;list-style:none;font-weight:500;font-size:15px}
-.menu a{padding:6px 0;border-bottom:2px solid transparent}
-.menu a:hover{border-color:var(--orange)}
-.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;border-radius:10px}
-.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto;transition:transform .2s,opacity .2s}
-.nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav.open .burger span:nth-child(2){opacity:0}
-.nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15.5px;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s,color .15s}
-.btn:active{transform:scale(.98)}
-.btn-o{background:var(--orange);color:#fff}
-.btn-o:hover{background:#e54303}
-.btn-line{border-color:var(--ink);color:var(--ink);background:#fff}
-.btn-line:hover{background:var(--ink);color:#fff}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-dark:hover{background:#000}
-.btn-sm{min-height:42px;padding:0 18px;font-size:14px}
-.wa{width:18px;height:18px;flex-shrink:0}
-.hero{padding:72px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--green);background:#EAF1E6;padding:7px 14px;border-radius:999px;margin-bottom:24px}
-.kicker i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
-h1{font-size:clamp(40px,6.2vw,74px);line-height:1;letter-spacing:-.045em;font-weight:900;margin-bottom:24px;max-width:13ch}
-.lead{font-size:clamp(17px,1.6vw,19.5px);color:var(--muted);max-width:52ch;margin-bottom:32px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
-.facts div{font-size:14px;color:var(--muted)}
-.facts b{display:block;font-size:26px;font-weight:900;color:var(--ink);letter-spacing:-.03em}
-.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;aspect-ratio:1;max-width:460px;width:100%;justify-self:end}
-.mosaic span{border-radius:4px;animation:pop .5s cubic-bezier(.2,.9,.3,1.3) both}
-.t-ink{background:var(--ink)}.t-or{background:var(--orange)}.t-am{background:var(--amber)}.t-gr{background:var(--green)}.t-sd{background:var(--sand)}
-.c{border-radius:50%!important}
-.tri-gr{background:linear-gradient(135deg,var(--green) 50%,transparent 50%)}
-.tri-or{background:linear-gradient(315deg,var(--orange) 50%,transparent 50%)}
-.tri-ink{background:linear-gradient(45deg,var(--ink) 50%,transparent 50%)}
-.ring{background:radial-gradient(circle,#fff 30%,var(--orange) 31%);border-radius:50%!important}
-.half{background:linear-gradient(to bottom,var(--amber) 50%,var(--sand) 50%);border-radius:999px 999px 4px 4px!important}
-.navctas{display:flex;gap:8px}
-.clubband{background:var(--ink);color:#fff;padding:96px 0 80px}
-.clubband h2{color:#fff;max-width:18ch}
-.clubband .sub{color:#CFCAC7}
-.cb-top{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
-.clubband .mosaic{justify-self:end;max-width:380px}
-.tri-sd{background:linear-gradient(45deg,var(--sand) 50%,transparent 50%)}
-.kicker-dark{background:rgba(255,255,255,.08);color:#9ED08A}
-.kicker-dark i{background:#9ED08A}
-.facts-dark div{color:#CFCAC7}.facts-dark b{color:#fff}
-.clubband .flags{margin-top:48px}
-.clubband .flags span{background:transparent;border-color:rgba(255,255,255,.18);color:#fff}
-.reel{position:relative;justify-self:end;width:100%;max-width:340px;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:var(--ink);box-shadow:0 30px 60px rgba(37,35,36,.25),0 0 0 8px #fff,0 0 0 9px var(--line)}
-.reel video{width:100%;height:100%;object-fit:cover;display:block}
-.reel-alt{display:none!important}
-.reel.nofile{background:#fff}.reel.nofile video{display:none}.reel.nofile .reel-alt{display:grid!important;position:absolute;left:22px;width:calc(100% - 44px);height:auto;top:50%;transform:translateY(-55%);gap:8px;max-width:none}
-.reel-cta{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.2)}
-.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);opacity:0;z-index:60;background:var(--ink);color:#fff;padding:14px 20px;border-radius:16px;font-size:15px;font-weight:600;width:max-content;max-width:calc(100% - 32px);text-align:center;transition:opacity .2s,transform .2s;pointer-events:none}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-.dm-note{font-size:13.5px;color:var(--muted);text-align:center;margin-top:10px}
-@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
-section{padding:96px 0}
-.sand{background:var(--sand)}
-h2{font-size:clamp(30px,4.2vw,48px);letter-spacing:-.035em;line-height:1.05;font-weight:900;margin-bottom:16px;max-width:20ch}
-.sub{color:var(--muted);font-size:18px;max-width:58ch;margin-bottom:44px}
-.countries{padding:28px 0;border-block:1px solid var(--line)}
-.countries .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.countries p{font-weight:700;font-size:14px;white-space:nowrap}
-.flags{display:flex;flex-wrap:wrap;gap:8px}
-.flags span{font-size:14px;font-weight:500;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}
-.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 48px}
-.benefit{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
-.benefit .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:21px}
-.benefit h3{font-size:18px;margin-bottom:4px;letter-spacing:-.01em}
-.benefit p{color:var(--muted);font-size:15.5px}
-.ic.o{background:#FFE5D8}.ic.a{background:#FFEED3}.ic.g{background:#E3EEDF}
-.finder{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap;margin-bottom:30px}
-.finder p{font-weight:800;font-size:16px}
-.seg{display:flex;gap:8px;flex-wrap:wrap}
-.seg button,.cur button{font-family:inherit;font-size:14.5px;font-weight:600;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer;min-height:42px;transition:background .15s,border-color .15s,color .15s}
-.seg button:hover{border-color:var(--ink)}
-.seg button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.cur{margin-left:auto;display:flex;background:var(--sand);border-radius:999px;padding:4px}
-.cur button{border:0;background:transparent;min-height:36px;padding:6px 14px}
-.cur button[aria-pressed="true"]{background:#fff;box-shadow:0 1px 3px rgba(37,35,36,.15)}
-.kits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
-.kit{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:30px 24px 24px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s,box-shadow .2s,opacity .2s}
-.kit.star{border-color:var(--orange)}
-.kit.match{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink);transform:translateY(-4px)}
-.kits.filtering .kit:not(.match){opacity:.5}
-.badge{position:absolute;top:-13px;left:22px;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--orange);color:#fff}
-.who{font-size:14px;font-weight:600;color:var(--green);margin-bottom:6px}
-.kit h3{font-size:22px;letter-spacing:-.02em;line-height:1.15;margin-bottom:10px}
-.kit .desc{color:var(--muted);font-size:15px;margin-bottom:20px;min-height:4.6em}
-.price{font-size:40px;font-weight:900;letter-spacing:-.04em;line-height:1}
-.xof .kit .price{font-size:31px;white-space:nowrap}
-.alt{font-size:13.5px;color:var(--muted);margin:6px 0 20px}
-.kit ul{list-style:none;display:grid;gap:9px;margin-bottom:24px;flex:1;align-content:start}
-.kit li{padding-left:26px;position:relative;font-size:14.5px;line-height:1.45}
-.kit li::before{content:"";position:absolute;left:0;top:2px;width:17px;height:17px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E") center/17px no-repeat}
-.kit .btn{width:100%}
-.kits.kits3{grid-template-columns:repeat(3,1fr)}
-.upnote{font-size:13.5px;font-weight:600;color:var(--green);margin:-10px 0 16px}
-.legal{font-size:13px;color:var(--muted);margin-top:22px;max-width:80ch}
-a.kicker:hover{background:#DCE9D6}
-.pack{margin-top:18px;background:var(--ink);color:#fff;border-radius:var(--r);padding:30px 34px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
-.pack .who{color:var(--amber)}
-.pack h3{font-size:24px;letter-spacing:-.02em;margin-bottom:6px}
-.pack p{color:#CFCAC7;max-width:56ch}
-.pack .buy{text-align:right}
-.pack .alt{color:#CFCAC7;margin-bottom:14px}
-.pack s{font-size:18px;color:#9C9694;font-weight:600;margin-right:10px;letter-spacing:0}
-.pack .price{white-space:nowrap}
-.trust{display:flex;gap:10px 28px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--muted)}
-.trust b{color:var(--ink);font-weight:600}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
-.step{background:#fff;border-radius:var(--r);padding:28px;border:1px solid var(--line)}
-.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;margin-bottom:16px}
-.step h3{font-size:19px;margin-bottom:6px}
-.step p{color:var(--muted);font-size:15.5px}
-.sand .step{border-color:transparent}
-.aff{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:var(--amber);border-radius:28px;padding:48px}
-.aff h2{margin-bottom:12px}
-.aff p{font-size:17px;max-width:50ch}
-.rates{display:grid;gap:10px}
-.rates div{display:flex;justify-content:space-between;gap:12px;background:rgba(255,255,255,.55);border-radius:14px;padding:13px 18px;font-weight:600}
-.rates b{font-weight:900;white-space:nowrap}
-.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:700;font-size:17px;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:6px;top:50%;width:11px;height:11px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
-details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
-details p{color:var(--muted);padding:0 0 22px;max-width:62ch}
-.mk{background:var(--ink);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
-.mk h2{color:#fff}
-.mk .sub{color:#CFCAC7;margin-bottom:28px}
-.soon{display:inline-block;background:var(--amber);color:var(--ink);font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:18px}
-.mk ul{list-style:none;display:grid;gap:12px}
-.mk li{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
-.mk li b{color:var(--amber)}
-.final{text-align:center}
-.final h2,.final .sub{margin-left:auto;margin-right:auto}
-.final .ctas{justify-content:center}
-footer{border-top:1px solid var(--line);padding:40px 0;font-size:14px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;align-items:center}
-footer nav{display:flex;gap:20px;flex-wrap:wrap;font-weight:600;color:var(--ink)}
-footer nav a:hover{color:var(--orange)}
-.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 10px 30px rgba(37,35,36,.18);transform:translateY(140%);transition:transform .25s}
-.bar.show{transform:none}
-.bar .btn{flex:1;min-height:46px;font-size:14.5px;padding:0 12px}
-@media (max-width:1080px){.kits{grid-template-columns:repeat(2,1fr)}.kit .desc{min-height:0}}
-@media (max-width:900px){
-.kits.kits3{grid-template-columns:1fr;max-width:520px}
-.menu,.navctas{display:none}
-.cb-top{grid-template-columns:1fr;gap:36px}
-.clubband{padding:68px 0 60px}
-.clubband .mosaic{justify-self:start;max-width:260px;animation:none}
-.burger{display:block}
-.nav.open .menu{display:flex;flex-direction:column;gap:0;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:4px 22px 18px}
-.nav.open .menu a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
-.hero{padding:36px 0 52px}
-.hero .wrap,.mk,.aff,.faq,.pack{grid-template-columns:1fr}
-.hero .wrap{gap:32px}
-.reel{justify-self:center;max-width:210px;order:-1}
-.benefits,.steps{grid-template-columns:1fr;gap:28px}
-section{padding:68px 0}
-.mk,.aff{padding:34px 24px}
-.pack{padding:26px 24px}.pack .buy{text-align:left}
-.cur{margin-left:0}
-.bar{display:flex}
-footer{padding-bottom:96px}
+:root{
+  --ink:#252324; --orange:#FE4C06; --amber:#FF8B00; --green:#3A6F2B;
+  --cover:#22401A; --tint:#EEF2EA; --paper:#FBFCF8; --line:#E2E0DB; --muted:#5E5A57;
+  --board:#1C1A1B; --stamp-or:#D13F00;
+  --sans:'Inter Variable',Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
-@media (max-width:560px){.pack .price{font-size:32px}.kits{grid-template-columns:1fr}.facts{gap:24px}.finder{padding:18px}.finder p{width:100%}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.55;color:var(--ink);background:#fff;font-feature-settings:'cv11','ss01';-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+p{margin:0}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
+@media(min-width:768px){.wrap{padding:0 32px}}
+[id]{scroll-margin-top:84px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;padding:10px 14px;border-radius:8px}
+.skip:focus{left:12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg.ico{width:1em;height:1em;flex:none}
+
+/* Type */
+.sec{padding:clamp(72px,10vw,128px) 0}
+.sec h2{font-size:clamp(32px,4.6vw,54px);max-width:17ch}
+.lead{font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:var(--muted);max-width:58ch;margin-top:18px}
+.sec-head{margin-bottom:clamp(36px,5vw,56px)}
+
+/* Signage */
+.sign{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-bottom:22px}
+.sign b{display:grid;place-items:center;width:34px;height:34px;border-radius:7px;font-size:19px;font-weight:800;flex:none}
+.sign.a b{background:var(--green);color:#fff}
+.sign.b b{background:var(--orange);color:var(--ink)}
+.sign.desk{background:var(--ink);color:#fff;padding:7px 14px 7px 8px;border-radius:8px}
+.sign.desk b{background:var(--green);width:26px;height:26px;border-radius:5px}
+.sign.desk b svg{width:12px;height:12px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;line-height:1.15;text-align:center;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.btn-sm{min-height:40px;padding:0 16px;font-size:14.5px}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:#2F5B23}
+.btn-orange{background:var(--orange);color:var(--ink)}
+.btn-orange:hover{background:#FF6A2E}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--green)}
+.btn-white:hover{background:var(--tint)}
+.link{font-weight:700;text-underline-offset:3px;text-decoration-thickness:1.5px}
+
+/* Ticker */
+.ticker{display:flex;background:var(--orange);color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden}
+.ticker-label{flex:none;display:flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:0 14px;font-weight:700;position:relative;z-index:1}
+.ticker-label::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--orange)}
+.ticker-view{overflow:hidden;flex:1;min-width:0}
+.ticker-track{display:inline-flex;padding:9px 0;animation:tick 70s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track span{display:inline-flex;align-items:center;gap:16px;padding-left:16px}
+.ticker-track span::after{content:'';border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:8px solid var(--ink)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.hdr-in{display:flex;align-items:center;gap:12px;height:64px}
+.logo{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:20px;letter-spacing:-.025em;text-decoration:none}
+.logo svg{width:30px;height:30px}
+.logo sup{font-size:10px;font-weight:600;margin-left:-6px;vertical-align:super}
+.spacer{flex:1}
+.nav{display:none;gap:2px}
+.nav a{padding:8px 11px;border-radius:8px;text-decoration:none;font-size:15px;font-weight:560;color:#3B3839}
+.nav a:hover{background:#F3F2F0}
+.hdr-cta{display:none;gap:8px}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:#fff;border-radius:999px;height:40px;padding:0 14px;font-weight:700;font-size:14.5px;cursor:pointer}
+.menu-btn i{display:block;width:16px;height:2px;background:var(--ink);box-shadow:0 -5px 0 var(--ink),0 5px 0 var(--ink)}
+.mnav{display:none;border-top:1px solid var(--line);background:#fff}
+.mnav.open{display:block}
+.mnav ul{list-style:none;margin:0;padding:8px 0 16px}
+.mnav a{display:block;padding:12px 0;font-size:19px;font-weight:700;text-decoration:none;border-bottom:1px solid #F1F0EE}
+@media(min-width:760px){.hdr-cta{display:flex}}
+@media(min-width:1080px){.nav{display:flex}.menu-btn,.mnav,.mnav.open{display:none}}
+
+/* Hero */
+.hero{position:relative;background:var(--ink);color:#fff;padding:clamp(44px,7vw,96px) 0 clamp(56px,8vw,104px);overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,139,0,.22) 1.2px,transparent 1.8px);background-size:30px 30px;-webkit-mask-image:linear-gradient(115deg,transparent 35%,#000 100%);mask-image:linear-gradient(115deg,transparent 35%,#000 100%);pointer-events:none}
+.hero-grid{position:relative;display:grid;gap:44px}
+@media(min-width:1000px){.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:56px}}
+.flash{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:var(--ink);font-weight:700;font-size:14px;padding:6px 13px 6px 11px;border-radius:999px}
+.flash::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.hero h1{font-size:clamp(42px,7.3vw,90px);line-height:.96;letter-spacing:-.045em;margin-top:22px;max-width:12ch}
+.hero .lead{color:rgba(255,255,255,.78);max-width:52ch}
+.gates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;max-width:640px}
+@media(max-width:379px){.gates{grid-template-columns:1fr}}
+@media(max-width:599px){.gate{padding:14px;gap:8px}.gate .more{display:none}.gate .btn{min-height:48px;padding:8px 10px;font-size:15px;border-radius:14px}}
+.gate{display:flex;flex-direction:column;gap:10px;background:#302E2F;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:18px}
+.gate .sign{margin:0;color:#fff;font-size:14px}
+.gate .sign b{width:30px;height:30px;font-size:17px}
+.gate-t{font-size:clamp(18px,2vw,21px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.gate-d{font-size:14.5px;color:rgba(255,255,255,.7);line-height:1.45}
+.gate .btn{margin-top:auto;width:100%;padding:0 12px}
+
+/* Departures board */
+.board{background:var(--board);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:18px 18px 14px}
+.board-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.1)}
+.board-top h2{font-size:17px;letter-spacing:-.01em;color:#fff}
+.board-top span{font:600 13px var(--mono);color:var(--amber)}
+.board ol{list-style:none;margin:0;padding:0}
+.brow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.flaps{display:flex;gap:3px}
+.fl{position:relative;display:grid;place-items:center;width:24px;height:32px;background:#2E2C2D;border-radius:4px;font:600 16px var(--mono);color:var(--amber)}
+.fl::after{content:'';position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.6)}
+.city{font:500 15px var(--mono);color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.city small{display:block;font-size:12px;color:rgba(255,255,255,.5)}
+.stat{font:500 13px var(--mono);color:rgba(255,255,255,.62);text-align:right}
+.stat.go{color:var(--amber)}
+.board-foot{display:flex;justify-content:space-between;gap:10px;padding-top:12px;font:500 13px var(--mono);color:rgba(255,255,255,.55)}
+.board-foot b{color:var(--amber);font-weight:600}
+@media(max-width:999px){.brow:nth-child(n+6){display:none}}
+
+/* Le pays */
+.articles{display:grid;gap:30px}
+@media(min-width:620px){.articles{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.articles{grid-template-columns:repeat(4,1fr);gap:28px}}
+.art{border-top:3px solid var(--ink);padding-top:16px}
+.art .n{font-size:14px;font-weight:600;color:var(--muted)}
+.art h3{font-size:22px;margin:6px 0 8px}
+.art p{font-size:16px;color:var(--muted)}
+.country{display:grid;gap:36px;margin-top:clamp(64px,9vw,104px)}
+.country-intro{grid-area:intro}.map-frame{grid-area:map}.prov-panel{grid-area:panel}
+.country{grid-template-areas:"intro" "map" "panel"}
+@media(min-width:1000px){.country{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);grid-template-areas:"intro map" "panel map";grid-template-rows:auto 1fr;column-gap:64px;row-gap:0;align-items:start}}
+.country-intro h3{font-size:clamp(26px,3vw,36px)}
+.country-intro p{color:var(--muted);margin-top:12px;max-width:46ch}
+.map-frame{position:relative;padding:16px;border:2px dashed #CFCAC3;border-radius:24px;max-width:600px;width:100%;justify-self:center}
+.map-legend{position:absolute;top:-12px;left:22px;background:#fff;padding:0 8px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:8px;aspect-ratio:1}
+.tile{position:relative;display:flex;align-items:flex-end;border:0;border-radius:13px;padding:12px;text-align:left;cursor:pointer;overflow:hidden;transition:transform .15s}
+.tile:hover{transform:translateY(-2px)}
+.tile[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:3px}
+.tile .sh{position:absolute;top:10px;right:10px;width:44%;height:auto}
+.tile span{position:relative;font-weight:760;font-size:clamp(13px,1.6vw,17px);line-height:1.1;letter-spacing:-.01em}
+.t-or{background:var(--orange);color:var(--ink)}
+.t-wh{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.t-ti{background:var(--tint);color:var(--ink)}
+.t-gr{background:var(--green);color:#fff}
+.t-ink{background:var(--ink);color:#fff}
+.t-am{background:var(--amber);color:var(--ink)}
+.tile.capital{align-items:center;justify-content:center;flex-direction:column;gap:6px}
+.capital .badge-teku{display:grid;place-items:center;width:58%;aspect-ratio:1;background:#fff;border-radius:16px}
+.capital .badge-teku svg{width:72%;height:auto}
+.prov-panel{border-top:3px solid var(--ink);padding-top:18px}
+@media(min-width:1000px){.prov-panel{margin-top:32px}.country-intro{padding-top:24px}}
+.prov-panel .kind{font-size:14px;font-weight:600;color:var(--green)}
+.prov-panel h4{margin:6px 0 10px;font-size:28px;font-weight:800;letter-spacing:-.025em;line-height:1.1}
+.prov-panel p{color:var(--muted);max-width:46ch}
+.trade{list-style:none;padding:0;margin:16px 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.trade li{border:1.5px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14.5px;font-weight:600}
+
+/* Club / immigration */
+#club{background:var(--tint)}
+.club-head{display:grid;gap:28px}
+@media(min-width:1000px){.club-head{grid-template-columns:minmax(0,1fr) auto;align-items:end}}
+.officer{display:flex;align-items:flex-end;gap:10px}
+.officer svg{width:74px;height:auto;flex:none}
+.bubble{background:#fff;border-radius:18px 18px 18px 4px;padding:12px 16px;font-size:15px;line-height:1.45;max-width:300px;box-shadow:0 1px 0 #D6DDD0}
+.census{margin-top:16px;font-weight:600;font-size:15.5px}
+.imm{display:grid;gap:36px;margin-top:44px}
+@media(min-width:1000px){.imm{grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);align-items:start;gap:48px}}
+.form fieldset{border:0;padding:0;margin:0 0 26px;min-width:0}
+.form legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-weight:760;font-size:18px;letter-spacing:-.01em;margin-bottom:12px;padding:0}
+.form legend .n{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:700;flex:none}
+.form legend em{font-style:normal;font-weight:500;font-size:14px;color:var(--muted)}
+@media(max-width:599px){.form legend em{flex-basis:100%;padding-left:36px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #C9D2C2;background:#fff;font-size:15px;font-weight:600;cursor:pointer;transition:background-color .12s,border-color .12s,color .12s}
+.chip:hover{border-color:var(--ink)}
+.chip small{font:500 12px var(--mono);color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip[aria-pressed="true"] small{color:rgba(255,255,255,.7)}
+.fields2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.f input{height:50px;border:1.5px solid #C9D2C2;border-radius:12px;padding:0 14px;font:inherit;font-size:17px;font-weight:500;background:#fff;color:var(--ink);width:100%;min-width:0}
+.f input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(58,111,43,.22)}
+.submit-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.err{color:#A93600;font-weight:600;font-size:15px;min-height:1.5em;margin-top:12px}
+.note{font-size:14px;color:var(--muted);margin-top:4px}
+.direct{margin-top:14px;font-size:15px;color:var(--muted)}
+
+/* Passport */
+@media(min-width:1000px){.pp-col{position:sticky;top:96px}}
+.passport{position:relative;background:var(--cover);border-radius:22px;padding:12px;box-shadow:0 40px 70px -42px rgba(34,64,26,.8)}
+.pp-strip{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#E3ECDC;padding:4px 8px 12px;font-size:13px;font-weight:600}
+.pp-strip .pl{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.pp-strip svg{width:22px;height:22px;--hole:var(--cover);color:#fff}
+.pp-page{position:relative;background-color:var(--paper);background-image:repeating-radial-gradient(circle at 88% 12%,rgba(58,111,43,.075) 0 1px,transparent 1px 7px),repeating-linear-gradient(118deg,rgba(254,76,6,.04) 0 1px,transparent 1px 9px);border-radius:13px;padding:18px;overflow:hidden}
+.pp-grid{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px}
+.pp-photo{position:relative;aspect-ratio:3/4;border-radius:9px;background:var(--orange);display:grid;place-items:center;color:var(--ink);font-weight:800;font-size:36px;letter-spacing:-.03em;overflow:hidden}
+.pp-photo svg.sil{position:absolute;bottom:0;width:82%;height:auto;opacity:.32}
+.pp-photo .ini{position:relative}
+.pp-photo .mk{position:absolute;left:7px;bottom:7px;width:18px;height:18px;--hole:var(--orange)}
+.pp-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:0}
+.pp-fields div{min-width:0}
+.pp-fields .wide{grid-column:1/-1}
+.pp-fields dt{font-size:10.5px;line-height:1.25;color:#646B63;font-weight:600}
+.pp-fields dd{margin:2px 0 0;font:600 14px var(--mono);color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mrz{margin-top:16px;padding:10px 12px;background:rgba(255,255,255,.75);border-radius:7px;font:500 12px/1.55 var(--mono);letter-spacing:.07em;white-space:pre;overflow:hidden;color:#2B2A2A}
+.pp-stamp{position:absolute;right:16px;top:52px;width:128px;height:128px;color:var(--stamp-or);mix-blend-mode:multiply;opacity:0;transform:scale(1.8) rotate(-30deg);pointer-events:none}
+.passport.stamped .pp-stamp{animation:stamp .5s cubic-bezier(.2,1.5,.4,1) forwards}
+@keyframes stamp{to{opacity:.86;transform:scale(1) rotate(-14deg)}}
+@media(max-width:480px){.pp-grid{grid-template-columns:78px minmax(0,1fr);gap:12px}.pp-photo{font-size:26px}.pp-fields dd{font-size:12.5px}.mrz{font-size:8.8px;letter-spacing:.02em;padding:8px 10px}.pp-stamp{width:104px;height:104px;top:auto;bottom:56px;right:10px}}
+
+/* Boarding pass */
+.board-pass{margin-top:44px}
+.bp-title{font-size:clamp(26px,3.4vw,38px);margin-bottom:20px;outline:none}
+.bpass{position:relative;display:grid;background:#fff;border-radius:20px;box-shadow:0 1px 0 #D6DDD0,0 30px 60px -44px rgba(37,35,36,.5)}
+@media(min-width:880px){.bpass{grid-template-columns:minmax(0,1fr) 300px}}
+.bp-main{padding:22px 24px}
+.bp-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line);font-weight:700}
+.bp-head span{font:600 14px var(--mono);color:var(--muted)}
+.bp-route{display:flex;align-items:center;gap:14px;margin:18px 0 20px}
+.bp-route div b{display:block;font:600 clamp(30px,4vw,42px)/1 var(--mono);letter-spacing:-.02em}
+.bp-route div small{font-size:14px;color:var(--muted)}
+.bp-route .path{flex:1;display:flex;align-items:center;gap:8px;color:var(--orange);min-width:40px}
+.bp-route .path::before,.bp-route .path::after{content:'';flex:1;border-top:2px dashed #D7D3CD}
+.bp-route .path svg{width:24px;height:24px}
+.bp-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;margin:0}
+@media(min-width:620px){.bp-fields{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.bp-fields dt{font-size:12px;color:var(--muted);font-weight:600}
+.bp-fields dd{margin:2px 0 0;font:600 15px var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bp-stub{position:relative;display:flex;flex-direction:column;gap:12px;padding:22px 24px;border-top:2px dashed var(--line)}
+.bp-stub::before,.bp-stub::after{content:'';position:absolute;width:26px;height:26px;border-radius:50%;background:var(--tint);top:-14px}
+.bp-stub::before{left:-14px}.bp-stub::after{right:-14px}
+@media(min-width:880px){.bp-stub{border-top:0;border-left:2px dashed var(--line)}.bp-stub::before{top:-14px;left:-14px}.bp-stub::after{top:auto;bottom:-14px;right:auto;left:-14px}}
+.barcode{height:52px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 12px,var(--ink) 12px 13px,transparent 13px 16px)}
+.bp-stub .btn{width:100%}
+.bp-stub .small{font-size:13.5px;color:var(--muted);line-height:1.45}
+.after{display:grid;gap:18px;margin-top:22px}
+@media(min-width:880px){.after{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.intro-box{background:#fff;border:1.5px dashed #C9D2C2;border-radius:16px;padding:16px 18px}
+.intro-box h4{margin:0 0 8px;font-size:15px;font-weight:700}
+.intro-box p{white-space:pre-line;font-size:15.5px;line-height:1.5}
+.intro-box .btn{margin-top:14px}
+.next-box{display:flex;flex-direction:column;gap:12px;justify-content:center}
+.next-box p{font-size:15px;color:var(--muted)}
+
+/* Stamps */
+.stamps-head{margin-top:clamp(80px,10vw,120px)}
+.stamps{display:grid;gap:20px;margin-top:34px}
+@media(min-width:620px){.stamps{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.stamps{grid-template-columns:repeat(3,1fr);gap:24px}}
+.stamp{--c:var(--green);background:rgba(255,255,255,.55);border:2.5px solid var(--c);border-radius:9px;padding:6px;transform:rotate(var(--r,0deg))}
+.stamp.or{--c:var(--stamp-or)}
+.stamp.ink{--c:var(--ink)}
+.stamp-in{border:1.5px dashed var(--c);border-radius:5px;padding:18px 18px 16px;height:100%}
+.stamp h3{color:var(--c);font-size:21px;letter-spacing:-.02em}
+.stamp p{font-size:15.5px;color:#3A3A37;margin-top:8px}
+.stamp .when{display:block;margin-top:14px;font:600 12.5px var(--mono);color:var(--c)}
+
+/* Tickets (kits) */
+#kits{--sec:#fff}
+.kits-controls{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-bottom:28px}
+.picker{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.picker>span{font-weight:700;margin-right:4px}
+.picker .chip{border-color:var(--line)}
+.seg{display:inline-flex;background:#F1F0EE;border-radius:999px;padding:4px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.tickets{display:grid;gap:20px}
+@media(min-width:660px){.tickets.quad{grid-template-columns:1fr 1fr}}
+@media(min-width:1120px){.tickets.quad{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ticket{position:relative;display:grid;grid-template-columns:minmax(0,1fr);background:var(--card,#fff);border:1.5px solid var(--line);border-radius:18px;transition:opacity .2s,box-shadow .2s,border-color .2s}
+.t-main{padding:22px 22px 20px}
+.t-stub{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:4px;padding:20px 22px 22px;border-top:2px dashed var(--line)}
+.t-stub::before,.t-stub::after{content:'';position:absolute;width:24px;height:24px;border-radius:50%;background:var(--sec);border:1.5px solid var(--line);top:-13px}
+.t-stub::before{left:-13px;clip-path:inset(0 0 0 50%)}
+.t-stub::after{right:-13px;clip-path:inset(0 50% 0 0)}
+.quad .ticket,.trio .ticket{grid-template-rows:1fr auto}
+.ticket.pass{grid-column:1/-1;grid-template-rows:auto}
+@media(min-width:620px){
+  .ticket.pass{grid-template-columns:minmax(0,1fr) 270px}
+  .pass .t-stub{border-top:0;border-left:2px dashed rgba(255,255,255,.22)}
+  .pass .t-stub::before{top:-13px;left:-13px;right:auto;clip-path:inset(50% 0 0 0)}
+  .pass .t-stub::after{top:auto;bottom:-13px;left:-13px;right:auto;clip-path:inset(0 0 50% 0)}
+  .pass ul{grid-template-columns:repeat(3,auto);justify-content:start;column-gap:28px}
+}
+.t-tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px;min-height:24px}
+.lvl{font:600 12.5px var(--mono);color:var(--muted)}
+.badge{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--amber);color:var(--ink)}
+.badge.hot{background:var(--orange)}
+.badge.yours{display:none;background:var(--ink);color:#fff}
+.who{font-size:14px;font-weight:650;color:var(--green)}
+.ticket h3{font-size:24px;margin-top:4px}
+.desc{color:var(--muted);margin-top:8px;font-size:16px;line-height:1.5}
+.ticket ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;font-size:15.5px;line-height:1.4}
+.ticket li{position:relative;padding-left:24px}
+.ticket li::before{content:'';position:absolute;left:2px;top:.4em;width:11px;height:6px;border-left:2.2px solid var(--green);border-bottom:2.2px solid var(--green);transform:rotate(-45deg)}
+.price{font-size:36px;font-weight:800;letter-spacing:-.035em;line-height:1}
+.price s{font-size:19px;font-weight:600;opacity:.55;margin-right:6px;letter-spacing:-.01em}
+.alt{font-size:13.5px;color:var(--muted);margin-top:4px}
+.t-stub .btn{width:100%;margin-top:14px;padding:0 14px}
+.fine{font-size:14px;color:var(--muted);line-height:1.45;margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.ticket.is-match{border-color:var(--orange);box-shadow:0 0 0 4px rgba(254,76,6,.15)}
+.ticket.is-match .t-stub::before,.ticket.is-match .t-stub::after{border-color:var(--orange)}
+.ticket.is-match .badge.yours{display:inline-block}
+.ticket.is-dim{opacity:.45}
+@media(max-width:659px){.ticket.is-match{order:-1}}
+.ticket.pass{--card:var(--ink);color:#fff;border-color:var(--ink)}
+.pass .t-stub{border-color:rgba(255,255,255,.22)}
+.pass .t-stub::before,.pass .t-stub::after{border-color:var(--ink)}
+.pass .who{color:var(--amber)}
+.pass .desc,.pass .alt{color:rgba(255,255,255,.7)}
+.pass li::before{border-color:var(--amber)}
+.reassure{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:30px;font-size:15px;font-weight:600;color:#3B3839}
+.reassure span{display:inline-flex;align-items:center;gap:8px}
+.reassure svg{width:18px;height:18px;color:var(--green)}
+.crosslink{margin-top:18px;font-size:15.5px;color:var(--muted)}
+#kit-muse{--sec:#FFF4EA;background:var(--sec)}
+@media(min-width:660px){.tickets.trio{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.tickets.trio{grid-template-columns:repeat(3,1fr)}}
+.advice{margin:-8px 0 28px;font-weight:650}
+.disclaimer{margin-top:24px;font-size:13.5px;color:var(--muted);max-width:70ch}
+
+/* Commander + affiliation */
+.steps{display:grid;gap:28px}
+@media(min-width:880px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{border-top:3px solid var(--ink);padding-top:16px}
+.step .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--orange);color:var(--ink);font-weight:800;font-size:14px}
+.step h3{font-size:21px;margin:12px 0 8px}
+.step p{color:var(--muted);font-size:16px}
+.aff{display:grid;gap:28px;margin-top:clamp(64px,8vw,96px);background:var(--ink);color:#fff;border-radius:26px;padding:clamp(24px,4.5vw,52px)}
+@media(min-width:1000px){.aff{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px}}
+.aff h2{font-size:clamp(28px,3.6vw,42px)}
+.aff p{color:rgba(255,255,255,.75);margin:14px 0 24px;max-width:46ch}
+.aff table{width:100%;border-collapse:collapse;font-size:16px}
+.aff caption{text-align:left;font-weight:700;padding-bottom:8px;color:rgba(255,255,255,.7);font-size:14px}
+.aff td{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.aff td:last-child{text-align:right;font:600 15px var(--mono);color:var(--amber)}
+
+/* Marketplace */
+#marketplace{background:var(--green);color:#fff}
+.mk-grid{display:grid;gap:32px}
+@media(min-width:1000px){.mk-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:56px}}
+#marketplace .lead{color:rgba(255,255,255,.84)}
+.opening{display:inline-block;margin-bottom:22px;background:#fff;color:var(--green);font-weight:700;font-size:14px;padding:6px 13px;border-radius:999px}
+.mk-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.mk-list li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 18px;font-weight:600}
+.mk-list svg{width:20px;height:20px;margin-top:2px;flex:none;color:var(--amber)}
+.mk-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:30px}
+.mk-cta p{font-size:15px;color:rgba(255,255,255,.8)}
+
+/* FAQ */
+.faq{display:grid;gap:36px}
+@media(min-width:1000px){.faq{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}}
+.faq h3{font-size:15px;font-weight:700;color:var(--green);letter-spacing:0;margin:0 0 4px}
+.faq h3:not(:first-child){margin-top:36px}
+details{border-bottom:1px solid var(--line)}
+summary{position:relative;list-style:none;cursor:pointer;padding:18px 40px 18px 0;font-weight:700;font-size:18px;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'';position:absolute;right:8px;top:50%;width:11px;height:11px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-25%) rotate(225deg)}
+details p{padding:0 0 20px;color:var(--muted);max-width:62ch}
+
+/* Final + footer */
+.final{background:var(--ink);color:#fff}
+.final h2{font-size:clamp(36px,6vw,72px);max-width:14ch;letter-spacing:-.04em}
+.final .lead{color:rgba(255,255,255,.75)}
+.ftr{background:var(--ink);color:rgba(255,255,255,.68);border-top:1px solid rgba(255,255,255,.1);padding:30px 0;font-size:14.5px}
+.ftr-in{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.ftr .logo{color:#fff;font-size:18px}
+.ftr .logo svg{--hole:var(--ink);color:#fff;width:26px;height:26px}
+.ftr nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+.ftr nav a{text-decoration:none;color:#fff;font-weight:600}
+.ftr nav a:hover{text-decoration:underline}
+
+/* Mobile bar + toast */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.mbar .btn{min-height:46px;padding:0 10px;font-size:15px}
+@media(max-width:759px){body{padding-bottom:76px}}
+@media(min-width:760px){.mbar{display:none}}
+body.typing .mbar{display:none}
+.toast{position:fixed;left:50%;bottom:92px;z-index:70;transform:translate(-50%,16px);max-width:calc(100% - 32px);width:max-content;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;font-weight:600;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 30px -10px rgba(0,0,0,.4)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(min-width:760px){.toast{bottom:28px}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .ticker-track{animation:none}
+}
 </style>
+<noscript><style>.js-only{display:none!important}</style></noscript>
 </head>
 <body>
-<a class="skip" href="#kits">Aller aux kits IA</a>
-<header class="nav" id="nav">
-<div class="wrap">
-<a href="#" class="logo" aria-label="Tecunda, accueil">
-<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="22" height="7" fill="#252324"/><rect x="9.5" y="2" width="7" height="22" fill="#252324"/><circle cx="27" cy="27" r="11" fill="#FE4C06"/><circle cx="27" cy="27" r="5" fill="#fff"/><polygon points="26,2 38,2 38,14" fill="#3A6F2B"/></svg>
-Tecunda
-</a>
-<ul class="menu" id="menu">
-<li><a href="#kits">Kits IA</a></li>
-<li><a href="#kit-muse">Kit Muse</a></li>
-<li><a href="#club">Le club</a></li>
-<li><a href="#commander">Commander</a></li>
-<li><a href="#faq">Questions</a></li>
-<li><a href="#marketplace">Marketplace</a></li>
-</ul>
-<div class="navctas"><a class="btn btn-line btn-sm" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club</a><a class="btn btn-o btn-sm" href="#kits">Choisir mon kit</a></div>
-<button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="logo" viewBox="0 0 40 40">
+      <rect x="2" y="2" width="22" height="7" fill="currentColor"/>
+      <rect x="9.5" y="2" width="7" height="22" fill="currentColor"/>
+      <circle cx="27" cy="27" r="11" fill="#FE4C06"/>
+      <circle cx="27" cy="27" r="5" style="fill:var(--hole,#fff)"/>
+      <polygon points="26,2 38,2 38,14" fill="#3A6F2B"/>
+    </symbol>
+    <symbol id="teku" viewBox="0 0 120 150">
+      <line x1="60" y1="24" x2="60" y2="11" stroke="#252324" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="52,12 68,12 60,0" fill="#3A6F2B"/>
+      <circle cx="19" cy="53" r="6.5" fill="#FF8B00"/>
+      <circle cx="101" cy="53" r="6.5" fill="#FF8B00"/>
+      <rect x="19" y="22" width="82" height="62" rx="26" fill="#252324"/>
+      <rect x="28" y="31" width="64" height="44" rx="17" fill="#FE4C06"/>
+      <ellipse cx="47" cy="50" rx="7" ry="9.5" fill="#fff"/>
+      <ellipse cx="73" cy="50" rx="7" ry="9.5" fill="#fff"/>
+      <path d="M51 63q9 7 18 0" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="15" y="92" width="14" height="32" rx="7" fill="#252324"/>
+      <rect x="93" y="72" width="14" height="32" rx="7" fill="#252324" transform="rotate(28 100 88)"/>
+      <rect x="32" y="88" width="56" height="50" rx="20" fill="#252324"/>
+      <rect x="33" y="118" width="54" height="6" fill="#3A6F2B"/>
+      <path d="M66.5 100.5a9 9 0 1 0 0 11" fill="none" stroke="#FE4C06" stroke-width="4.5" stroke-linecap="round"/>
+      <rect x="40" y="135" width="14" height="13" rx="5" fill="#252324"/>
+      <rect x="66" y="135" width="14" height="13" rx="5" fill="#252324"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z" fill="currentColor" transform="rotate(90 12 12)"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Aller au contenu</a>
+
+<div class="ticker" role="region" aria-label="Dernières nouvelles de Tecunda">
+  <div class="ticker-label">Flash info</div>
+  <div class="ticker-view">
+    <div class="ticker-track">
+      <span>Un nouveau pays africain vient d'être créé : Tecunda</span>
+      <span>Les frontières sont ouvertes</span>
+      <span>Entrée gratuite au club d'affaires</span>
+      <span>Annuaire des citoyens mis à jour chaque lundi</span>
+      <span>Nouveau : le Kit Muse est disponible</span>
+      <span>La marketplace Tecunda ouvre en 2027</span>
+      <span aria-hidden="true">Un nouveau pays africain vient d'être créé : Tecunda</span>
+      <span aria-hidden="true">Les frontières sont ouvertes</span>
+      <span aria-hidden="true">Entrée gratuite au club d'affaires</span>
+      <span aria-hidden="true">Annuaire des citoyens mis à jour chaque lundi</span>
+      <span aria-hidden="true">Nouveau : le Kit Muse est disponible</span>
+      <span aria-hidden="true">La marketplace Tecunda ouvre en 2027</span>
+    </div>
+  </div>
 </div>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a href="#top" class="logo" aria-label="Tecunda, accueil"><svg aria-hidden="true"><use href="#logo"/></svg>Tecunda<sup>®</sup></a>
+    <div class="spacer"></div>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#pays">Le pays</a>
+      <a href="#club">Le club</a>
+      <a href="#kits">Kits IA</a>
+      <a href="#kit-muse">Kit Muse</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-sm btn-green" href="#club">Mon passeport</a>
+      <a class="btn btn-sm btn-orange" href="#kits">Mes kits IA</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav"><i aria-hidden="true"></i>Menu</button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu mobile">
+    <ul class="wrap">
+      <li><a href="#pays">Le pays</a></li>
+      <li><a href="#club">Le club et mon passeport</a></li>
+      <li><a href="#kits">Kits IA</a></li>
+      <li><a href="#kit-muse">Kit Muse</a></li>
+      <li><a href="#affiliation">Affiliation</a></li>
+      <li><a href="#marketplace">Marketplace</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+  </nav>
 </header>
-<main>
-<section class="hero">
-<div class="wrap">
-<div>
-<a class="kicker" href="#kit-muse"><i></i>Nouveau : le Kit Muse est disponible →</a>
-<h1>Passe à l'IA avec un kit fait pour toi.</h1>
-<p class="lead">Étudiant, e-commerçant, entrepreneur ou déjà expert : choisis ton kit, écris-nous sur Instagram et commence tout de suite. Des auto-formations pensées pour l'Afrique de l'Ouest et la diaspora.</p>
-<div class="ctas">
-<a class="btn btn-o" href="#kits">Choisir mon kit</a>
-<a class="btn btn-line" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club gratuitement</a>
-</div>
-<div class="facts">
-<div><b>4</b>kits, du débutant à l'expert</div>
-<div><b>dès 15 €</b>un seul achat</div>
-<div><b>160+</b>membres dans <a href="#club" style="text-decoration:underline;text-underline-offset:3px">le club</a></div>
-</div>
-</div>
-<div class="reel">
-<video autoplay muted loop playsinline preload="auto" aria-label="Vidéo de présentation des quatre Kits IA Tecunda"><source src="kits-ia.mp4" type="video/mp4" onerror="this.parentNode.parentNode.classList.add('nofile')"></video>
-<div class="mosaic reel-alt" aria-hidden="true"><span class="t-ink"></span><span class="t-ink"></span><span class="tri-gr"></span><span class="t-sd c"></span><span class="t-sd"></span><span class="t-ink"></span><span class="t-am c"></span><span class="tri-or"></span><span class="half"></span><span class="t-ink"></span><span class="ring"></span><span class="t-or"></span><span class="t-gr c"></span><span class="tri-ink"></span><span class="t-or"></span><span class="t-or c"></span></div>
-<a class="reel-cta" href="#kits">Voir les 4 kits</a>
-</div>
-</div>
-</section>
-<section class="sand" id="kits">
-<div class="wrap">
-<h2>Un kit IA pour chaque profil.</h2>
-<p class="sub">Clique sur « Commander ce kit » : ton message est déjà prêt, tu n'as plus qu'à le coller dans nos DM Instagram. Mises à jour tous les 3 mois incluses.</p>
-<div class="finder">
-<p id="finder-label">Je suis :</p>
-<div class="seg" role="group" aria-labelledby="finder-label">
-<button type="button" data-pick="etudiant" aria-pressed="false">Étudiant</button>
-<button type="button" data-pick="ecom" aria-pressed="false">E-commerçant</button>
-<button type="button" data-pick="entrepreneur" aria-pressed="false">Entrepreneur</button>
-<button type="button" data-pick="expert" aria-pressed="false">Déjà à l'aise avec l'IA</button>
-</div>
-<div class="cur" role="group" aria-label="Devise">
-<button type="button" data-cur="eur" aria-pressed="true">€</button>
-<button type="button" data-cur="xof" aria-pressed="false">FCFA</button>
-</div>
-</div>
-<div class="kits" id="kitlist">
-<article class="kit" data-kit="etudiant">
-<p class="who">Étudiants et jeunes diplômés</p>
-<h3>Kit IA Étudiant</h3>
-<p class="desc">Réussir tes études et décrocher ton premier stage ou ton premier job avec l'IA.</p>
-<div class="price" data-eur="15 €" data-xof="10 000 FCFA">15 €</div>
-<p class="alt" data-eur="soit environ 10 000 FCFA" data-xof="soit environ 15 €">soit environ 10 000 FCFA</p>
-<ul><li>Réviser, résumer et préparer tes examens</li><li>Mémoires, exposés et dossiers mieux écrits</li><li>CV, lettre de motivation et entretiens</li><li>Annexe prête à insérer dans Claude</li></ul>
-<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit IA Étudiant (15 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-etudiant" target="_blank" rel="noopener">Commander ce kit</a>
-</article>
-<article class="kit" data-kit="ecom">
-<span class="badge">Nouveau</span>
-<p class="who">Vendeurs en ligne</p>
-<h3>Kit IA E-commerce</h3>
-<p class="desc">Vendre plus sur WhatsApp, Instagram, TikTok ou ta boutique en ligne.</p>
-<div class="price" data-eur="39 €" data-xof="25 000 FCFA">39 €</div>
-<p class="alt" data-eur="soit environ 25 000 FCFA" data-xof="soit environ 39 €">soit environ 25 000 FCFA</p>
-<ul><li>Fiches produits qui donnent envie d'acheter</li><li>Posts, visuels et scripts pour tes réseaux</li><li>Réponses clients, relances et suivi des commandes</li><li>Prix, promos et idées de nouveaux produits</li></ul>
-<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit IA E-commerce (39 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-ecommerce" target="_blank" rel="noopener">Commander ce kit</a>
-</article>
-<article class="kit star" data-kit="entrepreneur">
-<span class="badge">Le plus choisi</span>
-<p class="who">Dirigeants et indépendants</p>
-<h3>Kit IA Entrepreneur</h3>
-<p class="desc">Piloter ton business avec Claude et gagner des heures chaque semaine.</p>
-<div class="price" data-eur="49 €" data-xof="35 000 FCFA">49 €</div>
-<p class="alt" data-eur="soit environ 35 000 FCFA" data-xof="soit environ 49 €">soit environ 35 000 FCFA</p>
-<ul><li>Guide pas à pas pour utiliser Claude au quotidien</li><li>Annexe prête à insérer dans Claude</li><li>Cas pratiques : ventes, organisation, rédaction</li><li>Mises à jour tous les 3 mois</li></ul>
-<a class="btn btn-o order" data-msg="Bonjour Tecunda ! Je veux le Kit IA Entrepreneur (49 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-entrepreneur" target="_blank" rel="noopener">Commander ce kit</a>
-</article>
-<article class="kit" data-kit="expert">
-<p class="who">Utilisateurs avancés</p>
-<h3>Kit IA Expert</h3>
-<p class="desc">Tu utilises déjà l'IA ? Fais-la travailler à ta place.</p>
-<div class="price" data-eur="119 €" data-xof="75 000 FCFA">119 €</div>
-<p class="alt" data-eur="soit environ 75 000 FCFA" data-xof="soit environ 119 €">soit environ 75 000 FCFA</p>
-<ul><li>Projets et skills Claude prêts à installer</li><li>Connecteurs : Gmail, Drive, Notion…</li><li>Prospection automatisée dans ton navigateur</li><li>Workflows complets à copier</li></ul>
-<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit IA Expert (119 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-expert" target="_blank" rel="noopener">Commander ce kit</a>
-</article>
-</div>
-<div class="pack">
-<div>
-<p class="who">Pack Business, 30 % d'économie</p>
-<h3>E-commerce + Entrepreneur + Expert</h3>
-<p>Les trois kits pour vendre, piloter ton business et automatiser, du premier pas jusqu'au niveau expert.</p>
-</div>
-<div class="buy">
-<div class="price"><s data-eur="207 €" data-xof="135 000">207 €</s><span data-eur="145 €" data-xof="95 000 FCFA">145 €</span></div>
-<p class="alt" data-eur="soit environ 95 000 FCFA" data-xof="soit environ 145 €">soit environ 95 000 FCFA</p>
-<a class="btn btn-o order" data-msg="Bonjour Tecunda ! Je veux le Pack Business (E-commerce + Entrepreneur + Expert, 145 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=pack-business" target="_blank" rel="noopener">Prendre le pack</a>
-</div>
-</div>
-<div class="trust">
-<span>📩 <b>Commande en DM</b> sur Instagram</span>
-<span>🔁 <b>Mises à jour</b> tous les 3 mois</span>
-<span>✅ <b>Un seul achat</b>, sans abonnement</span>
-</div>
-</div>
-</section>
-<section id="kit-muse">
-<div class="wrap">
-<span class="kicker"><i></i>Nouveau · Muse, l'agent IA de Meta</span>
-<h2>Le Kit Muse : fais travailler Muse pour toi.</h2>
-<p class="sub">Muse ne se contente pas de répondre : il agit pour toi, des e-mails aux recherches en passant par l'organisation de ta semaine. Le Kit Muse te donne les bons prompts, les bonnes routines et les règles de sécurité pour t'en servir dès maintenant. Mis à jour à chaque nouveauté de Muse.</p>
-<div class="finder">
-<p>Tu découvres Muse ? Prends l'Essentiel. Pour ton business, prends le Pro.</p>
-<div class="cur" role="group" aria-label="Devise">
-<button type="button" data-cur="eur" aria-pressed="true">€</button>
-<button type="button" data-cur="xof" aria-pressed="false">FCFA</button>
-</div>
-</div>
-<div class="kits kits3">
-<article class="kit" data-kit="muse-essentiel">
-<p class="who">Pour découvrir Muse</p>
-<h3>Kit Muse Essentiel</h3>
-<p class="desc">Prendre en main l'agent IA de Meta en 7 jours, sans risque pour tes comptes.</p>
-<div class="price" data-eur="19 €" data-xof="12 500 FCFA">19 €</div>
-<p class="alt" data-eur="soit environ 12 500 FCFA" data-xof="soit environ 19 €">soit environ 12 500 FCFA</p>
-<ul><li>Guide de 16 pages</li><li>25 prompts prêts à copier</li><li>Parcours de 7 jours pour bien démarrer</li><li>Méthode CADRE et 7 règles de sécurité</li></ul>
-<p class="upnote">Envie d'aller plus loin ? Passe au Pro avec 30 € de réduction pendant 14 jours.</p>
-<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit Muse Essentiel (19 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-muse-essentiel" target="_blank" rel="noopener">Commander ce kit</a>
-</article>
-<article class="kit star" data-kit="muse-pro">
-<span class="badge">Le plus complet</span>
-<p class="who">Entrepreneurs et indépendants</p>
-<h3>Kit Muse Pro</h3>
-<p class="desc">Faire travailler Muse pour ton business, et le combiner avec Claude.</p>
-<div class="price" data-eur="49 €" data-xof="35 000 FCFA">49 €</div>
-<p class="alt" data-eur="soit environ 35 000 FCFA" data-xof="soit environ 49 €">soit environ 35 000 FCFA</p>
-<ul><li>Guide de 32 pages</li><li>62 prompts, dont 37 pour le business</li><li>Espaces, routines et 18 scénarios métiers</li><li>Muse + Claude et programme de 30 jours</li></ul>
-<a class="btn btn-o order" data-msg="Bonjour Tecunda ! Je veux le Kit Muse Pro (49 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-muse-pro" target="_blank" rel="noopener">Commander ce kit</a>
-</article>
-<article class="kit" data-kit="muse-premium">
-<p class="who">Avec accompagnement</p>
-<h3>Kit Muse Premium</h3>
-<p class="desc">Tout le Kit Pro, et on configure Muse avec toi.</p>
-<div class="price" data-eur="149 €" data-xof="98 000 FCFA">149 €</div>
-<p class="alt" data-eur="soit environ 98 000 FCFA" data-xof="soit environ 149 €">soit environ 98 000 FCFA</p>
-<ul><li>Tout le contenu du Kit Muse Pro</li><li>1 h de configuration en visio</li><li>30 jours de support sur WhatsApp</li><li>Mises à jour à vie</li></ul>
-<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit Muse Premium (149 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-muse-premium" target="_blank" rel="noopener">Commander ce kit</a>
-</article>
-</div>
-<p class="legal">Kit indépendant réalisé par Tecunda. Muse est une marque de Meta Platforms ; ce kit n'est ni affilié ni approuvé par Meta.</p>
-</div>
-</section>
-<section class="clubband" id="club">
-<div class="wrap">
-<div class="cb-top">
-<div>
-<span class="kicker kicker-dark"><i></i>Gratuit · sur WhatsApp</span>
-<h2>Le Tecunda Business Club : le réseau des entrepreneurs d'Afrique de l'Ouest.</h2>
-<p class="sub">Des clients, des partenaires et des opportunités, du Sénégal au Ghana et jusqu'à la diaspora. Chaque membre est présenté, classé par secteur et mis en relation avec les bonnes personnes.</p>
-<div class="ctas">
-<a class="btn btn-o" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>Rejoindre le club gratuitement</a>
-</div>
-<div class="facts facts-dark">
-<div><b>160+</b>membres</div>
-<div><b>11</b>pays et la diaspora</div>
-<div><b>Chaque lundi</b>annuaire mis à jour</div>
-</div>
-</div>
-<div class="mosaic" aria-hidden="true">
-<span class="t-or"></span><span class="t-am c"></span><span class="tri-gr"></span><span class="t-sd c"></span>
-<span class="t-sd"></span><span class="ring"></span><span class="t-or c"></span><span class="tri-or"></span>
-<span class="half"></span><span class="t-sd"></span><span class="t-gr c"></span><span class="t-am"></span>
-<span class="t-gr c"></span><span class="tri-sd"></span><span class="t-or"></span><span class="t-sd c"></span>
-</div>
-</div>
-<div class="flags"><span>🇸🇳 Sénégal</span><span>🇨🇮 Côte d'Ivoire</span><span>🇲🇱 Mali</span><span>🇬🇳 Guinée</span><span>🇧🇫 Burkina Faso</span><span>🇧🇯 Bénin</span><span>🇹🇬 Togo</span><span>🇳🇪 Niger</span><span>🇲🇷 Mauritanie</span><span>🇬🇭 Ghana</span><span>🌍 Diaspora</span></div>
-</div>
-</section>
-<section>
-<div class="wrap">
-<h2>Ce que le club t'apporte.</h2>
-<p class="sub">Tecunda est né de l'apport d'affaires entre l'Afrique et l'Europe : un réseau qui te ramène des affaires, pas des notifications.</p>
-<div class="benefits">
-<div class="benefit"><div class="ic o" aria-hidden="true">🤝</div><div><h3>Mises en relation</h3><p>Clients, fournisseurs, partenaires, investisseurs : on te connecte aux bons interlocuteurs.</p></div></div>
-<div class="benefit"><div class="ic a" aria-hidden="true">📇</div><div><h3>Annuaire des membres</h3><p>Qui fait quoi, dans quel pays, classé par secteur et mis à jour chaque lundi.</p></div></div>
-<div class="benefit"><div class="ic g" aria-hidden="true">📈</div><div><h3>Contenu business</h3><p>Économie africaine, mobile money et IA décryptés par Teku, notre robot, sur TikTok et Instagram.</p></div></div>
-<div class="benefit"><div class="ic g" aria-hidden="true">🎤</div><div><h3>Événements</h3><p>Lives, rencontres et sessions thématiques pour échanger avec d'autres entrepreneurs.</p></div></div>
-<div class="benefit"><div class="ic o" aria-hidden="true">🧠</div><div><h3>Outils et IA</h3><p>Des méthodes concrètes pour vendre, prospecter et gagner du temps avec l'intelligence artificielle.</p></div></div>
-<div class="benefit"><div class="ic a" aria-hidden="true">🚀</div><div><h3>Accès prioritaire</h3><p>Les membres seront les premiers vendeurs sur la marketplace Tecunda.</p></div></div>
-</div>
-<div class="ctas" style="margin-top:44px"><a class="btn btn-o" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club gratuitement</a></div>
-</div>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="flash">Flash info</span>
+      <h1>Un nouveau pays africain vient d'être créé.</h1>
+      <p class="lead">Il s'appelle Tecunda. Pas de visa, pas de frontières, pas de barrière de langue&nbsp;: sa seule monnaie, ce sont les opportunités. Entre gratuitement dans son club d'affaires, puis équipe-toi d'un kit IA pour faire décoller ton activité.</p>
+      <div class="gates">
+        <div class="gate">
+          <p class="sign a"><b aria-hidden="true">A</b>Porte A</p>
+          <p class="gate-t">Le club d'affaires</p>
+          <p class="gate-d">Gratuit, sur WhatsApp.<span class="more"> Des entrepreneurs de 10&nbsp;pays et de la diaspora.</span></p>
+          <a class="btn btn-green" href="#club">Obtenir mon passeport</a>
+        </div>
+        <div class="gate">
+          <p class="sign b"><b aria-hidden="true">B</b>Porte B</p>
+          <p class="gate-t">Les kits IA</p>
+          <p class="gate-d">Dès 15&nbsp;€, un seul achat.<span class="more"> Du premier pas jusqu'au niveau expert.</span></p>
+          <a class="btn btn-orange" href="#kits">Choisir mon kit</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="board" aria-label="Tableau des départs vers Tecunda">
+      <div class="board-top"><h2>Départs vers Tecunda</h2><span>TCD</span></div>
+      <ol>
+        <li class="brow"><span class="flaps" aria-label="DSS"><i class="fl">D</i><i class="fl">S</i><i class="fl">S</i></span><span class="city">Dakar<small>Sénégal</small></span><span class="stat go">Embarquement</span></li>
+        <li class="brow"><span class="flaps" aria-label="ABJ"><i class="fl">A</i><i class="fl">B</i><i class="fl">J</i></span><span class="city">Abidjan<small>Côte d'Ivoire</small></span><span class="stat">À l'heure</span></li>
+        <li class="brow"><span class="flaps" aria-label="ACC"><i class="fl">A</i><i class="fl">C</i><i class="fl">C</i></span><span class="city">Accra<small>Ghana</small></span><span class="stat go">Embarquement</span></li>
+        <li class="brow"><span class="flaps" aria-label="CDG"><i class="fl">C</i><i class="fl">D</i><i class="fl">G</i></span><span class="city">Paris<small>Diaspora</small></span><span class="stat">À l'heure</span></li>
+        <li class="brow"><span class="flaps" aria-label="BKO"><i class="fl">B</i><i class="fl">K</i><i class="fl">O</i></span><span class="city">Bamako<small>Mali</small></span><span class="stat">À l'heure</span></li>
+        <li class="brow"><span class="flaps" aria-label="LFW"><i class="fl">L</i><i class="fl">F</i><i class="fl">W</i></span><span class="city">Lomé<small>Togo</small></span><span class="stat go">Porte ouverte</span></li>
+        <li class="brow"><span class="flaps" aria-label="COO"><i class="fl">C</i><i class="fl">O</i><i class="fl">O</i></span><span class="city">Cotonou<small>Bénin</small></span><span class="stat">À l'heure</span></li>
+        <li class="brow"><span class="flaps" aria-label="OUA"><i class="fl">O</i><i class="fl">U</i><i class="fl">A</i></span><span class="city">Ouagadougou<small>Burkina Faso</small></span><span class="stat">À l'heure</span></li>
+      </ol>
+      <div class="board-foot"><span>Visa&nbsp;: <b>non requis</b></span><span>Conakry, Niamey, Nouakchott…</span></div>
+    </div>
+  </div>
 </section>
 
-<section id="commander">
-<div class="wrap">
-<h2>Commander se fait en DM Instagram.</h2>
-<p class="sub">Pas de formulaire à remplir : un clic, et on sait tout de suite quel kit tu veux.</p>
-<div class="steps">
-<div class="step"><h3>Choisis ton kit</h3><p>Clique sur « Commander ce kit » : ton message est copié automatiquement et Instagram s'ouvre sur notre compte @tec.unda (dans l'appli sur téléphone).</p></div>
-<div class="step"><h3>Colle et envoie</h3><p>Appuie sur « Message » si besoin, colle le message et envoie-le. On sait directement quel kit t'intéresse.</p></div>
-<div class="step"><h3>Reçois ton kit</h3><p>On te répond en DM avec toutes les infos, puis tu reçois ton kit et son mode d'emploi.</p></div>
-</div>
-</div>
+<!-- LE PAYS -->
+<section class="sec" id="pays">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Un pays sans frontières, pensé pour faire des affaires.</h2>
+      <p class="lead">Tecunda est né de l'apport d'affaires entre l'Afrique et l'Europe. Un réseau qui te ramène des affaires, pas des notifications. Sa constitution tient en quatre articles.</p>
+    </div>
+    <div class="articles">
+      <div class="art"><p class="n">Article 1</p><h3>Pas de visa</h3><p>L'entrée dans le club d'affaires est gratuite. Il suffit de te présenter.</p></div>
+      <div class="art"><p class="n">Article 2</p><h3>Pas de frontières</h3><p>Sénégal, Côte d'Ivoire, Mali, Guinée, Burkina Faso, Bénin, Togo, Niger, Mauritanie, Ghana et la diaspora&nbsp;: un seul réseau.</p></div>
+      <div class="art"><p class="n">Article 3</p><h3>Pas de barrière de langue</h3><p>Francophones et anglophones, d'Afrique et d'ailleurs&nbsp;: ici, tout le monde parle business.</p></div>
+      <div class="art"><p class="n">Article 4</p><h3>Une seule monnaie&nbsp;: les opportunités</h3><p>Clients, partenaires, investisseurs&nbsp;: chaque citoyen en apporte et en reçoit.</p></div>
+    </div>
+
+    <div class="country">
+      <div class="country-intro">
+        <h3>Huit provinces, une capitale.</h3>
+        <p>Chaque province rassemble un métier. Touche-en une pour voir qui y vit et ce qu'on y échange, puis installe-toi dans la tienne.</p>
+      </div>
+      <div class="prov-panel" id="prov-panel" aria-live="polite">
+          <p class="kind" id="prov-kind">La capitale</p>
+          <h4 id="prov-name">Le groupe WhatsApp du club</h4>
+          <p id="prov-who">C'est là que les huit provinces se retrouvent. Chaque semaine, un sujet, un annuaire à jour et de vraies rencontres.</p>
+          <ul class="trade" id="prov-trade"><li>Sujet de la semaine</li><li>Annuaire chaque lundi</li><li>Rencontres</li></ul>
+          <button class="btn btn-green js-only" type="button" id="prov-go">Entrer dans la capitale</button>
+      </div>
+      <div class="map-frame">
+        <span class="map-legend">Frontières&nbsp;: aucune</span>
+        <div class="map" role="group" aria-label="Carte des provinces de Tecunda">
+          <button class="tile t-or" type="button" data-prov="fondateurs" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff"/><circle cx="50" cy="50" r="18" fill="#252324"/></svg><span>Fondateurs</span></button>
+          <button class="tile t-wh" type="button" data-prov="invest" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><polygon points="4,4 96,4 96,96" fill="#3A6F2B"/></svg><span>Investisseurs</span></button>
+          <button class="tile t-ti" type="button" data-prov="tech" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="42" height="42" fill="#252324"/><rect x="54" y="4" width="42" height="42" fill="#FE4C06"/><rect x="4" y="54" width="42" height="42" fill="#FE4C06"/><rect x="54" y="54" width="42" height="42" fill="#252324"/></svg><span>Tech</span></button>
+          <button class="tile t-gr" type="button" data-prov="pme" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96A46 46 0 0 1 96 96z" fill="#fff"/><rect x="4" y="20" width="92" height="10" fill="#FF8B00"/></svg><span>PME</span></button>
+          <button class="tile t-ink capital" type="button" data-prov="capitale" aria-pressed="true">
+            <span class="badge-teku"><svg viewBox="0 0 120 150" aria-hidden="true"><use href="#teku"/></svg></span><span>Capitale</span></button>
+          <button class="tile t-am" type="button" data-prov="createurs" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="none" stroke="#252324" stroke-width="14"/><polygon points="42,36 66,50 42,64" fill="#252324"/></svg><span>Créateurs</span></button>
+          <button class="tile t-ink" type="button" data-prov="conseil" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,6 96,94 4,94" fill="#FE4C06"/></svg><span>Conseil</span></button>
+          <button class="tile t-ti" type="button" data-prov="apporteurs" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 20L80 32L30 80L84 82" fill="none" stroke="#252324" stroke-width="5"/><circle cx="18" cy="20" r="12" fill="#FE4C06"/><circle cx="80" cy="32" r="12" fill="#3A6F2B"/><circle cx="30" cy="80" r="12" fill="#FF8B00"/><circle cx="84" cy="82" r="12" fill="#FE4C06"/></svg><span>Apporteurs</span></button>
+          <button class="tile t-gr" type="button" data-prov="immo" aria-pressed="false">
+            <svg class="sh" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 96,46 4,46" fill="#FF8B00"/><rect x="14" y="46" width="72" height="50" fill="#fff"/><rect x="42" y="66" width="16" height="30" fill="#3A6F2B"/></svg><span>Immobilier</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="sand" id="affiliation">
-<div class="wrap">
-<div class="aff">
-<div>
-<h2>Recommande les kits, gagne de l'argent.</h2>
-<p>Tu connais des étudiants, des commerçants ou des dirigeants ? Deviens affilié Tecunda : environ 20 % du prix pour chaque kit vendu grâce à toi.</p>
-<div class="ctas" style="margin-top:24px"><a class="btn btn-dark order" data-msg="Bonjour Tecunda ! Je veux devenir affilié des Kits IA. Comment ça marche ?" href="https://ig.me/m/tec.unda?ref=affiliation" target="_blank" rel="noopener">Devenir affilié</a></div>
-</div>
-<div class="rates" aria-label="Commission par kit">
-<div><span>Kit Étudiant</span><b>2 000 FCFA</b></div>
-<div><span>Kit E-commerce</span><b>5 000 FCFA</b></div>
-<div><span>Kit Entrepreneur</span><b>6 500 FCFA</b></div>
-<div><span>Kit Expert</span><b>15 000 FCFA</b></div>
-<div><span>Kit Muse</span><b>2 500 à 19 500 FCFA</b></div>
-</div>
-</div>
-</div>
+
+<!-- CLUB : BUREAU D'IMMIGRATION -->
+<section class="sec" id="club">
+  <div class="wrap">
+    <div class="club-head">
+      <div>
+        <p class="sign desk"><b aria-hidden="true"><svg viewBox="0 0 12 12"><polygon points="0,0 12,0 12,12" fill="#fff"/></svg></b>Bureau d'immigration, Porte A</p>
+        <h2>Ton passeport Tecunda, en deux minutes.</h2>
+        <p class="lead">Remplis ta fiche&nbsp;: on tamponne ton passeport et on prépare ta présentation pour le groupe WhatsApp du Tecunda Business Club. En arrivant, tu entres dans l'annuaire des citoyens.</p>
+        <p class="census">Déjà 160+ citoyens, de Dakar à Accra jusqu'à la diaspora.</p>
+      </div>
+      <div class="officer" aria-hidden="true">
+        <svg viewBox="0 0 120 150"><use href="#teku"/></svg>
+        <p class="bubble">Bip. Ici Teku, agent d'immigration. Pas de visa à payer&nbsp;: l'entrée est gratuite.</p>
+      </div>
+    </div>
+
+    <noscript><p style="margin-top:32px"><a class="btn btn-green" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club sur WhatsApp</a></p></noscript>
+
+    <div class="imm js-only">
+      <form class="form" id="pp-form" novalidate>
+        <fieldset>
+          <legend><span class="n">1</span>D'où pars-tu&nbsp;?</legend>
+          <div class="chips" id="c-country"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">2</span>Comment tu t'appelles&nbsp;?</legend>
+          <div class="fields2">
+            <label class="f">Prénom<input id="in-first" name="prenom" autocomplete="given-name" maxlength="30"></label>
+            <label class="f">Nom<input id="in-last" name="nom" autocomplete="family-name" maxlength="30"></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">3</span>Dans quelle province tu t'installes&nbsp;?</legend>
+          <div class="chips" id="c-prov"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">4</span>Qu'est-ce que tu viens chercher&nbsp;? <em>plusieurs choix possibles</em></legend>
+          <div class="chips" id="c-seek"></div>
+        </fieldset>
+        <div class="submit-row">
+          <button class="btn btn-green" type="submit">Tamponner mon passeport</button>
+          <p class="note">Rien n'est envoyé ni enregistré&nbsp;: ton passeport est créé sur ton écran.</p>
+        </div>
+        <p class="err" id="pp-err" role="alert"></p>
+        <p class="direct">Tu préfères entrer directement&nbsp;? <a class="link" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le groupe WhatsApp</a></p>
+      </form>
+
+      <div class="pp-col">
+        <div class="passport" id="passport" aria-label="Aperçu de ton passeport Tecunda">
+          <div class="pp-strip"><span class="pl"><svg aria-hidden="true"><use href="#logo"/></svg>Tecunda</span><span>Passeport / Passport</span></div>
+          <div class="pp-page">
+            <div class="pp-grid">
+              <div class="pp-photo" aria-hidden="true">
+                <svg class="sil" viewBox="0 0 80 80"><circle cx="40" cy="28" r="16" fill="#252324"/><path d="M8 80c2-20 16-30 32-30s30 10 32 30z" fill="#252324"/></svg>
+                <span class="ini" id="pp-ini"></span>
+                <svg class="mk"><use href="#logo"/></svg>
+              </div>
+              <dl class="pp-fields">
+                <div><dt>Type / Type</dt><dd>P</dd></div>
+                <div><dt>N° / No.</dt><dd id="pp-num">TC000000</dd></div>
+                <div class="wide"><dt>Nom / Surname</dt><dd id="pp-last">—</dd></div>
+                <div class="wide"><dt>Prénoms / Given names</dt><dd id="pp-first">—</dd></div>
+                <div><dt>Nationalité / Nationality</dt><dd>Tecunda</dd></div>
+                <div><dt>Monnaie / Currency</dt><dd>Opportunités</dd></div>
+                <div class="wide"><dt>Départ / Departure</dt><dd id="pp-from">—</dd></div>
+                <div><dt>Province / Province</dt><dd id="pp-prov">—</dd></div>
+                <div><dt>Délivré le / Issued</dt><dd id="pp-date">—</dd></div>
+                <div class="wide"><dt>Recherche / Seeking</dt><dd id="pp-seek">—</dd></div>
+              </dl>
+            </div>
+            <div class="mrz" id="pp-mrz" aria-hidden="true"></div>
+            <svg class="pp-stamp" viewBox="0 0 160 160" aria-hidden="true">
+              <defs><path id="stamp-c" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+              <circle cx="80" cy="80" r="74" fill="none" stroke="currentColor" stroke-width="4"/>
+              <circle cx="80" cy="80" r="44" fill="none" stroke="currentColor" stroke-width="2"/>
+              <text font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="2.6" fill="currentColor"><textPath href="#stamp-c">ENTRÉE ACCORDÉE ★ TECUNDA ★ TCD ★</textPath></text>
+              <text x="80" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="currentColor">VISA</text>
+              <text x="80" y="96" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="currentColor" id="stamp-date">00.00.00</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="board-pass" id="boarding" hidden>
+      <h3 class="bp-title" id="bp-title" tabindex="-1">Visa accordé. Bienvenue à Tecunda&nbsp;!</h3>
+      <div class="bpass">
+        <div class="bp-main">
+          <div class="bp-head">Carte d'embarquement<span>Vol TC 001</span></div>
+          <div class="bp-route">
+            <div><b id="bp-code">DSS</b><small id="bp-city">Dakar</small></div>
+            <span class="path" aria-hidden="true"><svg><use href="#plane"/></svg></span>
+            <div><b>TCD</b><small>Tecunda</small></div>
+          </div>
+          <dl class="bp-fields">
+            <div><dt>Passager</dt><dd id="bp-name">—</dd></div>
+            <div><dt>Porte</dt><dd>A, WhatsApp</dd></div>
+            <div><dt>Classe</dt><dd id="bp-class">—</dd></div>
+            <div><dt>Embarquement</dt><dd>Maintenant</dd></div>
+          </dl>
+        </div>
+        <div class="bp-stub">
+          <div class="barcode" aria-hidden="true"></div>
+          <a class="btn btn-green" id="bp-wa" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Embarquer sur WhatsApp</a>
+          <p class="small">Ta présentation est copiée en un clic&nbsp;: dans le groupe, colle-la et envoie-la.</p>
+        </div>
+      </div>
+      <div class="after">
+        <div class="intro-box">
+          <h4>Ta présentation pour le groupe</h4>
+          <p id="bp-intro"></p>
+          <button class="btn btn-sm btn-line" type="button" id="bp-copy">Copier ma présentation</button>
+        </div>
+        <div class="next-box">
+          <a class="btn btn-orange" href="#kits">Prochaine escale&nbsp;: choisir mon kit IA</a>
+          <p>Pas de WhatsApp&nbsp;? <a class="link order" href="https://ig.me/m/tec.unda?ref=club" target="_blank" rel="noopener" data-msg="CLUB">Envoie « CLUB » en DM sur Instagram</a>.</p>
+          <p>Fais une capture de ton passeport et partage-la en story en identifiant @tec.unda.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stamps-head">
+      <h2>Ce que ton passeport ouvre.</h2>
+    </div>
+    <div class="stamps">
+      <div class="stamp" style="--r:-1.4deg"><div class="stamp-in"><h3>Mises en relation</h3><p>Clients, fournisseurs, partenaires, investisseurs&nbsp;: tu dis ce que tu cherches, on te présente aux bonnes personnes.</p><span class="when">Sur demande, en privé</span></div></div>
+      <div class="stamp ink" style="--r:1deg"><div class="stamp-in"><h3>Annuaire des citoyens</h3><p>Qui fait quoi, dans quel pays, classé par secteur. Tu y entres dès ta présentation.</p><span class="when">Mis à jour chaque lundi</span></div></div>
+      <div class="stamp or" style="--r:-.6deg"><div class="stamp-in"><h3>Sujet de la semaine</h3><p>Un thème business par semaine pour échanger, apprendre et se faire connaître.</p><span class="when">Chaque semaine</span></div></div>
+      <div class="stamp or" style="--r:1.3deg"><div class="stamp-in"><h3>Rencontres et lives</h3><p>Lives, rencontres et sessions thématiques pour échanger avec d'autres entrepreneurs.</p><span class="when">En ligne et en vrai</span></div></div>
+      <div class="stamp" style="--r:-1deg"><div class="stamp-in"><h3>Contenu business</h3><p>Économie africaine, mobile money et IA décryptés par Teku, notre robot.</p><span class="when">TikTok et Instagram</span></div></div>
+      <div class="stamp ink" style="--r:.8deg"><div class="stamp-in"><h3>Accès prioritaire</h3><p>Les citoyens du club seront les premiers vendeurs de la marketplace Tecunda.</p><span class="when">Ouverture en 2027</span></div></div>
+    </div>
+  </div>
 </section>
-<section id="faq">
-<div class="wrap faq">
-<div>
-<h2>Tes questions, nos réponses.</h2>
-<p class="sub">Une autre question ? Écris-nous sur Instagram.</p>
-<a class="btn btn-line" href="https://ig.me/m/tec.unda?ref=question" target="_blank" rel="noopener">Poser ma question</a>
-</div>
-<div>
-<details><summary>Quel kit choisir ?</summary><p>Utilise le sélecteur « Je suis » plus haut. En résumé : Étudiant pour les études et la recherche d'emploi, E-commerce si tu vends en ligne, Entrepreneur si tu diriges une activité, Expert si tu utilises déjà l'IA tous les jours. Pour Muse, l'agent IA de Meta : Essentiel pour découvrir, Pro pour ton business, Premium si tu veux qu'on le configure avec toi.</p></details>
-<details><summary>C'est quoi Muse ?</summary><p>Muse est l'agent IA personnel de Meta. Il ne fait pas que répondre : avec ton accord, il peut rédiger des e-mails, comparer des prix, préparer un voyage ou organiser tes rendez-vous. Il s'utilise gratuitement, dans certaines limites d'usage. Le Kit Muse t'apprend à t'en servir vite et en sécurité.</p></details>
-<details><summary>Le Kit Muse est-il un produit officiel de Meta ?</summary><p>Non. C'est un kit indépendant réalisé par Tecunda. Muse est une marque de Meta Platforms ; ce kit n'est ni affilié ni approuvé par Meta.</p></details>
-<details><summary>Comment je commande ?</summary><p>Clique sur « Commander ce kit » : le message est copié et l'appli Instagram s'ouvre sur notre compte. Appuie sur « Message », colle le message et envoie-le. On te répond avec toutes les infos.</p></details>
-<details><summary>Faut-il payer un abonnement à Claude ?</summary><p>Les kits Étudiant, E-commerce et Entrepreneur fonctionnent avec la version gratuite de Claude. Certaines fonctions du Kit Expert, comme les connecteurs ou l'automatisation dans le navigateur, peuvent demander un abonnement Claude payant.</p></details>
-<details><summary>C'est un abonnement ?</summary><p>Non. Un seul achat, et les mises à jour du kit tous les 3 mois sont incluses.</p></details>
-<details><summary>Y a-t-il un accompagnement ?</summary><p>Les kits sont des auto-formations complètes : tout est expliqué pas à pas pour que tu avances seul, à ton rythme. Seul le Kit Muse Premium inclut 1 h de configuration en visio et 30 jours de support sur WhatsApp.</p></details>
-<details><summary>Je n'ai jamais utilisé l'IA, c'est pour moi ?</summary><p>Oui. Les kits Étudiant, E-commerce et Entrepreneur, ainsi que le Kit Muse Essentiel, partent de zéro. Seul le Kit Expert suppose que tu utilises déjà l'IA.</p></details>
-</div>
-</div>
+
+<!-- KITS IA -->
+<section class="sec" id="kits">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sign b"><b aria-hidden="true">B</b>Porte B, kits IA</p>
+      <h2>Équipe-toi avant de décoller.</h2>
+      <p class="lead">Des auto-formations pensées pour l'Afrique de l'Ouest et la diaspora. Clique sur «&nbsp;Commander ce kit&nbsp;»&nbsp;: ton message est prêt, tu n'as plus qu'à l'envoyer en DM Instagram.</p>
+    </div>
+
+    <div class="kits-controls">
+      <div class="picker" role="group" aria-label="Trouver mon kit">
+        <span>Je suis&nbsp;:</span>
+        <button class="chip" type="button" data-pick="etudiant" aria-pressed="false">Étudiant</button>
+        <button class="chip" type="button" data-pick="ecom" aria-pressed="false">E-commerçant</button>
+        <button class="chip" type="button" data-pick="entrepreneur" aria-pressed="false">Entrepreneur</button>
+        <button class="chip" type="button" data-pick="expert" aria-pressed="false">Déjà à l'aise avec l'IA</button>
+      </div>
+      <div class="seg" role="group" aria-label="Devise">
+        <button type="button" data-cur="eur" aria-pressed="true">€</button>
+        <button type="button" data-cur="xof" aria-pressed="false">FCFA</button>
+      </div>
+    </div>
+
+    <div class="tickets quad" id="kit-grid">
+      <article class="ticket" data-kit="etudiant">
+        <div class="t-main">
+          <div class="t-tags"><span class="lvl">Niveau débutant</span><span class="badge yours">Ton kit</span></div>
+          <p class="who">Étudiants et jeunes diplômés</p>
+          <h3>Kit IA Étudiant</h3>
+          <p class="desc">Réussir tes études et décrocher ton premier stage ou ton premier job avec l'IA.</p>
+          <ul><li>Réviser, résumer et préparer tes examens</li><li>Mémoires, exposés et dossiers mieux écrits</li><li>CV, lettre de motivation et entretiens</li><li>Annexe prête à insérer dans Claude</li></ul>
+        </div>
+        <div class="t-stub">
+          <div><p class="price" data-eur="15&nbsp;€" data-xof="10&nbsp;000&nbsp;FCFA">15&nbsp;€</p><p class="alt" data-eur="soit environ 10&nbsp;000&nbsp;FCFA" data-xof="soit environ 15&nbsp;€">soit environ 10&nbsp;000&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=kit-etudiant" target="_blank" rel="noopener" data-name="Kit IA Étudiant" data-price-eur="15 €" data-price-xof="10 000 FCFA">Commander ce kit</a>
+        </div>
+      </article>
+
+      <article class="ticket" data-kit="ecom">
+        <div class="t-main">
+          <div class="t-tags"><span class="badge">Nouveau</span><span class="lvl">Niveau débutant</span><span class="badge yours">Ton kit</span></div>
+          <p class="who">Vendeurs en ligne</p>
+          <h3>Kit IA E-commerce</h3>
+          <p class="desc">Vendre plus sur WhatsApp, Instagram, TikTok ou ta boutique en ligne.</p>
+          <ul><li>Fiches produits qui donnent envie d'acheter</li><li>Posts, visuels et scripts pour tes réseaux</li><li>Réponses clients, relances et suivi des commandes</li><li>Prix, promos et idées de nouveaux produits</li></ul>
+        </div>
+        <div class="t-stub">
+          <div><p class="price" data-eur="39&nbsp;€" data-xof="25&nbsp;000&nbsp;FCFA">39&nbsp;€</p><p class="alt" data-eur="soit environ 25&nbsp;000&nbsp;FCFA" data-xof="soit environ 39&nbsp;€">soit environ 25&nbsp;000&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=kit-ecommerce" target="_blank" rel="noopener" data-name="Kit IA E-commerce" data-price-eur="39 €" data-price-xof="25 000 FCFA">Commander ce kit</a>
+        </div>
+      </article>
+
+      <article class="ticket" data-kit="entrepreneur">
+        <div class="t-main">
+          <div class="t-tags"><span class="badge hot">Le plus choisi</span><span class="lvl">Niveau débutant</span><span class="badge yours">Ton kit</span></div>
+          <p class="who">Dirigeants et indépendants</p>
+          <h3>Kit IA Entrepreneur</h3>
+          <p class="desc">Piloter ton business avec Claude et gagner des heures chaque semaine.</p>
+          <ul><li>Guide pas à pas pour utiliser Claude au quotidien</li><li>Annexe prête à insérer dans Claude</li><li>Cas pratiques&nbsp;: ventes, organisation, rédaction</li><li>Mises à jour tous les 3&nbsp;mois</li></ul>
+        </div>
+        <div class="t-stub">
+          <div><p class="price" data-eur="49&nbsp;€" data-xof="35&nbsp;000&nbsp;FCFA">49&nbsp;€</p><p class="alt" data-eur="soit environ 35&nbsp;000&nbsp;FCFA" data-xof="soit environ 49&nbsp;€">soit environ 35&nbsp;000&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=kit-entrepreneur" target="_blank" rel="noopener" data-name="Kit IA Entrepreneur" data-price-eur="49 €" data-price-xof="35 000 FCFA">Commander ce kit</a>
+        </div>
+      </article>
+
+      <article class="ticket" data-kit="expert">
+        <div class="t-main">
+          <div class="t-tags"><span class="lvl">Niveau avancé</span><span class="badge yours">Ton kit</span></div>
+          <p class="who">Utilisateurs avancés</p>
+          <h3>Kit IA Expert</h3>
+          <p class="desc">Tu utilises déjà l'IA&nbsp;? Fais-la travailler à ta place.</p>
+          <ul><li>Projets et skills Claude prêts à installer</li><li>Connecteurs&nbsp;: Gmail, Drive, Notion…</li><li>Prospection automatisée dans ton navigateur</li><li>Workflows complets à copier</li></ul>
+        </div>
+        <div class="t-stub">
+          <div><p class="price" data-eur="119&nbsp;€" data-xof="75&nbsp;000&nbsp;FCFA">119&nbsp;€</p><p class="alt" data-eur="soit environ 75&nbsp;000&nbsp;FCFA" data-xof="soit environ 119&nbsp;€">soit environ 75&nbsp;000&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=kit-expert" target="_blank" rel="noopener" data-name="Kit IA Expert" data-price-eur="119 €" data-price-xof="75 000 FCFA">Commander ce kit</a>
+        </div>
+      </article>
+
+      <article class="ticket pass">
+        <div class="t-main">
+          <div class="t-tags"><span class="badge hot">30&nbsp;% d'économie</span></div>
+          <p class="who">E-commerce + Entrepreneur + Expert</p>
+          <h3>Pack Business</h3>
+          <p class="desc">Les trois kits pour vendre, piloter ton business et automatiser, du premier pas jusqu'au niveau expert.</p>
+          <ul><li>Kit IA E-commerce</li><li>Kit IA Entrepreneur</li><li>Kit IA Expert</li></ul>
+        </div>
+        <div class="t-stub">
+          <div><p class="price"><s data-eur="207&nbsp;€" data-xof="135&nbsp;000&nbsp;FCFA">207&nbsp;€</s> <span data-eur="145&nbsp;€" data-xof="95&nbsp;000&nbsp;FCFA">145&nbsp;€</span></p><p class="alt" data-eur="soit environ 95&nbsp;000&nbsp;FCFA" data-xof="soit environ 145&nbsp;€">soit environ 95&nbsp;000&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=pack-business" target="_blank" rel="noopener" data-name="Pack Business" data-price-eur="145 €" data-price-xof="95 000 FCFA">Prendre le pack</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="reassure">
+      <span><svg aria-hidden="true"><use href="#check"/></svg>Commande en DM sur Instagram</span>
+      <span><svg aria-hidden="true"><use href="#check"/></svg>Mises à jour tous les 3&nbsp;mois</span>
+      <span><svg aria-hidden="true"><use href="#check"/></svg>Un seul achat, sans abonnement</span>
+    </div>
+    <p class="crosslink">Pas encore citoyen de Tecunda&nbsp;? <a class="link" href="#club">Ton passeport est gratuit</a>.</p>
+  </div>
 </section>
-<section id="marketplace">
-<div class="wrap">
-<div class="mk">
-<div>
-<span class="soon">Ouverture en 2027</span>
-<h2>La marketplace B2B africaine.</h2>
-<p class="sub">Publie ton service ou ton produit digital, trouve des clients sur tout le continent et sois payé directement sur la plateforme.</p>
-<a class="btn btn-o" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Réserver ma place de vendeur</a>
-</div>
-<ul>
-<li><b>Gratuit</b> pour publier ton annonce au lancement</li>
-<li><b>Paiement sécurisé</b> intégré à la plateforme</li>
-<li><b>Visibilité</b> auprès de tout le réseau Tecunda</li>
-</ul>
-</div>
-</div>
+
+<!-- KIT MUSE -->
+<section class="sec" id="kit-muse">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sign b"><b aria-hidden="true">B</b>Porte B, nouveau&nbsp;: Muse, l'agent IA de Meta</p>
+      <h2>Le Kit Muse&nbsp;: fais travailler Muse pour toi.</h2>
+      <p class="lead">Muse ne se contente pas de répondre&nbsp;: il agit pour toi, des e-mails aux recherches en passant par l'organisation de ta semaine. Le Kit Muse te donne les bons prompts, les bonnes routines et les règles de sécurité pour t'en servir dès maintenant. Mis à jour à chaque nouveauté de Muse.</p>
+    </div>
+    <div class="kits-controls">
+      <p class="advice" style="margin:0">Tu découvres Muse&nbsp;? Prends l'Essentiel. Pour ton business, prends le Pro.</p>
+      <div class="seg" role="group" aria-label="Devise">
+        <button type="button" data-cur="eur" aria-pressed="true">€</button>
+        <button type="button" data-cur="xof" aria-pressed="false">FCFA</button>
+      </div>
+    </div>
+    <div class="tickets trio">
+      <article class="ticket">
+        <div class="t-main">
+          <div class="t-tags"><span class="lvl">Niveau débutant</span></div>
+          <p class="who">Pour découvrir Muse</p>
+          <h3>Kit Muse Essentiel</h3>
+          <p class="desc">Prendre en main l'agent IA de Meta en 7&nbsp;jours, sans risque pour tes comptes.</p>
+          <ul><li>Guide de 16&nbsp;pages</li><li>25 prompts prêts à copier</li><li>Parcours de 7&nbsp;jours pour bien démarrer</li><li>Méthode CADRE et 7 règles de sécurité</li></ul>
+          <p class="fine">Envie d'aller plus loin&nbsp;? Passe au Pro avec 30&nbsp;€ de réduction pendant 14&nbsp;jours.</p>
+        </div>
+        <div class="t-stub">
+          <div><p class="price" data-eur="19&nbsp;€" data-xof="12&nbsp;500&nbsp;FCFA">19&nbsp;€</p><p class="alt" data-eur="soit environ 12&nbsp;500&nbsp;FCFA" data-xof="soit environ 19&nbsp;€">soit environ 12&nbsp;500&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=kit-muse-essentiel" target="_blank" rel="noopener" data-name="Kit Muse Essentiel" data-price-eur="19 €" data-price-xof="12 500 FCFA">Commander ce kit</a>
+        </div>
+      </article>
+      <article class="ticket">
+        <div class="t-main">
+          <div class="t-tags"><span class="badge hot">Pour ton business</span></div>
+          <p class="who">Entrepreneurs et indépendants</p>
+          <h3>Kit Muse Pro</h3>
+          <p class="desc">Faire travailler Muse pour ton business, et le combiner avec Claude.</p>
+          <ul><li>Guide de 32&nbsp;pages</li><li>62 prompts, dont 37 pour le business</li><li>Espaces, routines et 18 scénarios métiers</li><li>Muse + Claude et programme de 30&nbsp;jours</li></ul>
+        </div>
+        <div class="t-stub">
+          <div><p class="price" data-eur="49&nbsp;€" data-xof="35&nbsp;000&nbsp;FCFA">49&nbsp;€</p><p class="alt" data-eur="soit environ 35&nbsp;000&nbsp;FCFA" data-xof="soit environ 49&nbsp;€">soit environ 35&nbsp;000&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=kit-muse-pro" target="_blank" rel="noopener" data-name="Kit Muse Pro" data-price-eur="49 €" data-price-xof="35 000 FCFA">Commander ce kit</a>
+        </div>
+      </article>
+      <article class="ticket">
+        <div class="t-main">
+          <div class="t-tags"><span class="lvl">Avec accompagnement</span></div>
+          <p class="who">On configure Muse avec toi</p>
+          <h3>Kit Muse Premium</h3>
+          <p class="desc">Tout le Kit Pro, et on configure Muse avec toi.</p>
+          <ul><li>Tout le contenu du Kit Muse Pro</li><li>1&nbsp;h de configuration en visio</li><li>30 jours de support sur WhatsApp</li><li>Mises à jour à vie</li></ul>
+        </div>
+        <div class="t-stub">
+          <div><p class="price" data-eur="149&nbsp;€" data-xof="98&nbsp;000&nbsp;FCFA">149&nbsp;€</p><p class="alt" data-eur="soit environ 98&nbsp;000&nbsp;FCFA" data-xof="soit environ 149&nbsp;€">soit environ 98&nbsp;000&nbsp;FCFA</p></div>
+          <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=kit-muse-premium" target="_blank" rel="noopener" data-name="Kit Muse Premium" data-price-eur="149 €" data-price-xof="98 000 FCFA">Commander ce kit</a>
+        </div>
+      </article>
+    </div>
+    <p class="disclaimer">Kit indépendant réalisé par Tecunda. Muse est une marque de Meta Platforms&nbsp;; ce kit n'est ni affilié ni approuvé par Meta.</p>
+  </div>
 </section>
-<section class="sand" id="rejoindre">
-<div class="wrap">
-<h2>Entrer dans le club, c'est gratuit.</h2>
-<p class="sub">Deux minutes suffisent.</p>
-<div class="steps">
-<div class="step"><h3>Rejoins la communauté</h3><p>Clique sur le lien WhatsApp et entre dans le Tecunda Business Club.</p></div>
-<div class="step"><h3>Présente-toi</h3><p>Ton nom, ton pays, ton secteur et ce que tu cherches : tu entres dans l'annuaire.</p></div>
-<div class="step"><h3>Fais des affaires</h3><p>Échange, propose tes services et laisse le réseau te mettre en relation.</p></div>
-</div>
-</div>
+
+<!-- COMMANDER + AFFILIATION -->
+<section class="sec" id="commander">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Commander se fait en DM Instagram.</h2>
+      <p class="lead">Pas de formulaire à remplir&nbsp;: un clic, et on sait tout de suite quel kit tu veux.</p>
+    </div>
+    <ol class="steps" style="list-style:none;padding:0;margin:0">
+      <li class="step"><span class="n">1</span><h3>Choisis ton kit</h3><p>Clique sur «&nbsp;Commander ce kit&nbsp;»&nbsp;: ton message est copié et Instagram s'ouvre sur notre compte @tec.unda.</p></li>
+      <li class="step"><span class="n">2</span><h3>Colle et envoie</h3><p>Appuie sur «&nbsp;Message&nbsp;» si besoin, colle le message et envoie-le. On sait directement quel kit t'intéresse.</p></li>
+      <li class="step"><span class="n">3</span><h3>Reçois ton kit</h3><p>On te répond en DM avec toutes les infos, puis tu reçois ton kit et son mode d'emploi.</p></li>
+    </ol>
+
+    <div class="aff" id="affiliation">
+      <div>
+        <h2>Recommande les kits, gagne de l'argent.</h2>
+        <p>Tu connais des étudiants, des commerçants ou des dirigeants&nbsp;? Deviens affilié Tecunda&nbsp;: environ 20&nbsp;% du prix pour chaque kit vendu grâce à toi.</p>
+        <a class="btn btn-orange order" href="https://ig.me/m/tec.unda?ref=affiliation" target="_blank" rel="noopener" data-msg="Bonjour Tecunda ! Je veux devenir affilié et recommander vos kits IA. Comment je fais ?">Devenir affilié</a>
+      </div>
+      <table>
+        <caption>Ce que tu gagnes par vente</caption>
+        <tbody>
+          <tr><td>Kit Étudiant</td><td>2&nbsp;000&nbsp;FCFA</td></tr>
+          <tr><td>Kit E-commerce</td><td>5&nbsp;000&nbsp;FCFA</td></tr>
+          <tr><td>Kit Entrepreneur</td><td>6&nbsp;500&nbsp;FCFA</td></tr>
+          <tr><td>Kit Expert</td><td>15&nbsp;000&nbsp;FCFA</td></tr>
+          <tr><td>Kit Muse</td><td>2&nbsp;500 à 19&nbsp;500&nbsp;FCFA</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 </section>
-<section class="final">
-<div class="wrap">
-<h2>L'Afrique qui entreprend t'attend.</h2>
-<p class="sub">Rejoins les entrepreneurs qui construisent le continent de demain.</p>
-<div class="ctas">
-<a class="btn btn-o" href="#kits">Choisir mon kit</a>
-<a class="btn btn-line" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club gratuitement</a>
-</div>
-</div>
+
+<!-- MARKETPLACE -->
+<section class="sec" id="marketplace">
+  <div class="wrap mk-grid">
+    <div>
+      <span class="opening">Ouverture en 2027</span>
+      <h2>La marketplace B2B africaine de Tecunda.</h2>
+      <p class="lead">Publie ton service ou ton produit digital, trouve des clients sur tout le continent et sois payé directement sur la plateforme.</p>
+      <div class="mk-cta">
+        <a class="btn btn-white" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Réserver ma place de vendeur</a>
+        <p>Les citoyens du club seront les premiers vendeurs.</p>
+      </div>
+    </div>
+    <ul class="mk-list">
+      <li><svg aria-hidden="true"><use href="#check"/></svg>Gratuit pour publier ton annonce au lancement</li>
+      <li><svg aria-hidden="true"><use href="#check"/></svg>Paiement sécurisé intégré à la plateforme</li>
+      <li><svg aria-hidden="true"><use href="#check"/></svg>Visibilité auprès de tout le réseau Tecunda</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div>
+      <h2>Tes questions, nos réponses.</h2>
+      <p class="lead">Une autre question&nbsp;? <a class="link order" href="https://ig.me/m/tec.unda?ref=question" target="_blank" rel="noopener" data-msg="Bonjour Tecunda ! J'ai une question :">Écris-nous sur Instagram</a>.</p>
+    </div>
+    <div>
+      <h3>Le club</h3>
+      <details><summary>Le club est-il vraiment gratuit&nbsp;?</summary><p>Oui. L'entrée dans le Tecunda Business Club est gratuite&nbsp;: tu rejoins le groupe WhatsApp, tu te présentes et tu entres dans l'annuaire des citoyens.</p></details>
+      <details><summary>Que se passe-t-il après mon passeport&nbsp;?</summary><p>Ta présentation (nom, pays, secteur, ce que tu cherches) est copiée. Tu rejoins le groupe WhatsApp, tu la colles et tu l'envoies&nbsp;: c'est elle qui te fait entrer dans l'annuaire et qui permet de te mettre en relation. Rien n'est enregistré sur ce site.</p></details>
+      <h3>Les kits</h3>
+      <details><summary>Quel kit choisir&nbsp;?</summary><p>Utilise le sélecteur «&nbsp;Je suis&nbsp;» plus haut. En résumé&nbsp;: Étudiant pour les études et la recherche d'emploi, E-commerce si tu vends en ligne, Entrepreneur si tu diriges une activité, Expert si tu utilises déjà l'IA tous les jours. Pour Muse, l'agent IA de Meta&nbsp;: Essentiel pour découvrir, Pro pour ton business, Premium si tu veux qu'on le configure avec toi.</p></details>
+      <details><summary>C'est quoi Muse&nbsp;?</summary><p>Muse est l'agent IA personnel de Meta. Il ne fait pas que répondre&nbsp;: avec ton accord, il peut rédiger des e-mails, comparer des prix, préparer un voyage ou organiser tes rendez-vous. Il s'utilise gratuitement, dans certaines limites d'usage. Le Kit Muse t'apprend à t'en servir vite et en sécurité.</p></details>
+      <details><summary>Le Kit Muse est-il un produit officiel de Meta&nbsp;?</summary><p>Non. C'est un kit indépendant réalisé par Tecunda. Muse est une marque de Meta Platforms&nbsp;; ce kit n'est ni affilié ni approuvé par Meta.</p></details>
+      <details><summary>Comment je commande&nbsp;?</summary><p>Clique sur «&nbsp;Commander ce kit&nbsp;»&nbsp;: le message est copié et l'appli Instagram s'ouvre sur notre compte. Appuie sur «&nbsp;Message&nbsp;», colle le message et envoie-le. On te répond avec toutes les infos.</p></details>
+      <details><summary>Faut-il payer un abonnement à Claude&nbsp;?</summary><p>Les kits Étudiant, E-commerce et Entrepreneur fonctionnent avec la version gratuite de Claude. Certaines fonctions du Kit Expert, comme les connecteurs ou l'automatisation dans le navigateur, peuvent demander un abonnement Claude payant.</p></details>
+      <details><summary>C'est un abonnement&nbsp;?</summary><p>Non. Un seul achat, et les mises à jour du kit tous les 3&nbsp;mois sont incluses.</p></details>
+      <details><summary>Y a-t-il un accompagnement&nbsp;?</summary><p>Les kits sont des auto-formations complètes&nbsp;: tout est expliqué pas à pas pour que tu avances seul, à ton rythme. Seul le Kit Muse Premium inclut 1&nbsp;h de configuration en visio et 30&nbsp;jours de support sur WhatsApp.</p></details>
+      <details><summary>Je n'ai jamais utilisé l'IA, c'est pour moi&nbsp;?</summary><p>Oui. Les kits Étudiant, E-commerce et Entrepreneur, ainsi que le Kit Muse Essentiel, partent de zéro. Seul le Kit Expert suppose que tu utilises déjà l'IA.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="sec final">
+  <div class="wrap">
+    <h2>Ton vol pour Tecunda est prêt.</h2>
+    <p class="lead">Deux portes, un même pays&nbsp;: entre dans le club, puis équipe-toi. L'Afrique qui entreprend t'attend.</p>
+    <div class="gates">
+      <div class="gate">
+        <p class="sign a"><b aria-hidden="true">A</b>Porte A</p>
+        <p class="gate-t">Le club d'affaires</p>
+        <p class="gate-d">Gratuit, sur WhatsApp.</p>
+        <a class="btn btn-green" href="#club">Obtenir mon passeport</a>
+      </div>
+      <div class="gate">
+        <p class="sign b"><b aria-hidden="true">B</b>Porte B</p>
+        <p class="gate-t">Les kits IA</p>
+        <p class="gate-d">Dès 15&nbsp;€, un seul achat.</p>
+        <a class="btn btn-orange" href="#kits">Choisir mon kit</a>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
-<footer>
-<div class="wrap">
-<span>© 2026 Tecunda®, club d'affaires des entrepreneurs d'Afrique</span>
-<nav aria-label="Liens du pied de page">
-<a href="#kits">Kits IA</a>
-<a href="#kit-muse">Kit Muse</a>
-<a href="#affiliation">Affiliation</a>
-<a href="https://www.instagram.com/tec.unda" target="_blank" rel="noopener">Instagram</a>
-<a href="https://www.tiktok.com/@tecunda.io" target="_blank" rel="noopener">TikTok</a>
-<a href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">WhatsApp</a>
-</nav>
-</div>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <a href="#top" class="logo" aria-label="Tecunda, retour en haut"><svg aria-hidden="true"><use href="#logo"/></svg>Tecunda<sup>®</sup></a>
+    <p>© 2026 Tecunda®, club d'affaires des entrepreneurs d'Afrique</p>
+    <nav aria-label="Liens du pied de page">
+      <a href="#kits">Kits IA</a>
+      <a href="#kit-muse">Kit Muse</a>
+      <a href="#affiliation">Affiliation</a>
+      <a href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/tec.unda" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@tecunda.io" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+  </div>
 </footer>
-<div class="bar" id="bar">
-<a class="btn btn-line" href="https://chat.whatsapp.com/DcYyFuVXcxO1JxbEpPrKIR" target="_blank" rel="noopener">Rejoindre le club</a>
-<a class="btn btn-o" href="#kits">Choisir mon kit</a>
+
+<div class="mbar" aria-label="Accès rapide">
+  <a class="btn btn-green" href="#club">Mon passeport</a>
+  <a class="btn btn-orange" href="#kits">Mes kits IA</a>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
 (function(){
-var nav=document.getElementById('nav'),burger=document.getElementById('burger'),bar=document.getElementById('bar');
-burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');});
-document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
-function onScroll(){var y=window.scrollY;nav.classList.toggle('scrolled',y>8);bar.classList.toggle('show',y>500);}
-window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-var list=document.getElementById('kitlist'),picks=document.querySelectorAll('[data-pick]');
-picks.forEach(function(b){b.addEventListener('click',function(){
-var on=b.getAttribute('aria-pressed')==='true';
-picks.forEach(function(x){x.setAttribute('aria-pressed','false');});
-document.querySelectorAll('.kit').forEach(function(k){k.classList.remove('match');});
-if(on){list.classList.remove('filtering');return;}
-b.setAttribute('aria-pressed','true');list.classList.add('filtering');
-var k=document.querySelector('.kit[data-kit="'+b.dataset.pick+'"]');k.classList.add('match');
-if(window.innerWidth<1080){k.scrollIntoView({behavior:'smooth',block:'center'});}
-});});
-var toast=document.getElementById('toast'),tt;
-function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},4500);}
-function copy(txt){try{if(navigator.clipboard&&navigator.clipboard.writeText){return navigator.clipboard.writeText(txt);}}catch(e){}
-var ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);return ok?Promise.resolve():Promise.reject();}
-var IG='tec.unda',ua=navigator.userAgent||'';
-var isAndroid=/Android/i.test(ua),isIOS=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),inIG=/Instagram/i.test(ua);
-function openIGApp(){
-var web='https://www.instagram.com/'+IG+'/';
-var app=(isAndroid&&!inIG)?'intent://instagram.com/_u/'+IG+'/#Intent;package=com.instagram.android;scheme=https;S.browser_fallback_url='+encodeURIComponent(web)+';end':'instagram://user?username='+IG;
-var t=setTimeout(function(){if(!document.hidden){location.href=web;}},2000);
-document.addEventListener('visibilitychange',function v(){if(document.hidden){clearTimeout(t);document.removeEventListener('visibilitychange',v);}});
-location.href=app;
-}
-document.querySelectorAll('.order').forEach(function(a){a.addEventListener('click',function(e){
-var m=a.getAttribute('data-msg'),mobile=isAndroid||isIOS;
-if(mobile){e.preventDefault();}
-copy(m).then(function(){say(mobile?'Message copié ✓ Dans Instagram, appuie sur « Message », colle et envoie.':'Message copié ✓ Colle-le dans la conversation Instagram et envoie-le.');},function(){say('Écris-nous sur Instagram @'+IG+' : « '+m+' »');});
-if(mobile){openIGApp();}
-});});
-var curs=document.querySelectorAll('[data-cur]');
-curs.forEach(function(b){b.addEventListener('click',function(){
-var c=b.dataset.cur;document.body.classList.toggle('xof',c==='xof');
-curs.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.cur===c?'true':'false');});
-document.querySelectorAll('[data-eur]').forEach(function(el){el.textContent=el.getAttribute('data-'+c);});
-});});
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var NB = '\u00a0';
+
+  /* Toast + copie */
+  var toast = $('#toast'), tt;
+  function say(m){ toast.textContent = m; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function(){toast.classList.remove('show')}, 4500); }
+  function fallbackCopy(t){
+    var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='0'; ta.style.opacity='0'; document.body.appendChild(ta);
+    ta.select(); var ok=false; try{ ok = document.execCommand('copy'); }catch(e){} ta.remove(); return ok;
+  }
+  function copy(t){
+    try{ if(navigator.clipboard && window.isSecureContext){ return navigator.clipboard.writeText(t).catch(function(){ return fallbackCopy(t) ? undefined : Promise.reject(); }); } }catch(e){}
+    return fallbackCopy(t) ? Promise.resolve() : Promise.reject();
+  }
+
+  /* Menu mobile */
+  var mb = $('.menu-btn'), mn = $('#mnav');
+  mb.addEventListener('click', function(){ var o = mn.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  $$('#mnav a').forEach(function(a){ a.addEventListener('click', function(){ mn.classList.remove('open'); mb.setAttribute('aria-expanded', false); }); });
+
+  /* Barre mobile masquée pendant la saisie */
+  document.addEventListener('focusin', function(e){ if(e.target.matches('input')) document.body.classList.add('typing'); });
+  document.addEventListener('focusout', function(e){ if(e.target.matches('input')) document.body.classList.remove('typing'); });
+
+  /* Tableau des départs */
+  if(!RM){
+    var AZ='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    $$('.brow').forEach(function(row,i){
+      $$('.fl',row).forEach(function(t,j){
+        var fin = t.textContent, n = 0, max = 7 + i*3 + j*2;
+        var id = setInterval(function(){
+          if(n++ >= max){ t.textContent = fin; clearInterval(id); }
+          else t.textContent = AZ[Math.floor(Math.random()*26)];
+        }, 55);
+      });
+    });
+  }
+
+  /* Devise */
+  var cur = 'eur';
+  try{ cur = localStorage.getItem('tc-cur') || 'eur'; }catch(e){}
+  function setCur(c){
+    cur = c;
+    $$('[data-cur]').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-cur')===c); });
+    $$('[data-eur]').forEach(function(el){ el.textContent = el.getAttribute(c==='xof'?'data-xof':'data-eur'); });
+    try{ localStorage.setItem('tc-cur', c); }catch(e){}
+  }
+  $$('[data-cur]').forEach(function(b){ b.addEventListener('click', function(){ setCur(b.getAttribute('data-cur')); }); });
+  if(cur !== 'eur') setCur(cur);
+
+  /* Sélecteur de profil */
+  var grid = $('#kit-grid');
+  $$('[data-pick]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      $$('[data-pick]').forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      var ts = $$('.ticket[data-kit]', grid);
+      ts.forEach(function(t){ t.classList.remove('is-match','is-dim'); });
+      if(on){
+        b.setAttribute('aria-pressed','true');
+        ts.forEach(function(t){ t.classList.add(t.getAttribute('data-kit')===b.getAttribute('data-pick') ? 'is-match' : 'is-dim'); });
+        var m = $('.ticket.is-match', grid);
+        if(m && m.getBoundingClientRect().top > window.innerHeight - 120) m.scrollIntoView({behavior: RM?'auto':'smooth', block:'center'});
+      }
+    });
+  });
+
+  /* Commandes Instagram : message copié, puis appli Instagram ouverte sur mobile */
+  var IG = 'tec.unda', ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua), isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), inIG = /Instagram/i.test(ua);
+  function openIGApp(){
+    var web = 'https://www.instagram.com/' + IG + '/';
+    var app = (isAndroid && !inIG) ? 'intent://instagram.com/_u/' + IG + '/#Intent;package=com.instagram.android;scheme=https;S.browser_fallback_url=' + encodeURIComponent(web) + ';end' : 'instagram://user?username=' + IG;
+    var t = setTimeout(function(){ if(!document.hidden) location.href = web; }, 2000);
+    document.addEventListener('visibilitychange', function v(){ if(document.hidden){ clearTimeout(t); document.removeEventListener('visibilitychange', v); } });
+    location.href = app;
+  }
+  $$('a.order').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var msg = a.getAttribute('data-msg');
+      if(!msg){
+        var p = a.getAttribute(cur==='xof' ? 'data-price-xof' : 'data-price-eur');
+        msg = 'Bonjour Tecunda ! Je veux le ' + a.getAttribute('data-name') + ' (' + p + '). Comment je fais ?';
+      }
+      var mobile = isAndroid || isIOS;
+      if(mobile) e.preventDefault();
+      copy(msg).then(function(){
+        say(mobile ? 'Message copié. Dans Instagram, appuie sur « Message », colle et envoie.' : 'Message copié. Colle-le dans la conversation Instagram, puis envoie.');
+      }, function(){ say('Écris-nous sur Instagram @' + IG + ' : « ' + msg + ' »'); });
+      if(mobile) openIGApp();
+    });
+  });
+
+  /* ---------- Bureau d'immigration ---------- */
+  var COUNTRIES = [
+    {id:'sn', name:'Sénégal', city:'Dakar', code:'DSS'},
+    {id:'ci', name:"Côte d'Ivoire", city:'Abidjan', code:'ABJ'},
+    {id:'ml', name:'Mali', city:'Bamako', code:'BKO'},
+    {id:'gn', name:'Guinée', city:'Conakry', code:'CKY'},
+    {id:'bf', name:'Burkina Faso', city:'Ouagadougou', code:'OUA'},
+    {id:'bj', name:'Bénin', city:'Cotonou', code:'COO'},
+    {id:'tg', name:'Togo', city:'Lomé', code:'LFW'},
+    {id:'ne', name:'Niger', city:'Niamey', code:'NIM'},
+    {id:'mr', name:'Mauritanie', city:'Nouakchott', code:'NKC'},
+    {id:'gh', name:'Ghana', city:'Accra', code:'ACC'},
+    {id:'dia', name:'Diaspora', city:'', code:'INT'}
+  ];
+  var PROVS = {
+    fondateurs:{tile:'Fondateurs', name:'Province des Fondateurs', sector:'entrepreneuriat', who:"Ceux qui lancent leur activité : commerce, service, startup ou projet en démarrage.", trade:['Premiers clients','Associés',"Retours d'expérience"]},
+    pme:{tile:'PME', name:'Cité des PME', sector:'direction de PME', who:"Les dirigeants qui font tourner une entreprise au quotidien.", trade:['Fournisseurs','Partenaires','Nouveaux marchés']},
+    invest:{tile:'Investisseurs', name:'Baie des Investisseurs', sector:'investissement', who:"Ceux qui financent et accompagnent les projets du continent.", trade:['Projets à étudier','Co-investissement','Mises en relation']},
+    tech:{tile:'Tech', name:'Vallée Tech', sector:'tech et développement', who:"Développeurs, designers et passionnés d'automatisation et d'IA.", trade:['Missions','Collaborations','Outils IA']},
+    createurs:{tile:'Créateurs', name:'Côte des Créateurs', sector:'création de contenu', who:"Créateurs de contenu, vidéastes, motion designers et marques personnelles.", trade:['Collaborations','Partenariats de marque','Visibilité']},
+    conseil:{tile:'Conseil', name:'Plateau du Conseil', sector:'conseil', who:"Consultants en marketing, vente, finance, juridique ou stratégie.", trade:['Missions','Recommandations','Partenariats']},
+    apporteurs:{tile:'Apporteurs', name:'Port des Apporteurs', sector:"apport d'affaires", who:"Ceux qui connectent les bonnes personnes. Tecunda est né de l'apport d'affaires entre l'Afrique et l'Europe.", trade:['Mises en relation','Opportunités B2B','Commissions']},
+    immo:{tile:'Immobilier', name:"Terres de l'Immobilier", sector:'immobilier', who:"Professionnels et passionnés d'immobilier, d'ici et de la diaspora.", trade:['Projets','Terrains et biens','Investisseurs']},
+    autre:{tile:'Autre', name:'Autre secteur', sector:'un autre secteur'}
+  };
+  var CAPITAL = {kind:'La capitale', name:'Le groupe WhatsApp du club', who:"C'est là que les huit provinces se retrouvent. Chaque semaine, un sujet, un annuaire à jour et de vraies rencontres.", trade:['Sujet de la semaine','Annuaire chaque lundi','Rencontres']};
+  var SEEK = [
+    {id:'clients', label:'Des clients', short:'Clients'},
+    {id:'partenaires', label:'Des partenaires', short:'Partenaires'},
+    {id:'investisseurs', label:'Des investisseurs', short:'Investisseurs'},
+    {id:'fournisseurs', label:'Des fournisseurs', short:'Fournisseurs'},
+    {id:'emploi', label:'Un emploi ou un stage', short:'Emploi'},
+    {id:'ia', label:"Me former à l'IA", short:'IA'},
+    {id:'reseau', label:'Du réseau', short:'Réseau'}
+  ];
+
+  var st = {c:null, first:'', last:'', prov:null, seek:[]};
+  var num = 'TC' + (Math.random().toString(36).slice(2) + '000000').slice(0,6).toUpperCase();
+  var now = new Date();
+  var dd = ('0'+now.getDate()).slice(-2), mm = ('0'+(now.getMonth()+1)).slice(-2), yy = String(now.getFullYear()).slice(-2);
+  var MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+  $('#pp-num').textContent = num;
+  $('#pp-date').textContent = now.getDate() + NB + MOIS[now.getMonth()] + NB + now.getFullYear();
+  $('#stamp-date').textContent = dd + '.' + mm + '.' + yy;
+
+  function chip(label, small, pressed){
+    var b = document.createElement('button'); b.type='button'; b.className='chip'; b.setAttribute('aria-pressed', pressed?'true':'false');
+    b.textContent = label;
+    if(small){ var s = document.createElement('small'); s.textContent = small; b.appendChild(s); }
+    return b;
+  }
+  var cBox = $('#c-country'), pBox = $('#c-prov'), sBox = $('#c-seek');
+  COUNTRIES.forEach(function(c){
+    var b = chip(c.name, c.id==='dia' ? '' : c.code); b.setAttribute('data-id', c.id);
+    b.addEventListener('click', function(){ st.c = c.id; $$('.chip',cBox).forEach(function(x){x.setAttribute('aria-pressed', x===b)}); render(); });
+    cBox.appendChild(b);
+  });
+  Object.keys(PROVS).forEach(function(k){
+    var b = chip(PROVS[k].tile); b.setAttribute('data-id', k);
+    b.addEventListener('click', function(){ setProv(k); });
+    pBox.appendChild(b);
+  });
+  SEEK.forEach(function(s){
+    var b = chip(s.label); b.setAttribute('data-id', s.id);
+    b.addEventListener('click', function(){
+      var i = st.seek.indexOf(s.id);
+      if(i>-1) st.seek.splice(i,1); else st.seek.push(s.id);
+      b.setAttribute('aria-pressed', i===-1); render();
+    });
+    sBox.appendChild(b);
+  });
+  function setProv(k){ st.prov = k; $$('.chip',pBox).forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-id')===k); }); render(); }
+
+  var inF = $('#in-first'), inL = $('#in-last');
+  inF.addEventListener('input', function(){ st.first = inF.value; render(); });
+  inL.addEventListener('input', function(){ st.last = inL.value; render(); });
+
+  function mrzify(s){ return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z]+/g,'<'); }
+  function pad(s,n){ s = s.slice(0,n); while(s.length<n) s+='<'; return s; }
+  function cap(s){ return s.replace(/(^|[\s-])(\S)/g, function(m,a,b){return a+b.toUpperCase()}); }
+  function country(){ for(var i=0;i<COUNTRIES.length;i++){ if(COUNTRIES[i].id===st.c) return COUNTRIES[i]; } return null; }
+  function seekShort(){ return SEEK.filter(function(s){return st.seek.indexOf(s.id)>-1}).map(function(s){return s.short}); }
+  function seekLong(){ return SEEK.filter(function(s){return st.seek.indexOf(s.id)>-1}).map(function(s){return s.label.charAt(0).toLowerCase()+s.label.slice(1)}); }
+  function andList(a){ return a.length<2 ? a.join('') : a.slice(0,-1).join(', ') + ' et ' + a[a.length-1]; }
+  function de(n){ return /^[aeiouyàâéèêîôûh]/i.test(n) ? "d'"+n : 'de '+n; }
+
+  function render(){
+    var f = cap(st.first.trim()), l = st.last.trim();
+    var c = country();
+    $('#pp-first').textContent = f || '—';
+    $('#pp-last').textContent = l ? l.toUpperCase() : '—';
+    $('#pp-from').textContent = c ? (c.city ? c.city + ', ' + c.name + ' (' + c.code + ')' : 'Diaspora') : '—';
+    $('#pp-prov').textContent = st.prov ? PROVS[st.prov].tile : '—';
+    var sk = seekShort(); $('#pp-seek').textContent = sk.length ? sk.join(', ') : '—';
+    var ini = (f ? f.charAt(0) : '') + (l ? l.charAt(0).toUpperCase() : '');
+    $('#pp-ini').textContent = ini;
+    $('.pp-photo .sil').style.display = ini ? 'none' : '';
+    var l1 = pad('P<TCD' + mrzify(l || 'CITOYEN') + '<<' + mrzify(f || 'TECUNDA'), 44);
+    var l2 = pad(num + '<0TCD' + yy + mm + dd + '<<' + (st.prov ? mrzify(PROVS[st.prov].tile) : '') + '<<OPPORTUNITES', 44);
+    $('#pp-mrz').textContent = l1 + '\n' + l2;
+  }
+  render();
+
+  function intro(){
+    var c = country(), f = cap(st.first.trim()), l = st.last.trim();
+    var who = l ? f + ' ' + cap(l.toLowerCase()) : f;
+    var from = c.id==='dia' ? 'de la diaspora' : de(c.city) + ' (' + c.name + ')';
+    var lines = ['Bonjour à tous ! Je suis ' + who + ', ' + from + '.'];
+    lines.push(st.prov==='autre' ? 'Mon secteur : [à préciser].' : 'Mon secteur : ' + PROVS[st.prov].sector + '.');
+    var sk = seekLong();
+    lines.push(sk.length ? 'Je cherche : ' + andList(sk) + '.' : "Je viens rencontrer d'autres entrepreneurs.");
+    lines.push('Ravi(e) de rejoindre Tecunda !');
+    return lines.join('\n');
+  }
+
+  var passport = $('#passport'), err = $('#pp-err'), boarding = $('#boarding');
+  $('#pp-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var miss = [];
+    if(!st.c) miss.push('ton point de départ');
+    if(!st.first.trim()) miss.push('ton prénom');
+    if(!st.prov) miss.push('ta province');
+    if(miss.length){ err.textContent = 'Il manque ' + andList(miss) + ' pour tamponner ton passeport.'; return; }
+    err.textContent = '';
+    passport.classList.remove('stamped'); void passport.offsetWidth; passport.classList.add('stamped');
+    var c = country(), f = cap(st.first.trim()), l = st.last.trim();
+    $('#bp-title').textContent = 'Visa accordé. Bienvenue à Tecunda, ' + f + NB + '!';
+    $('#bp-code').textContent = c.id==='dia' ? 'INT' : c.code;
+    $('#bp-city').textContent = c.id==='dia' ? 'Diaspora' : c.city;
+    $('#bp-name').textContent = (f + ' ' + l.toUpperCase()).trim();
+    $('#bp-class').textContent = PROVS[st.prov].tile;
+    $('#bp-intro').textContent = intro();
+    boarding.hidden = false;
+    setTimeout(function(){
+      boarding.scrollIntoView({behavior: RM?'auto':'smooth', block:'start'});
+      $('#bp-title').focus({preventScroll:true});
+    }, RM ? 0 : 650);
+  });
+  $('#bp-wa').addEventListener('click', function(){ copy(intro()).then(function(){ say('Présentation copiée. Dans le groupe, colle-la et envoie-la.'); }, function(){}); });
+  $('#bp-copy').addEventListener('click', function(){ copy(intro()).then(function(){ say('Présentation copiée.'); }, function(){ say('Copie impossible : sélectionne le texte de ta présentation.'); }); });
+
+  /* Carte des provinces */
+  var pv = {kind:$('#prov-kind'), name:$('#prov-name'), who:$('#prov-who'), trade:$('#prov-trade'), go:$('#prov-go')};
+  var selected = 'capitale';
+  function showProv(k){
+    selected = k;
+    var d = k==='capitale' ? CAPITAL : {kind:'Province', name:PROVS[k].name, who:PROVS[k].who, trade:PROVS[k].trade};
+    pv.kind.textContent = d.kind; pv.name.textContent = d.name; pv.who.textContent = d.who;
+    pv.trade.innerHTML = ''; d.trade.forEach(function(t){ var li=document.createElement('li'); li.textContent=t; pv.trade.appendChild(li); });
+    pv.go.textContent = k==='capitale' ? 'Entrer dans la capitale' : "M'installer dans cette province";
+    $$('.tile').forEach(function(t){ t.setAttribute('aria-pressed', t.getAttribute('data-prov')===k); });
+  }
+  $$('.tile').forEach(function(t){ t.addEventListener('click', function(){ showProv(t.getAttribute('data-prov')); }); });
+  pv.go.addEventListener('click', function(){
+    if(selected !== 'capitale') setProv(selected);
+    $('#club').scrollIntoView({behavior: RM?'auto':'smooth'});
+  });
 })();
 </script>
 </body>
