@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tecunda — Club d'affaires et kits IA pour les entrepreneurs d'Afrique de l'Ouest</title>
-<meta name="description" content="Les Kits IA Tecunda : Étudiant, E-commerce, Entrepreneur et Expert. Passe à l'IA avec un kit fait pour toi, et rejoins gratuitement le Tecunda Business Club.">
+<meta name="description" content="Les Kits IA Tecunda (Étudiant, E-commerce, Entrepreneur, Expert) et le nouveau Kit Muse pour l'agent IA de Meta. Passe à l'IA avec un kit fait pour toi, et rejoins gratuitement le Tecunda Business Club.">
 <meta property="og:title" content="Tecunda — Le club d'affaires des entrepreneurs d'Afrique de l'Ouest">
 <meta property="og:description" content="Un réseau pour trouver clients et partenaires, et des kits IA pour aller plus vite. Rejoins le club gratuitement.">
 <meta property="og:type" content="website">
@@ -127,6 +127,10 @@ h2{font-size:clamp(30px,4.2vw,48px);letter-spacing:-.035em;line-height:1.05;font
 .kit li{padding-left:26px;position:relative;font-size:14.5px;line-height:1.45}
 .kit li::before{content:"";position:absolute;left:0;top:2px;width:17px;height:17px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E") center/17px no-repeat}
 .kit .btn{width:100%}
+.kits.kits3{grid-template-columns:repeat(3,1fr)}
+.upnote{font-size:13.5px;font-weight:600;color:var(--green);margin:-10px 0 16px}
+.legal{font-size:13px;color:var(--muted);margin-top:22px;max-width:80ch}
+a.kicker:hover{background:#DCE9D6}
 .pack{margin-top:18px;background:var(--ink);color:#fff;border-radius:var(--r);padding:30px 34px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
 .pack .who{color:var(--amber)}
 .pack h3{font-size:24px;letter-spacing:-.02em;margin-bottom:6px}
@@ -175,6 +179,7 @@ footer nav a:hover{color:var(--orange)}
 .bar .btn{flex:1;min-height:46px;font-size:14.5px;padding:0 12px}
 @media (max-width:1080px){.kits{grid-template-columns:repeat(2,1fr)}.kit .desc{min-height:0}}
 @media (max-width:900px){
+.kits.kits3{grid-template-columns:1fr;max-width:520px}
 .menu,.navctas{display:none}
 .cb-top{grid-template-columns:1fr;gap:36px}
 .clubband{padding:68px 0 60px}
@@ -208,6 +213,7 @@ Tecunda
 </a>
 <ul class="menu" id="menu">
 <li><a href="#kits">Kits IA</a></li>
+<li><a href="#kit-muse">Kit Muse</a></li>
 <li><a href="#club">Le club</a></li>
 <li><a href="#commander">Commander</a></li>
 <li><a href="#faq">Questions</a></li>
@@ -221,7 +227,7 @@ Tecunda
 <section class="hero">
 <div class="wrap">
 <div>
-<span class="kicker"><i></i>Nouveau : les Kits IA Tecunda</span>
+<a class="kicker" href="#kit-muse"><i></i>Nouveau : le Kit Muse est disponible →</a>
 <h1>Passe à l'IA avec un kit fait pour toi.</h1>
 <p class="lead">Étudiant, e-commerçant, entrepreneur ou déjà expert : choisis ton kit, écris-nous sur Instagram et commence tout de suite. Des auto-formations pensées pour l'Afrique de l'Ouest et la diaspora.</p>
 <div class="ctas">
@@ -317,6 +323,52 @@ Tecunda
 </div>
 </div>
 </section>
+<section id="kit-muse">
+<div class="wrap">
+<span class="kicker"><i></i>Nouveau · Muse, l'agent IA de Meta</span>
+<h2>Le Kit Muse : fais travailler Muse pour toi.</h2>
+<p class="sub">Muse ne se contente pas de répondre : il agit pour toi, des e-mails aux recherches en passant par l'organisation de ta semaine. Le Kit Muse te donne les bons prompts, les bonnes routines et les règles de sécurité pour t'en servir dès maintenant. Mis à jour à chaque nouveauté de Muse.</p>
+<div class="finder">
+<p>Tu découvres Muse ? Prends l'Essentiel. Pour ton business, prends le Pro.</p>
+<div class="cur" role="group" aria-label="Devise">
+<button type="button" data-cur="eur" aria-pressed="true">€</button>
+<button type="button" data-cur="xof" aria-pressed="false">FCFA</button>
+</div>
+</div>
+<div class="kits kits3">
+<article class="kit" data-kit="muse-essentiel">
+<p class="who">Pour découvrir Muse</p>
+<h3>Kit Muse Essentiel</h3>
+<p class="desc">Prendre en main l'agent IA de Meta en 7 jours, sans risque pour tes comptes.</p>
+<div class="price" data-eur="19 €" data-xof="12 500 FCFA">19 €</div>
+<p class="alt" data-eur="soit environ 12 500 FCFA" data-xof="soit environ 19 €">soit environ 12 500 FCFA</p>
+<ul><li>Guide de 16 pages</li><li>25 prompts prêts à copier</li><li>Parcours de 7 jours pour bien démarrer</li><li>Méthode CADRE et 7 règles de sécurité</li></ul>
+<p class="upnote">Envie d'aller plus loin ? Passe au Pro avec 30 € de réduction pendant 14 jours.</p>
+<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit Muse Essentiel (19 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-muse-essentiel" target="_blank" rel="noopener">Commander ce kit</a>
+</article>
+<article class="kit star" data-kit="muse-pro">
+<span class="badge">Le plus complet</span>
+<p class="who">Entrepreneurs et indépendants</p>
+<h3>Kit Muse Pro</h3>
+<p class="desc">Faire travailler Muse pour ton business, et le combiner avec Claude.</p>
+<div class="price" data-eur="49 €" data-xof="35 000 FCFA">49 €</div>
+<p class="alt" data-eur="soit environ 35 000 FCFA" data-xof="soit environ 49 €">soit environ 35 000 FCFA</p>
+<ul><li>Guide de 32 pages</li><li>62 prompts, dont 37 pour le business</li><li>Espaces, routines et 18 scénarios métiers</li><li>Muse + Claude et programme de 30 jours</li></ul>
+<a class="btn btn-o order" data-msg="Bonjour Tecunda ! Je veux le Kit Muse Pro (49 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-muse-pro" target="_blank" rel="noopener">Commander ce kit</a>
+</article>
+<article class="kit" data-kit="muse-premium">
+<p class="who">Avec accompagnement</p>
+<h3>Kit Muse Premium</h3>
+<p class="desc">Tout le Kit Pro, et on configure Muse avec toi.</p>
+<div class="price" data-eur="149 €" data-xof="98 000 FCFA">149 €</div>
+<p class="alt" data-eur="soit environ 98 000 FCFA" data-xof="soit environ 149 €">soit environ 98 000 FCFA</p>
+<ul><li>Tout le contenu du Kit Muse Pro</li><li>1 h de configuration en visio</li><li>30 jours de support sur WhatsApp</li><li>Mises à jour à vie</li></ul>
+<a class="btn btn-line order" data-msg="Bonjour Tecunda ! Je veux le Kit Muse Premium (149 €). Comment je fais ?" href="https://ig.me/m/tec.unda?ref=kit-muse-premium" target="_blank" rel="noopener">Commander ce kit</a>
+</article>
+</div>
+<p class="legal">Kit indépendant réalisé par Tecunda. Muse est une marque de Meta Platforms ; ce kit n'est ni affilié ni approuvé par Meta.</p>
+</div>
+</section>
 <section class="clubband" id="club">
 <div class="wrap">
 <div class="cb-top">
@@ -383,6 +435,7 @@ Tecunda
 <div><span>Kit E-commerce</span><b>5 000 FCFA</b></div>
 <div><span>Kit Entrepreneur</span><b>6 500 FCFA</b></div>
 <div><span>Kit Expert</span><b>15 000 FCFA</b></div>
+<div><span>Kit Muse</span><b>2 500 à 19 500 FCFA</b></div>
 </div>
 </div>
 </div>
@@ -395,12 +448,14 @@ Tecunda
 <a class="btn btn-line" href="https://ig.me/m/tec.unda?ref=question" target="_blank" rel="noopener">Poser ma question</a>
 </div>
 <div>
-<details><summary>Quel kit choisir ?</summary><p>Utilise le sélecteur « Je suis » plus haut. En résumé : Étudiant pour les études et la recherche d'emploi, E-commerce si tu vends en ligne, Entrepreneur si tu diriges une activité, Expert si tu utilises déjà l'IA tous les jours.</p></details>
+<details><summary>Quel kit choisir ?</summary><p>Utilise le sélecteur « Je suis » plus haut. En résumé : Étudiant pour les études et la recherche d'emploi, E-commerce si tu vends en ligne, Entrepreneur si tu diriges une activité, Expert si tu utilises déjà l'IA tous les jours. Pour Muse, l'agent IA de Meta : Essentiel pour découvrir, Pro pour ton business, Premium si tu veux qu'on le configure avec toi.</p></details>
+<details><summary>C'est quoi Muse ?</summary><p>Muse est l'agent IA personnel de Meta. Il ne fait pas que répondre : avec ton accord, il peut rédiger des e-mails, comparer des prix, préparer un voyage ou organiser tes rendez-vous. Il s'utilise gratuitement, dans certaines limites d'usage. Le Kit Muse t'apprend à t'en servir vite et en sécurité.</p></details>
+<details><summary>Le Kit Muse est-il un produit officiel de Meta ?</summary><p>Non. C'est un kit indépendant réalisé par Tecunda. Muse est une marque de Meta Platforms ; ce kit n'est ni affilié ni approuvé par Meta.</p></details>
 <details><summary>Comment je commande ?</summary><p>Clique sur « Commander ce kit » : le message est copié, nos DM Instagram s'ouvrent, tu le colles et tu l'envoies. On te répond avec toutes les infos.</p></details>
 <details><summary>Faut-il payer un abonnement à Claude ?</summary><p>Les kits Étudiant, E-commerce et Entrepreneur fonctionnent avec la version gratuite de Claude. Certaines fonctions du Kit Expert, comme les connecteurs ou l'automatisation dans le navigateur, peuvent demander un abonnement Claude payant.</p></details>
 <details><summary>C'est un abonnement ?</summary><p>Non. Un seul achat, et les mises à jour du kit tous les 3 mois sont incluses.</p></details>
-<details><summary>Y a-t-il un accompagnement ?</summary><p>Les kits sont des auto-formations complètes : tout est expliqué pas à pas pour que tu avances seul, à ton rythme.</p></details>
-<details><summary>Je n'ai jamais utilisé l'IA, c'est pour moi ?</summary><p>Oui. Les kits Étudiant, E-commerce et Entrepreneur partent de zéro. Seul le Kit Expert suppose que tu utilises déjà l'IA.</p></details>
+<details><summary>Y a-t-il un accompagnement ?</summary><p>Les kits sont des auto-formations complètes : tout est expliqué pas à pas pour que tu avances seul, à ton rythme. Seul le Kit Muse Premium inclut 1 h de configuration en visio et 30 jours de support sur WhatsApp.</p></details>
+<details><summary>Je n'ai jamais utilisé l'IA, c'est pour moi ?</summary><p>Oui. Les kits Étudiant, E-commerce et Entrepreneur, ainsi que le Kit Muse Essentiel, partent de zéro. Seul le Kit Expert suppose que tu utilises déjà l'IA.</p></details>
 </div>
 </div>
 </section>
@@ -448,6 +503,7 @@ Tecunda
 <span>© 2026 Tecunda®, club d'affaires des entrepreneurs d'Afrique</span>
 <nav aria-label="Liens du pied de page">
 <a href="#kits">Kits IA</a>
+<a href="#kit-muse">Kit Muse</a>
 <a href="#affiliation">Affiliation</a>
 <a href="https://www.instagram.com/tec.unda" target="_blank" rel="noopener">Instagram</a>
 <a href="https://www.tiktok.com/@tecunda.io" target="_blank" rel="noopener">TikTok</a>
@@ -488,7 +544,7 @@ copy(m).then(function(){say('Message copié ✓ Colle-le dans la conversation In
 var curs=document.querySelectorAll('[data-cur]');
 curs.forEach(function(b){b.addEventListener('click',function(){
 var c=b.dataset.cur;document.body.classList.toggle('xof',c==='xof');
-curs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+curs.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.cur===c?'true':'false');});
 document.querySelectorAll('[data-eur]').forEach(function(el){el.textContent=el.getAttribute('data-'+c);});
 });});
 })();
