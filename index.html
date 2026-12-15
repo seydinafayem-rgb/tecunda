@@ -416,8 +416,8 @@ Tecunda
 <h2>Commander se fait en DM Instagram.</h2>
 <p class="sub">Pas de formulaire à remplir : un clic, et on sait tout de suite quel kit tu veux.</p>
 <div class="steps">
-<div class="step"><h3>Choisis ton kit</h3><p>Clique sur « Commander ce kit » : ton message est copié automatiquement et nos DM Instagram s'ouvrent.</p></div>
-<div class="step"><h3>Colle et envoie</h3><p>Colle le message dans la conversation et envoie-le. On sait directement quel kit t'intéresse.</p></div>
+<div class="step"><h3>Choisis ton kit</h3><p>Clique sur « Commander ce kit » : ton message est copié automatiquement et Instagram s'ouvre sur notre compte @tec.unda (dans l'appli sur téléphone).</p></div>
+<div class="step"><h3>Colle et envoie</h3><p>Appuie sur « Message » si besoin, colle le message et envoie-le. On sait directement quel kit t'intéresse.</p></div>
 <div class="step"><h3>Reçois ton kit</h3><p>On te répond en DM avec toutes les infos, puis tu reçois ton kit et son mode d'emploi.</p></div>
 </div>
 </div>
@@ -451,7 +451,7 @@ Tecunda
 <details><summary>Quel kit choisir ?</summary><p>Utilise le sélecteur « Je suis » plus haut. En résumé : Étudiant pour les études et la recherche d'emploi, E-commerce si tu vends en ligne, Entrepreneur si tu diriges une activité, Expert si tu utilises déjà l'IA tous les jours. Pour Muse, l'agent IA de Meta : Essentiel pour découvrir, Pro pour ton business, Premium si tu veux qu'on le configure avec toi.</p></details>
 <details><summary>C'est quoi Muse ?</summary><p>Muse est l'agent IA personnel de Meta. Il ne fait pas que répondre : avec ton accord, il peut rédiger des e-mails, comparer des prix, préparer un voyage ou organiser tes rendez-vous. Il s'utilise gratuitement, dans certaines limites d'usage. Le Kit Muse t'apprend à t'en servir vite et en sécurité.</p></details>
 <details><summary>Le Kit Muse est-il un produit officiel de Meta ?</summary><p>Non. C'est un kit indépendant réalisé par Tecunda. Muse est une marque de Meta Platforms ; ce kit n'est ni affilié ni approuvé par Meta.</p></details>
-<details><summary>Comment je commande ?</summary><p>Clique sur « Commander ce kit » : le message est copié, nos DM Instagram s'ouvrent, tu le colles et tu l'envoies. On te répond avec toutes les infos.</p></details>
+<details><summary>Comment je commande ?</summary><p>Clique sur « Commander ce kit » : le message est copié et l'appli Instagram s'ouvre sur notre compte. Appuie sur « Message », colle le message et envoie-le. On te répond avec toutes les infos.</p></details>
 <details><summary>Faut-il payer un abonnement à Claude ?</summary><p>Les kits Étudiant, E-commerce et Entrepreneur fonctionnent avec la version gratuite de Claude. Certaines fonctions du Kit Expert, comme les connecteurs ou l'automatisation dans le navigateur, peuvent demander un abonnement Claude payant.</p></details>
 <details><summary>C'est un abonnement ?</summary><p>Non. Un seul achat, et les mises à jour du kit tous les 3 mois sont incluses.</p></details>
 <details><summary>Y a-t-il un accompagnement ?</summary><p>Les kits sont des auto-formations complètes : tout est expliqué pas à pas pour que tu avances seul, à ton rythme. Seul le Kit Muse Premium inclut 1 h de configuration en visio et 30 jours de support sur WhatsApp.</p></details>
@@ -537,9 +537,20 @@ var toast=document.getElementById('toast'),tt;
 function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},4500);}
 function copy(txt){try{if(navigator.clipboard&&navigator.clipboard.writeText){return navigator.clipboard.writeText(txt);}}catch(e){}
 var ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);return ok?Promise.resolve():Promise.reject();}
-document.querySelectorAll('.order').forEach(function(a){a.addEventListener('click',function(){
-var m=a.getAttribute('data-msg');
-copy(m).then(function(){say('Message copié ✓ Colle-le dans la conversation Instagram et envoie-le.');},function(){say('Écris-nous : « '+m+' »');});
+var IG='tec.unda',ua=navigator.userAgent||'';
+var isAndroid=/Android/i.test(ua),isIOS=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),inIG=/Instagram/i.test(ua);
+function openIGApp(){
+var web='https://www.instagram.com/'+IG+'/';
+var app=(isAndroid&&!inIG)?'intent://instagram.com/_u/'+IG+'/#Intent;package=com.instagram.android;scheme=https;S.browser_fallback_url='+encodeURIComponent(web)+';end':'instagram://user?username='+IG;
+var t=setTimeout(function(){if(!document.hidden){location.href=web;}},2000);
+document.addEventListener('visibilitychange',function v(){if(document.hidden){clearTimeout(t);document.removeEventListener('visibilitychange',v);}});
+location.href=app;
+}
+document.querySelectorAll('.order').forEach(function(a){a.addEventListener('click',function(e){
+var m=a.getAttribute('data-msg'),mobile=isAndroid||isIOS;
+if(mobile){e.preventDefault();}
+copy(m).then(function(){say(mobile?'Message copié ✓ Dans Instagram, appuie sur « Message », colle et envoie.':'Message copié ✓ Colle-le dans la conversation Instagram et envoie-le.');},function(){say('Écris-nous sur Instagram @'+IG+' : « '+m+' »');});
+if(mobile){openIGApp();}
 });});
 var curs=document.querySelectorAll('[data-cur]');
 curs.forEach(function(b){b.addEventListener('click',function(){
